@@ -627,6 +627,7 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 <li>Q: What is the best approach for generating synthetic data?</li>
 <li>Q: Are there scenarios where synthetic data may not be reliable?</li>
 <li>Q: How can I do evals when traces contain sensitive data?</li>
+<li>Q: How can I collect traces when my plugin runs inside someone else’s harness?</li>
 <li>Q: How do I approach evaluation when my system handles diverse user queries?</li>
 <li>Q: How can I efficiently sample production traces for review?</li>
 </ul></li>
@@ -1012,6 +1013,15 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 <li><p>If none of the above options are possible, synthetic data should be your last resort. Synthetic data can help you find initial problems but has the downside that it only gives you limited evidence about how real users will behave. Read more about when <a href="are-there-scenarios-where-synthetic-data-may-not-be-reliable.html" target="_blank" rel="noopener">synthetic data may be unreliable</a>.</p></li>
 </ol>
 <p><a href="../../../blog/posts/evals-faq/how-can-i-do-error-analysis-when-production-traces-contain-sensitive-data.html" class="faq-individual-link" target="_blank" rel="noopener">↗ Focus view</a></p>
+</section>
+<section id="q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-elses-agent" class="level2" data-faq-published="2026-11-28">
+<h2 data-faq-published="2026-11-28" class="anchored" data-anchor-id="q-how-can-i-collect-traces-when-my-plugin-runs-inside-someone-elses-agent">Q: How can I collect traces when my plugin runs inside someone else’s harness?</h2>
+<p>If your plugin runs inside someone else’s harness (like Codex or Claude), you may only see part of the trace. For example, you can log calls to your MCP server, but those logs may not show what the user asked or how the agent used your tool’s response, which makes it hard to understand what went wrong.</p>
+<p>It’s usually unrealistic to expect users to opt-in to “always-on” telemetry for a harness plugin. Instead, give users a way to report a problem and choose when to share context. For example, Codex’s <a href="https://developers.openai.com/codex/app/troubleshooting#feedback-and-logs" target="_blank" rel="noopener">feedback flow via <code>/feedback</code></a> lets users submit feedback and choose whether to include the current session. You can build a similar command for your plugin to let users send you the context needed to investigate a specific failure.</p>
+<p>Most harnesses store session history on the local file system. For example, Codex stores session transcripts in <a href="https://learn.chatgpt.com/docs/reference/troubleshooting#feedback-and-logs" target="_blank" rel="noopener"><code>$CODEX_HOME/sessions</code></a> (the default is <code>~/.codex/sessions</code>). This allows you to build plugins that can share the full context of any session from those files.</p>
+<p>After collecting a sufficient number of user sessions, you can use <a href="../../../blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html" target="_blank" rel="noopener">error analysis</a> to identify recurring failures and decide which evals to build.</p>
+<p>Finally, keep collecting the tool-call logs you control, too. Even though isolated tool calls are only a partial record of a user session, it may aid in error discovery.</p>
+<p><a href="../../../blog/posts/evals-faq/how-can-i-collect-traces-when-my-plugin-runs-inside-someone-elses-agent.html" class="faq-individual-link" target="_blank" rel="noopener">↗ Focus view</a></p>
 </section>
 <section id="q-how-do-i-approach-evaluation-when-my-system-handles-diverse-user-queries" class="level2" data-faq-published="2025-06-05">
 <h2 data-faq-published="2025-06-05" class="anchored" data-anchor-id="q-how-do-i-approach-evaluation-when-my-system-handles-diverse-user-queries">Q: How do I approach evaluation when my system handles diverse user queries?</h2>
