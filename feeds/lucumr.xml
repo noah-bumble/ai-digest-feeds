@@ -6,10 +6,52 @@
   <link href="https://lucumr.pocoo.org/feed.atom" rel="self" />
   <description>Armin Ronacher's personal blog about programming, games and random thoughts that come to his mind.</description>
   <language>en</language>
-  <updated>2026-11-29T06:08:40.908752+00:00</updated>
+  <updated>2026-11-29T18:27:55.277421+00:00</updated>
   <author>
     <name>Armin Ronacher</name>
   </author>
+  <entry>
+    <id>https://lucumr.pocoo.org/2026/11/28/bob/</id>
+    <title>Bob’s Company</title>
+    <link href="https://lucumr.pocoo.org/2026/11/28/bob/" />
+    <published>2026-11-28T00:00:00+00:00</published>
+    <updated>2026-11-28T00:00:00+00:00</updated>
+    <author>
+      <name>Armin Ronacher</name>
+    </author>
+    <content type="html"><![CDATA[<p>Bob loves cars and is a former software engineer turned small business owner.
+In 1999, at the age of 21, he built a thingamabob and sold a few thousand copies
+when you could make money with that.  Over the next 27 years he has built out a
+small software company selling software to car enthusiasts and mechanics that
+employs 16 engineers.  He hasn&#8217;t been hands on for two decades but his software
+company still sells various random niche software for the same people.  He never
+paid his employees particularly well, but he has never let anyone go and people
+had a stable place to work.  Personally he has become a simple millionaire from
+the software sales.  After a few years he was able to afford a Porsche, got
+married and had kids, but now faces a divorce and a business that&#8217;s slowly
+failing.</p>
+<p>In the last nine months he progressively got obsessed with Claude and Codex and
+has vibe coded all kinds of things on the side.  As the year came to a close and
+he looked over the books, he reflected on his learnings and realized that
+revenue per employee was really not doing all that well.  He then took the
+decision to fire all but three of his best engineers.  The skeleton crew that
+remained now spends their days &#8220;reviewing&#8221; PRs sent by Bob and his clanker.</p>
+<p>Bob thinks this makes sense.  He dictates his requests into his agent on the
+weekend and engineers wake up to an avalanche of slop on Monday.  For the first
+time since the mid 2000s he feels like he&#8217;s building again and he loves it.</p>
+<p>His niche was never crowded, mainly because it was too small for anyone else to
+bother, and you needed some special knowledge, motivation to reverse engineer as
+well as access to the right cars to enter it.  Today the models already know
+most of what took years to figure out.  The same tools that Bob thinks are going
+to replace engineers for him are now also making it possible for Bob&#8217;s business
+to be replaced entirely by others.  The three remaining engineers know this too,
+their motivation is pretty low and they might leave.</p>
+<p>Bob might end up with a leaner and better company, but he might also end up
+alone with fewer and fewer customers and no business at all.</p>
+<p>How many Bobs exist I cannot say, but I would be majorly surprised if there
+weren&#8217;t any.</p>
+]]></content>
+  </entry>
   <entry>
     <id>https://lucumr.pocoo.org/2026/11/25/poisoning/</id>
     <title>Abolish Lock Poisoning</title>
@@ -335,8 +377,7 @@ post the designed voice was created like this, with Qwen&#8217;s own Python pack
 <span class="p">)</span>
 </pre></div>
 <p>You can see how the two different voices behave, particularly when blended together:</p>
-<p><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive demo: see the post on the website.</a></em></p>
-
+<figure><p class="widget-feed"><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive figure: see it in the post on the website.</a></em></p><figcaption><p>Left: the first seconds of each reference, as a spectrogram (time to the right, pitch up, brighter is louder; click to play).  Right: its speaker embedding, the 2048 numbers Base extracts from the whole recording.</p></figcaption></figure>
 <h2>Voice Embeddings</h2>
 <p>What Base takes from a recording when cloning from the embedding alone is a
 speaker embedding which is basically 2048 numbers out of a speaker encoder that
@@ -367,7 +408,7 @@ voices:</p>
 <span class="n">armin</span><span class="p">,</span> <span class="n">designed</span> <span class="o">=</span> <span class="n">fingerprint</span><span class="p">(</span><span class="s2">&quot;voices/armin.flac&quot;</span><span class="p">),</span> <span class="n">fingerprint</span><span class="p">(</span><span class="s2">&quot;voices/designed.flac&quot;</span><span class="p">)</span>
 </pre></div>
 <p>Here is the same sentence in eleven blends:</p>
-<p><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive demo: see the post on the website.</a></em></p>
+<figure><p class="widget-feed"><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive figure: see it in the post on the website.</a></em></p><figcaption><p>The bars are a speaker verification model (WavLM, unrelated to Qwen) comparing the clip with each reference recording.  The embedding on the right is the blended one CustomVoice was given.</p></figcaption></figure>
 <p>Note that it stops sounding like me quite quickly, but it retains some of my
 features.  And it for sure ends up with creating a unique voice regardless.
 I found some better successes when ensuing that the two voices have similar
@@ -402,7 +443,7 @@ instance <a href="https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb">ECAP
 finds me from the conference clip in 97% of the windows.</p>
 <p>Here are 20 minutes of that podcast, classified by speaker with the different
 approaches:</p>
-<p><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive demo: see the post on the website.</a></em></p>
+<figure><p class="widget-feed"><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive figure: see it in the post on the website.</a></em></p><figcaption><p>Each block is a 2-second window, one per second.  Right means matching where ECAPA and WavLM, clustering the episode on their own, agree (98% of the speech).</p></figcaption></figure>
 <h2>Instructed Cloned Voices</h2>
 <p>But the embeddings a very useful for the voice cloning!  But how to give them
 instructions?  Base and CustomVoice manipulate the speaker the same way: one
@@ -445,7 +486,7 @@ Base, then hand it to CustomVoice instead of one of its speakers:</p>
 <span class="p">)</span>
 </pre></div>
 <p>Pick a speaker for the slot, a model and an instruction:</p>
-<p><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive demo: see the post on the website.</a></em></p>
+<figure><p class="widget-feed"><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive figure: see it in the post on the website.</a></em></p><figcaption><p>Emotion bars: a classifier trained on acted speech (four classes) listening to the clip.  Similarity bars: WavLM speaker verification against the reference recordings.</p></figcaption></figure>
 <p>Instructions work on cloned voices, but less reliably than on the built-in
 speakers, and it depends on the emotion, but honestly, it came out better than I
 anticipated.  Definitely good enough to have some true custom voices for a voice
@@ -471,7 +512,7 @@ voice along that direction:</p>
     <span class="k">return</span> <span class="p">(</span><span class="n">x</span> <span class="o">+</span> <span class="p">(</span><span class="n">t</span> <span class="o">-</span> <span class="p">(</span><span class="n">x</span> <span class="o">-</span> <span class="n">middle</span><span class="p">)</span> <span class="o">@</span> <span class="n">axis</span><span class="p">)</span> <span class="o">*</span> <span class="n">axis</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">torch</span><span class="o">.</span><span class="n">bfloat16</span><span class="p">)</span>
 </pre></div>
 <p>Here is the result for my clone:</p>
-<p><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive demo: see the post on the website.</a></em></p>
+<figure><p class="widget-feed"><em><a href="https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/">Interactive figure: see it in the post on the website.</a></em></p><figcaption><p>Top: every voice’s position along the gender direction (filled: the 28 VoiceDesign voices the direction was computed from; hollow: CustomVoice’s nine built-in speakers, which were not used).  Dashed: where the voice started; purple: where it is now.  Bars: a gender classifier (wav2vec2) and WavLM speaker verification against the voice’s own reference recording.</p></figcaption></figure>
 <p>Anyways, that&#8217;s that.  If you want to play around with Qwen3 TTS I hope this was
 of some help, and maybe you got some ideas of what to do with the voice
 embeddings.  Use it for good, not evil.</p>
@@ -2216,102 +2257,6 @@ unrelated?</p>
 <p>There is something powerful and strange about how LLMs diffuse knowledge and
 capabilities, while perhaps also nudging us all simultaniously and independently
 toward building the same things.</p>
-]]></content>
-  </entry>
-  <entry>
-    <id>https://lucumr.pocoo.org/2026/8/24/anger-anxiety-agency/</id>
-    <title>Anger, Anxiety and Agency</title>
-    <link href="https://lucumr.pocoo.org/2026/8/24/anger-anxiety-agency/" />
-    <published>2026-08-24T00:00:00+00:00</published>
-    <updated>2026-08-24T00:00:00+00:00</updated>
-    <author>
-      <name>Armin Ronacher</name>
-    </author>
-    <content type="html"><![CDATA[<p>Sean Goedecke wrote a post arguing that <a href="https://www.seangoedecke.com/you-should-never-be-angry-at-work/">you should never be angry at
-work</a> — a post
-with which I strongly agree.  Anger can be a useful signal, but being angry at
-work rarely improves the situation.  More often, it makes life worse for the
-people around you, many of whom have no more power over the source of your anger
-than you do.  I did learn that lesson, but it did not come naturally.  One thing
-in particular that I learned is that in a company there is a shared vision, and
-if you don&#8217;t agree with it and are not in a position to change it, you should
-not start a mutiny, not even a small-scale one.  Nothing good comes from that.</p>
-<p>In the discussion around that topic, one of the most upvoted comments on the
-<a href="https://lobste.rs/s/mbmn1f/you_should_never_be_angry_at_work">Lobsters thread</a>
-asked a question I had to think about quite a bit:</p>
-<blockquote>
-<p>How can you work in tech right now and <em>not</em> be angry?</p>
-</blockquote>
-<p>In the context of the thread, this was clearly also about AI and agents.  For
-me, the emotions I would expect in tech vis-a-vis these new developments are
-disorientation and anxiety, but not anger.</p>
-<p>Anxiety as an emotion does not require someone to blame.  Right now, I find it
-reasonable to feel anxious about an uncertain future.  Who knows what our
-professions will turn into and what kind of world my kids will find themselves
-in when they enter the workplace?  And if you&#8217;ve been in the industry for a long
-time, will the skills you&#8217;ve spent years acquiring still matter?</p>
-<p>But anger is different from anxiety because anger needs to be directed
-somewhere.  The feeling of anger suggests that somebody or something is doing
-something <em>to you</em>.</p>
-<p>Who are you going to be angry at and why are you angry in the first place?  One
-narrative that is pretty pervasive is that if AI will usher in productivity
-gains, those gains are going to benefit companies rather than employees.  And
-well at least <a href="https://thenextweb.com/news/meta-bosworth-ai-productivity-more-work-not-time-off">someone at Meta
-wants
-that</a>.
-Yet I also find that plenty of people in leadership positions express doubt
-about AI.  They see that an increasing share of their costs is being funneled
-directly to some large AI labs.  They express worries about what will happen to
-their data and whether these large companies will step into their space instead
-of being partners.</p>
-<p>My answer to the question of how you can not be angry in tech is that it&#8217;s by no
-way the most only possible feeling.  First of all, instead of being angry, you
-can simply be unsure.  The feeling of uncertainty is a much more productive
-emotional state because it can lead to curiosity.  Even if you don&#8217;t find what&#8217;s
-happening right now exciting, you can at least find it interesting.  We have
-access to magic machines, and we can poke at them and see what happens.  The
-second way is to feel genuine excitement.  Once you move beyond curiosity, you
-can come away with a newfound feeling of power and freedom.  A lot of the gains
-from AI aren&#8217;t turning into productivity gains that are reflected in company
-profits but they&#8217;re showing up instead in the number of side projects shipped by
-everybody not on their company&#8217;s time.</p>
-<p>The fact that this is happening shows us that owners and founders don&#8217;t
-necessarily know what will happen.  Ownership comes with agency, but it does not
-provide foresight, and this change is disorienting for everybody.  I engage with
-plenty of people who project confidence in public and are much less certain in
-private.  Many of them are placing bets, but they are talking with confidence
-about those bets, trying to keep their business afloat while the ground moves
-under them.  They experience that uncertainty from a position where they can act
-on it, and they are often standing somewhere with a megaphone to get others on
-their side to improve their odds.</p>
-<p>I feel that contradiction myself: I am simultaneously tremendously excited, but
-I am also unsure what will happen next.  I do not know what it will mean to be a
-programmer in the future, and, as the owner of a company, I am also not sure
-where the high ground will be when this all settles.  Much of what I learned
-over the years is changing rapidly, including ideas I considered fundamental to
-my craft and business.  Some days that feels liberating, but on others I wake up
-feeling like the ground is crumbling beneath me.</p>
-<p>Anxiety is an uncomfortable emotion because it acknowledges that you do not know
-what will happen and might not be able to stop it.  On the other hand, anger can
-feel more actionable because, instead of saying &#8220;I don&#8217;t know,&#8221; you already have
-someone to blame.  It turns a loss of control into a comforting story with a
-villain.  But I feel that particularly when it comes to AI, it&#8217;s easy to pick
-the wrong villain because of how disruptive the change is for everyone.  Your
-engineering manager or leadership team might themselves feel uncertain about
-their future and just try to bolster their own confidence by projecting clarity
-and certainty.</p>
-<p>That does not mean there are no villains.  When this all plays out, some will
-profit and many will not.  I&#8217;m afraid we&#8217;re completely ignoring the impact this
-has on society at large, the climate, and the balance of the world as a whole.
-As excited as I am about the technology, I worry about Europe&#8217;s lack of ambition
-and growing dependence on other countries.  I have a lot of complex thoughts
-about what we&#8217;re doing as an industry right now.</p>
-<p>I don&#8217;t know what the future of this industry will look like, and I don&#8217;t know
-who will benefit from it and I don&#8217;t think I&#8217;m alone with that.  However I can
-only urge anyone who feels anger and looks for a villain right to instead remain
-curious instead.  To be curious enough to understand what is changing, excited
-enough to experiment with it.  And then, from what we learn, earn the right to
-decide when resistance is warranted and where to direct it.</p>
 ]]></content>
   </entry>
 </feed>
