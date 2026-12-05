@@ -1,5 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-03T23:59:21+00:00</updated><author><name>Simon Willison</name></author><entry><title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title><link href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/" rel="alternate"/><published>2026-12-03T23:59:21+00:00</published><updated>2026-12-03T23:59:21+00:00</updated><id>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-04T23:54:46+00:00</updated><author><name>Simon Willison</name></author><entry><title>Talk Python: Hello Python 3.15, now we can use 3.11</title><link href="https://simonwillison.net/2026/Dec/4/talk-python/" rel="alternate"/><published>2026-12-04T23:54:46+00:00</published><updated>2026-12-04T23:54:46+00:00</updated><id>https://simonwillison.net/2026/Dec/4/talk-python/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11"&gt;Talk Python: Hello Python 3.15, now we can use 3.11&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - &lt;a href="https://lite.datasette.io/"&gt;Datasette Lite&lt;/a&gt; and &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;, my &lt;a href="https://simonwillison.net/2026/Oct/12/python-3-15/"&gt;post about why Python 3.15 means I can start using Python 3.11&lt;/a&gt;, and plenty of other fun tangents.&lt;/p&gt;
+&lt;p&gt;I got a plug in for the &lt;a href="https://donate.python.org/"&gt;PSF annual fundraiser&lt;/a&gt; and the &lt;a href="https://us.pycon.org/2027/speaking/guidelines/"&gt;Call for Proposals for PyCon US 2027&lt;/a&gt; (deadline is December 19th) at the end as well.
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/python"&gt;python&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/psf"&gt;psf&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/podcast-appearances"&gt;podcast-appearances&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="python"/><category term="datasette"/><category term="datasette-lite"/><category term="psf"/><category term="podcast-appearances"/><category term="datasette-agent"/></entry><entry><title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title><link href="https://simonwillison.net/2026/Dec/4/datasette-lite/" rel="alternate"/><published>2026-12-04T23:34:10+00:00</published><updated>2026-12-04T23:34:10+00:00</updated><id>https://simonwillison.net/2026/Dec/4/datasette-lite/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=NbAp4H3FQms"&gt;Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Datasette Lite at at &lt;a href="https://lite.datasette.io/"&gt;lite.datasette.io&lt;/a&gt; runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and &lt;a href="https://pyodide.org/"&gt;Pyodide&lt;/a&gt;. Here's a video intro to what that can do and why it's useful.&lt;/p&gt;
+&lt;p&gt;Also features data from the &lt;a href="https://2019.thesquirrelcensus.com/"&gt;2019 Squirrel Census&lt;/a&gt;! Here are those squirrels &lt;a href="https://lite.datasette.io/?ref=main&amp;amp;csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&amp;amp;install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&amp;amp;_facet=highlight_fur_color&amp;amp;_facet=eating#map=12.5/40.78343/-73.96661"&gt;on a map in Datasette Lite&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;See the &lt;a href="https://github.com/simonw/datasette-lite/blob/main/README.md"&gt;Datasette Lite documentation&lt;/a&gt; for full coverage of the different options supported by the tool.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="NbAp4H3FQms" js-api="js-api"
+  title="Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+  playlabel="Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="datasette"/><category term="webassembly"/><category term="pyodide"/><category term="datasette-lite"/></entry><entry><title>November sponsors-only newsletter</title><link href="https://simonwillison.net/2026/Dec/4/november/" rel="alternate"/><published>2026-12-04T18:48:52+00:00</published><updated>2026-12-04T18:48:52+00:00</updated><id>https://simonwillison.net/2026/Dec/4/november/</id><summary type="html">
+    &lt;p&gt;I just sent the November edition of my &lt;a href="https://github.com/sponsors/simonw/"&gt;sponsors-only monthly newsletter&lt;/a&gt;. If you are a sponsor (or start a sponsorship now) you can &lt;a href="https://github.com/simonw-private/monthly/blob/main/2026-11-november.md"&gt;access it here&lt;/a&gt;. This month:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;LLM inflection points at AIE Code Summit&lt;/li&gt;
+&lt;li&gt;Engineering impact of LLMs on Lenny's Podcast&lt;/li&gt;
+&lt;li&gt;My month of Claude Fable 5.2&lt;/li&gt;
+&lt;li&gt;External sandboxing for coding agents&lt;/li&gt;
+&lt;li&gt;Claude helped solve the Riemann hypothesis&lt;/li&gt;
+&lt;li&gt;Model releases in November&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;My October newsletter &lt;a href="https://simonwillison.net/newsletters/monthly-2026-10-october/"&gt;can now be seen here&lt;/a&gt;, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/newsletter"&gt;newsletter&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="newsletter"/></entry><entry><title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title><link href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/" rel="alternate"/><published>2026-12-03T23:59:21+00:00</published><updated>2026-12-03T23:59:21+00:00</updated><id>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=i3dfR7xm3iI"&gt;Creating tables and data entry in Datasette (Datasette Advent Day 3)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the "label column" for a table (&lt;a href="https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column"&gt;added in Datasette 1.0a47&lt;/a&gt;), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.&lt;/p&gt;
@@ -478,70 +521,4 @@ Here's an interesting case-study in using GPT-6.2 Astra for historical research,
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/visualization"&gt;visualization&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-charts"&gt;datasette-charts&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="datasette"/><category term="visualization"/><category term="datasette-charts"/></entry><entry><title>datasette-charts 0.2a0</title><link href="https://simonwillison.net/2026/Nov/24/datasette-charts/" rel="alternate"/><published>2026-11-24T04:24:29+00:00</published><updated>2026-11-24T04:24:29+00:00</updated><id>https://simonwillison.net/2026/Nov/24/datasette-charts/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-charts/releases/tag/0.2a0"&gt;datasette-charts 0.2a0&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;I introduced this new charting plugin for Datasette &lt;a href="https://simonwillison.net/2026/Nov/23/datasette-charts/"&gt;yesterday&lt;/a&gt;. Today it's gained integration with &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;, so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools.&lt;/p&gt;
-&lt;p&gt;Here's a demo video, recorded on &lt;a href="https://agent.datasette.io/"&gt;agent.datasette.io&lt;/a&gt;  where you can sign in with GitHub to try the plugin yourself:&lt;/p&gt;
-&lt;figure&gt;
-  &lt;video controls playsinline preload="none"
-         width="1440" height="1080"
-         style="max-width: 100%; height: auto"
-         poster="https://static.simonwillison.net/static/cors-allow/2026/datasette-charts-agent-demo.webp"
-         aria-label="Demo of the Datasette charts agent (silent screen recording)"
-         aria-describedby="charts-demo-desc"&gt;
-    &lt;source src="https://static.simonwillison.net/static/cors-allow/2026/datasette-charts-agent-demo.mp4" type="video/mp4"&gt;
-    &lt;a href="https://static.simonwillison.net/static/cors-allow/2026/datasette-charts-agent-demo.mp4"&gt;Download the video (MP4)&lt;/a&gt;
-  &lt;/video&gt;
-  &lt;figcaption id="charts-demo-desc" style="margin-top: 1em"&gt;
-    I prompt Datasette Agent to "Use #stats to show sqlite-utils downloads over time as a chart" - where typing "#stats" opens a table search box. It shows me a chart inline in the chat, and when I click "Open in the chart builder" it opens the chart in a panel along with the table page. I use the table page to switch to a chart of "datasette", then when I ask the agent "what does the chart show?" it notices that I changed the content in the panel and describes the new Datasette chart to me.
-  &lt;/figcaption&gt;
-&lt;/figure&gt;
-
-&lt;p&gt;Here's &lt;a href="https://gist.github.com/simonw/12646fcc72dddae3d4ac04b496c20af2"&gt;a Markdown export&lt;/a&gt; of the chat from the video.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/visualization"&gt;visualization&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-charts"&gt;datasette-charts&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="datasette-agent"/><category term="datasette"/><category term="visualization"/><category term="datasette-charts"/><category term="sqlite"/></entry><entry><title>datasette-agent 0.7a1</title><link href="https://simonwillison.net/2026/Nov/24/datasette-agent/" rel="alternate"/><published>2026-11-24T03:45:57+00:00</published><updated>2026-11-24T03:45:57+00:00</updated><id>https://simonwillison.net/2026/Nov/24/datasette-agent/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-agent/releases/tag/0.7a1"&gt;datasette-agent 0.7a1&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;A small improvement to &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;: chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state.&lt;/p&gt;
-&lt;p&gt;I built this in order to fix some bugs with the much more exciting &lt;a href="https://simonwillison.net/2026/Nov/24/datasette-charts/"&gt;datasette-charts 0.2a0 release&lt;/a&gt;.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="datasette-agent"/><category term="datasette"/></entry><entry><title>GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</title><link href="https://simonwillison.net/2026/Nov/23/glm-54/" rel="alternate"/><published>2026-11-23T23:40:49+00:00</published><updated>2026-11-23T23:40:49+00:00</updated><id>https://simonwillison.net/2026/Nov/23/glm-54/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://z.ai/blog/glm-5.4"&gt;GLM-5.4: Toward Generalized Coding with Our First Loop Transformer&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;This is the second mention of looped transformers I've seen in the past week - the first was &lt;a href="https://thinkingmachines.ai/news/inkling-2-mini/"&gt;Inkling 2 Mini&lt;/a&gt; from Thinking Machines Lab on November 20th, who said:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Inkling 2 Mini is a looped transformer, running the middle layers of the model three times for every token. This allows the model to apply more reasoning and reach the right answer with fewer tokens, especially on tasks such as agentic coding that depend on reasoning quality.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;GLM 5.4 is not yet available as open weights:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;We plan to open-source the model weights responsibly after completing necessary safety hardening.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;I tried it out using the Z.ai API, for which I had to sign up for their &lt;a href="https://docs.z.ai/devpack/overview"&gt;Coding Plan subscription&lt;/a&gt; because 5.4 cannot currently be accessed through the regular API.&lt;/p&gt;
-&lt;p&gt;It turns out both coding plan and regular API share the same OpenAI-compatible Responses API (at &lt;code&gt;https://api.z.ai/api/v1&lt;/code&gt;), and the API key for the coding plan worked with that and gave me access to the new model.&lt;/p&gt;
-&lt;p&gt;I built a &lt;a href="https://github.com/simonw/llm-glm"&gt;llm-glm plugin&lt;/a&gt;, then realized that &lt;a href="https://github.com/irthomasthomas/llm-zai"&gt;llm-zai&lt;/a&gt; by Tommy Hughes already exists! I've shipped mine purely because &lt;code&gt;llm-zai&lt;/code&gt; doesn't yet support the new model, but I'll likely retire mine once that plugin catches up.&lt;/p&gt;
-&lt;p&gt;Here are &lt;a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2Fae838c5a6837ca0a602c180c07ac0887"&gt;pelicans for GLM-5.4&lt;/a&gt; on low, high, and max. This is the max one:&lt;/p&gt;
-&lt;p&gt;&lt;img alt="It's not great to be honest - the pelican is recognizable, but the bicycle frame has a funny front bar connection post and doesn't look like it would steer." src="https://static.simonwillison.net/static/2026/glm-5.4-max.webp" /&gt;&lt;/p&gt;
-&lt;p&gt;I realized I never ran pelicans for GLM-5.3, so &lt;a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F8826d1366dcc98783c7cbc593f6a6e77"&gt;here those are&lt;/a&gt; for the same effort levels. They look similar in quality to 5.4.&lt;/p&gt;
-&lt;p&gt;It's interesting how &lt;a href="https://simonwillison.net/2026/Apr/7/glm-51/"&gt;GLM 5.1&lt;/a&gt; and &lt;a href="https://simonwillison.net/2026/Jun/17/glm-52/#excellent-pelican-disappointing-opossum"&gt;GLM 5.2&lt;/a&gt; produced radically different pelicans from other models. The pelicans for 5.3 and 5.4 are much more comparable to those I get from OpenAI or Anthropic models - the previous generations had their own distinctive look.&lt;/p&gt;
-&lt;p&gt;I made a &lt;a href="https://static.simonwillison.net/static/2026/glm-pelican-comparison.html"&gt;comparison grid&lt;/a&gt; showing the four generations of GLM pelicans all in one place. The style transition between 5.2 and 5.3 is pretty stark.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="The 5.4 and 5.3 pelicans look similar at all three levels. The 5.2 one is on a cyberpunk bicycle. The 5.1 is much more colorful and animated." src="https://static.simonwillison.net/static/2026/glm-family-4.webp" /&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm"&gt;llm&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pelican-riding-a-bicycle"&gt;pelican-riding-a-bicycle&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm-release"&gt;llm-release&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai-in-china"&gt;ai-in-china&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/glm"&gt;glm&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="llm"/><category term="pelican-riding-a-bicycle"/><category term="llm-release"/><category term="ai-in-china"/><category term="glm"/></entry></feed>
+</summary><category term="datasette"/><category term="visualization"/><category term="datasette-charts"/></entry></feed>
