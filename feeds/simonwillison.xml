@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-04T23:54:46+00:00</updated><author><name>Simon Willison</name></author><entry><title>Talk Python: Hello Python 3.15, now we can use 3.11</title><link href="https://simonwillison.net/2026/Dec/4/talk-python/" rel="alternate"/><published>2026-12-04T23:54:46+00:00</published><updated>2026-12-04T23:54:46+00:00</updated><id>https://simonwillison.net/2026/Dec/4/talk-python/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-05T06:14:18+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Lawrence Lessig</title><link href="https://simonwillison.net/2026/Dec/5/lawrence-lessig/" rel="alternate"/><published>2026-12-05T06:14:18+00:00</published><updated>2026-12-05T06:14:18+00:00</updated><id>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</id><summary type="html">
+    &lt;blockquote cite="https://twitter.com/lessig/status/2117700723345338412"&gt;&lt;p&gt;The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.&lt;/p&gt;
+&lt;p&gt;So why don’t ordinary people get the same privilege? [...]&lt;/p&gt;
+&lt;p&gt;Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://twitter.com/lessig/status/2117700723345338412"&gt;Lawrence Lessig&lt;/a&gt;, Against AI-shaming&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/lawrence-lessig"&gt;lawrence-lessig&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai-ethics"&gt;ai-ethics&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="lawrence-lessig"/><category term="ai-ethics"/><category term="ai"/></entry><entry><title>Talk Python: Hello Python 3.15, now we can use 3.11</title><link href="https://simonwillison.net/2026/Dec/4/talk-python/" rel="alternate"/><published>2026-12-04T23:54:46+00:00</published><updated>2026-12-04T23:54:46+00:00</updated><id>https://simonwillison.net/2026/Dec/4/talk-python/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11"&gt;Talk Python: Hello Python 3.15, now we can use 3.11&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - &lt;a href="https://lite.datasette.io/"&gt;Datasette Lite&lt;/a&gt; and &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;, my &lt;a href="https://simonwillison.net/2026/Oct/12/python-3-15/"&gt;post about why Python 3.15 means I can start using Python 3.11&lt;/a&gt;, and plenty of other fun tangents.&lt;/p&gt;
@@ -502,23 +512,4 @@ Here's an interesting case-study in using GPT-6.2 Astra for historical research,
 
 
 
-</summary><category term="history"/><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="ai-assisted-search"/><category term="deep-blue"/><category term="gpt-6-astra"/></entry><entry><title>datasette-charts 0.2a1</title><link href="https://simonwillison.net/2026/Nov/24/datasette-charts-2/" rel="alternate"/><published>2026-11-24T06:07:19+00:00</published><updated>2026-11-24T06:07:19+00:00</updated><id>https://simonwillison.net/2026/Nov/24/datasette-charts-2/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-charts/releases/tag/0.2a1"&gt;datasette-charts 0.2a1&lt;/a&gt;&lt;/p&gt;
-        &lt;blockquote&gt;
-&lt;p&gt;Minor UI improvements:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Collapsing the &lt;strong&gt;suggested charts&lt;/strong&gt; section now leaves the chart visible.&lt;/li&gt;
-&lt;li&gt;Following a link to a chart opens it with the suggestions collapsed for that visit.&lt;/li&gt;
-&lt;li&gt;On table pages the panel now sits below the "4,235 rows where country = CHN" line.&lt;/li&gt;
-&lt;li&gt;The "Data" table under each chart has been replaced by &lt;strong&gt;Copy TSV&lt;/strong&gt; and &lt;strong&gt;Copy CSV&lt;/strong&gt; buttons.&lt;/li&gt;
-&lt;li&gt;Removed the "Chart this data" item from the table, view and query action menus.&lt;/li&gt;
-&lt;li&gt;More space between lines in chart tooltips.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/blockquote&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/visualization"&gt;visualization&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-charts"&gt;datasette-charts&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="datasette"/><category term="visualization"/><category term="datasette-charts"/></entry></feed>
+</summary><category term="history"/><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="ai-assisted-search"/><category term="deep-blue"/><category term="gpt-6-astra"/></entry></feed>
