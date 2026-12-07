@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-05T23:57:34+00:00</updated><author><name>Simon Willison</name></author><entry><title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title><link href="https://simonwillison.net/2026/Dec/5/datasette-agent/" rel="alternate"/><published>2026-12-05T23:57:34+00:00</published><updated>2026-12-05T23:57:34+00:00</updated><id>https://simonwillison.net/2026/Dec/5/datasette-agent/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-06T21:40:29+00:00</updated><author><name>Simon Willison</name></author><entry><title>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</title><link href="https://simonwillison.net/2026/Dec/6/datasette-apps/" rel="alternate"/><published>2026-12-06T21:40:29+00:00</published><updated>2026-12-06T21:40:29+00:00</updated><id>https://simonwillison.net/2026/Dec/6/datasette-apps/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=nOL3aDkAjZg"&gt;Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.&lt;/p&gt;
+&lt;p&gt;In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.&lt;/p&gt;
+&lt;p&gt;Read more about the plugin in the &lt;a href="https://github.com/datasette/datasette-apps"&gt;datasette-apps README&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="nOL3aDkAjZg" js-api="js-api"
+  title="Datasette Apps - build custom HTML+JS apps against your data in Datasette"
+  playlabel="Play: Datasette Apps - build custom HTML+JS apps against your data in Datasette"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-apps"&gt;datasette-apps&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="datasette"/><category term="datasette-apps"/></entry><entry><title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</title><link href="https://simonwillison.net/2026/Dec/5/datasette-agent/" rel="alternate"/><published>2026-12-05T23:57:34+00:00</published><updated>2026-12-05T23:57:34+00:00</updated><id>https://simonwillison.net/2026/Dec/5/datasette-agent/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=K3cf-0cBg9A"&gt;Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 A video introduction to &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.&lt;/p&gt;
@@ -457,12 +473,4 @@ This additional SQLite tool has been around for a while now - it was added as "e
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/photography"&gt;photography&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/new-york-times"&gt;new-york-times&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/hacker-news"&gt;hacker-news&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/journalism"&gt;journalism&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="photography"/><category term="new-york-times"/><category term="hacker-news"/><category term="journalism"/></entry><entry><title>Quoting Scott Aaronson</title><link href="https://simonwillison.net/2026/Nov/25/scott-aaronson/" rel="alternate"/><published>2026-11-25T23:26:32+00:00</published><updated>2026-11-25T23:26:32+00:00</updated><id>https://simonwillison.net/2026/Nov/25/scott-aaronson/</id><summary type="html">
-    &lt;blockquote cite="https://scottaaronson.blog/?p=10379"&gt;&lt;p&gt;It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you &lt;em&gt;some&lt;/em&gt; idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://scottaaronson.blog/?p=10379"&gt;Scott Aaronson&lt;/a&gt;&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/mathematics"&gt;mathematics&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="mathematics"/><category term="llms"/><category term="ai"/><category term="generative-ai"/></entry></feed>
+</summary><category term="photography"/><category term="new-york-times"/><category term="hacker-news"/><category term="journalism"/></entry></feed>
