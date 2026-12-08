@@ -1168,7 +1168,7 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 <h2 data-faq-published="2026-09-19" class="anchored" data-anchor-id="q-what-model-or-llm-should-i-use-to-build-automated-evals">Q: What model or LLM should I use to build automated evals?</h2>
 <p>First check whether you can test the condition with code assertions. For example, suppose an AI assistant manages your contacts, and you want to test whether it creates a contact when asked. To test this functionality, you can give it a new contact to create, then query the database to check that exactly one matching record exists with the requested details. Using code assertions avoids the need for human labels.</p>
 <p>When a check requires judgment, use an LLM or another machine learning classifier. When using an LLM judge, we recommend using it as a classifier that returns <a href="../../../blog/posts/evals-faq/why-do-you-recommend-binary-passfail-evaluations-instead-of-1-5-ratings-likert-scales.html" target="_blank" rel="noopener">Pass or Fail</a> for the error you want to catch. Whichever model you use, <a href="../../../blog/posts/evals-faq/how-do-i-know-if-i-can-trust-my-automated-eval.html" target="_blank" rel="noopener">validate it</a> against human labels before trusting its decisions.</p>
-<p>For example, you could try Jev from <a href="https://typesafe.ai/" target="_blank" rel="noopener">TypeSafe</a>, BERT, or logistic regression. A different model may be cheaper or faster, and it may agree more or less closely with human labels. Measure these differences on your data to find the model that meets your application’s needs. For example, you might accept slower evaluations if they catch costly failures, or prefer a faster model when you need immediate feedback.</p>
+<p>For example, you could try Jev from <a href="https://typesafe.ai/" target="_blank" rel="noopener">TypeSafe</a>, BERT, or logistic regression. A different model may be cheaper or faster, and it may agree more or less closely with human labels. Measure these differences on your data to find the model that meets your application’s needs. See <a href="../../../blog/posts/decision-model-evals/" target="_blank" rel="noopener">How To Use Decision Models for Evals</a> for a comparison of six decision models on real conversation traces and a guide to tuning decision thresholds. For example, you might accept slower evaluations if they catch costly failures, or prefer a faster model when you need immediate feedback.</p>
 <p>When using an LLM, starting with a powerful model can make it easier to develop the judge’s prompt. Once it works well, try smaller, cheaper models and measure how much accuracy you lose. You can also <a href="../../../blog/posts/evals-faq/can-i-use-the-same-model-for-both-the-main-task-and-evaluation.html" target="_blank" rel="noopener">use the same model as your application</a>.</p>
 <p>An agent can help optimize the judge’s prompt once you have defined the task and labeled examples. Give it a specific failure to detect and a way to measure progress against your labels. “Find all errors and keep improving” is too vague. The agent needs to know what counts as an error and how to tell whether a change helped. Keep a <a href="../../../blog/posts/evals-faq/how-many-examples-do-i-need-for-an-eval.html" target="_blank" rel="noopener">separate test set</a> outside the optimization process to check if the <a href="../../../blog/posts/evals-faq/how-do-i-know-if-i-can-trust-my-automated-eval.html" target="_blank" rel="noopener">judge generalizes</a> to examples it was not tuned against.</p>
 <p><a href="../../../blog/posts/evals-faq/what-model-or-llm-should-i-use-to-build-automated-evals.html" class="faq-individual-link" target="_blank" rel="noopener">↗ Focus view</a></p>
@@ -1185,7 +1185,7 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 </div>
 <p>To understand the validation process described in the flashcard, see <a href="../../../blog/posts/evals-faq/how-do-i-know-if-i-can-trust-my-automated-eval.html" target="_blank" rel="noopener">this post</a>.</p>
 <p>The advantage of a fast inexpensive classifier (like Jev) is that it can make automated prompt tuning significantly cheaper and faster. Prompt tuning involves automatically trying changes to the evaluator’s prompt and checking whether its decisions agree more closely with human labels. <a href="https://arxiv.org/pdf/2507.19457" target="_blank" rel="noopener">GEPA</a> is one example of a prompt tuning algorithm. Prompt tuning can sometimes require hundreds or thousands of evaluations, so a lower cost per run can add up to substantial savings.</p>
-<p>No single classifier is best for every eval. Validation with human labels help you make trade-offs between accuracy, cost, and speed for your application.</p>
+<p>No single classifier is best for every eval. Validation with human labels helps you weigh accuracy against cost and speed for your application. For a benchmark comparing Jev with five other decision models and showing how to tune thresholds, read <a href="../../../blog/posts/decision-model-evals/" target="_blank" rel="noopener">How To Use Decision Models for Evals</a>.</p>
 <p><a href="../../../blog/posts/evals-faq/can-i-use-jev-for-evals.html" class="faq-individual-link" target="_blank" rel="noopener">↗ Focus view</a></p>
 </section>
 <section id="q-how-do-i-know-if-i-can-trust-my-automated-eval" class="level2" data-faq-published="2026-09-19">
@@ -1294,7 +1294,7 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 <p>Start by scrutinizing your product design. It’s often helpful to surface intermediate outputs users can check before a final result. For example, suppose you have an agent that writes a medical report by synthesizing a patient’s medical history. Instead of asking a doctor to provide feedback on the report, show the extracted facts with links to the source material and let doctors correct a fact or resolve conflicting evidence before generating the report. This also keeps the doctor involved and helps them build trust by checking the work as they go. This is a sketch of how such an interface might look:</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://hamel.dev/blog/posts/eval-smell/_static-imgs/09-workers-comp-after.png" class="img-fluid figure-img" style="width:100.0%" alt="ClaimDraft review interface with source-linked findings, controls to resolve contradictions, and an option to add notes before generating a report."></p>
+<p><img src="https://hamel.dev/blog/posts/eval-smell/_static-imgs/09-workers-comp-after.png" class="img-fluid figure-img" loading="lazy" decoding="async" alt="ClaimDraft review interface with source-linked findings, controls to resolve contradictions, and an option to add notes before generating a report." width="1662" height="1242"></p>
 <figcaption>A mockup that guides a doctor through facts and conflicting evidence before generating a report.</figcaption>
 </figure>
 </div>
@@ -1605,10 +1605,10 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 </ol>
 <p>There are no bright-line rules. This decision often requires judgement as opposed to something formulaic. Here’s a visual that can help you think through the tradeoffs:</p>
 <div class="light-content">
-<p><img src="https://hamel.dev/blog/posts/evals-faq/images/how-often-light.png" class="img-fluid" alt="How often to run an eval based on its cost, how many test examples pass, and the business value of catching the error."></p>
+<p><img src="https://hamel.dev/blog/posts/evals-faq/images/how-often-light.png" class="img-fluid" loading="lazy" decoding="async" alt="How often to run an eval based on its cost, how many test examples pass, and the business value of catching the error." width="2370" height="1739"></p>
 </div>
 <div class="dark-content">
-<p><img src="https://hamel.dev/blog/posts/evals-faq/images/how-often-dark.png" class="img-fluid" alt="How often to run an eval based on its cost, how many test examples pass, and the business value of catching the error."></p>
+<p><img src="https://hamel.dev/blog/posts/evals-faq/images/how-often-dark.png" class="img-fluid" loading="lazy" decoding="async" alt="How often to run an eval based on its cost, how many test examples pass, and the business value of catching the error." width="2370" height="1739"></p>
 </div>
 <section id="examples" class="level3">
 <h3 class="anchored" data-anchor-id="examples">Examples</h3>
@@ -1746,7 +1746,7 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 <section id="start-with-retrieval-evaluation" class="level3">
 <h3 class="anchored" data-anchor-id="start-with-retrieval-evaluation">Start with retrieval evaluation</h3>
 <p>The retrieval component is a search problem. Evaluate it using traditional information retrieval (IR) metrics. Common examples include Recall@k (of all relevant documents, how many did you retrieve in the top k?), Precision@k (of the k documents retrieved, how many were relevant?), or MRR (how high up was the first relevant document?). The specific metrics you choose depend on your use case. These metrics are pure search metrics that measure whether you’re finding the right documents (more on this below).</p>
-<p>To evaluate retrieval, create a dataset of queries paired with their relevant documents. Generate this synthetically by taking documents from your corpus, extracting key facts, then generating questions those facts would answer. This reverse process gives you query-document pairs for measuring retrieval performance without manual annotation.</p>
+<p>To evaluate retrieval, create a dataset of queries paired with their relevant documents. Generate this synthetically by taking documents from your corpus, extracting key facts, then generating questions those facts would answer. This reverse process gives you query-document pairs for measuring retrieval performance without manual annotation. For a deeper walkthrough of retrieval metrics and where traditional search benchmarks fall short for RAG, see Nandan Thakur’s session on <a href="../../../notes/llm/rag/p2-evals.html" target="_blank" rel="noopener">modern IR evals for RAG</a> and our <a href="../../../notes/llm/rag/not_dead.html" target="_blank" rel="noopener">Beyond Naive RAG series</a>.</p>
 </section>
 <section id="next-evaluate-generation" class="level3">
 <h3 class="anchored" data-anchor-id="next-evaluate-generation">Next, evaluate generation</h3>
@@ -3642,7 +3642,7 @@ Data Scientist (n.): Person who is better at statistics than any software engine
 
 <p><img src="https://hamel.dev/blog/posts/evals-skills/cover-original.png" class="img-fluid"></p>
 <p>Today, Shreya Shankar and I are publishing <a href="https://github.com/ai-evals-course/evals-skills">evals skills</a>, a set of skills for AI product evals<sup>1</sup>.</p>
-<p>Eval tools often get in the way. They nudge you toward <a href="../../../blog/posts/evals-faq/index.html#q-should-i-use-ready-to-use-evaluation-metrics">generic off-the-shelf metrics</a> and <a href="https://parlance-labs.com/blog/posts/auto-evals.html">fully automated evals</a> before you’ve looked at your data. These skills help you avoid common mistakes we’ve seen helping 50+ companies and teaching students in our <a href="https://maven.com/parlance-labs/evals">AI Evals course</a>.</p>
+<p>Eval tools often get in the way. They nudge you toward <a href="../../../blog/posts/evals-faq/index.html#q-should-i-use-ready-to-use-evaluation-metrics">generic off-the-shelf metrics</a> and <a href="https://parlance-labs.com/blog/posts/auto-evals.html">fully automated evals</a> before you’ve looked at your data. These skills help you avoid common mistakes we’ve seen helping 50+ companies and teaching students in our <a href="https://maven.com/parlance-labs/evals?promoCode=hamel-dev">AI Evals course</a>.</p>
 <section id="why-skills-for-evals" class="level2">
 <h2 class="anchored" data-anchor-id="why-skills-for-evals">Why skills for evals</h2>
 <p>There are many <a href="../../../blog/posts/revenge/index.html">easily avoidable footguns</a> in evals. These skills help you avoid them.</p>
@@ -4657,7 +4657,7 @@ font-style: inherit;">return</span> generate_with_llm(prompt)</span></code></pre
 <p>If you’d like to explore these topics further, here are some resources that might help:</p>
 <ul>
 <li><p><a href="https://hamel.dev/">My blog</a> for more content on AI evaluation and improvement. My other posts dive into more technical detail on topics such as constructing effective LLM judges, implementing evaluation systems, and other aspects of AI development<sup>1</sup>. Also check out the blogs of <a href="https://www.sh-reya.com/">Shreya Shankar</a> and <a href="https://eugeneyan.com/">Eugene Yan</a> who are also great sources of information on these topics.</p></li>
-<li><p>I teach these methods with Shreya Shankar in <strong><a href="https://maven.com/parlance-labs/evals">AI Evals For Engineers &amp; PMs</a></strong>. The course includes practical exercises and office hours.</p></li>
+<li><p>I teach these methods with Shreya Shankar in <strong><a href="https://maven.com/parlance-labs/evals?promoCode=hamel-dev">AI Evals For Engineers &amp; PMs</a></strong>. The course includes practical exercises and office hours.</p></li>
 </ul>
 
 
@@ -6043,6 +6043,19 @@ font-style: inherit;">}</span></span></code></pre></div></div>
 <center>
 <a href="https://parlance-labs.com/education" target="_blank">Course Website</a>
 </center>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The most important skill covered in this course is how to evaluate AI systems, which has since become my main focus. <a href="https://www.sh-reya.com/">Shreya Shankar</a> and I now teach <a href="https://maven.com/parlance-labs/evals?promoCode=hamel-dev">AI Evals for Engineers and PMs</a>, a live cohort course with office hours and hands-on exercises. You can also read our free <a href="../../../blog/posts/evals-faq/">AI Evals Guide</a>.</p>
+</div>
 </div>
 </section>
 </section>
