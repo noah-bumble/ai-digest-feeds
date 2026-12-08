@@ -1,5 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-07T05:33:18+00:00</updated><author><name>Simon Willison</name></author><entry><title>LLM UI Smells &amp; How to Avoid Them</title><link href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" rel="alternate"/><published>2026-12-07T05:33:18+00:00</published><updated>2026-12-07T05:33:18+00:00</updated><id>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-07T23:57:32+00:00</updated><author><name>Simon Willison</name></author><entry><title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title><link href="https://simonwillison.net/2026/Dec/7/llm/" rel="alternate"/><published>2026-12-07T23:57:32+00:00</published><updated>2026-12-07T23:57:32+00:00</updated><id>https://simonwillison.net/2026/Dec/7/llm/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=Sseapp4W3yk"&gt;The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+I've expanded the scope of my &lt;a href="https://datasette.io/advent"&gt;advent calendar series&lt;/a&gt; to include other projects in the wider Datasette ecosystem, so today's video is about &lt;a href="https://llm.datasette.io/"&gt;LLM&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I demonstrate the two biggest features to land in LLM this year, both &lt;a href="https://llm.datasette.io/en/stable/changelog.html#openai-responses-api-and-reasoning"&gt;from LLM 0.32 in August&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.&lt;/p&gt;
+&lt;p&gt;The second is the &lt;a href="https://llm.datasette.io/en/stable/other-models.html#run-against-an-endpoint-without-configuring-it"&gt;llm openai endpoint&lt;/a&gt; command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to &lt;code&gt;uvx&lt;/code&gt; you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via &lt;code&gt;llama-server&lt;/code&gt; describe &lt;a href="https://static.simonwillison.net/static/2026/pelicans.jpg"&gt;a photograph&lt;/a&gt; I took of some pelicans:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;uvx llm openai endpoint http://localhost:8080/v1 \
+  --model Qwen4-35B-A3B \
+  'describe this photo' -a pelicans.jpg --responses
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The video also includes a demo of a feature I &lt;a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/"&gt;added to datasette-llm&lt;/a&gt; today: an interface for managing with models are available within LLM for which purposes.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="Sseapp4W3yk" js-api="js-api"
+  title="The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)"
+  playlabel="Play: The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm"&gt;llm&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="ai"/><category term="datasette"/><category term="openai"/><category term="generative-ai"/><category term="llms"/><category term="llm"/><category term="datasette-agent"/></entry><entry><title>A web app for running live transcription through Cohere Transcribe 2</title><link href="https://simonwillison.net/2026/Dec/7/transcribe-2/" rel="alternate"/><published>2026-12-07T21:46:56+00:00</published><updated>2026-12-07T21:46:56+00:00</updated><id>https://simonwillison.net/2026/Dec/7/transcribe-2/</id><summary type="html">
+    &lt;p&gt;Cohere &lt;a href="https://cohere.com/blog/transcribe-2"&gt;released their new Transcribe 2 family&lt;/a&gt; of speech-to-text models this morning - two models, one full-sized and one "nano" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.&lt;/p&gt;
+&lt;p&gt;The new models score well on &lt;a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard"&gt;the Hugging Face OpenASR leaderboard&lt;/a&gt;. The &lt;a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0/tree/main"&gt;full model&lt;/a&gt; is 4.32GB while &lt;a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano/tree/main"&gt;the Nano model&lt;/a&gt; is just 933MB. Cohere are running &lt;a href="https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0"&gt;a live demo here&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;I read about the new models on my phone this morning, and since I have &lt;a href="https://code.claude.com/docs/en/remote-control"&gt;Claude Code Remote Control&lt;/a&gt; configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.&lt;/p&gt;
+
+&lt;p&gt;After some iteration - almost all of it through my phone, previewing the app via  &lt;a href="https://tailscale.com"&gt;Tailscale&lt;/a&gt; - I had something that worked really well.&lt;/p&gt;
+
+&lt;p&gt;The code is at &lt;a href="https://github.com/simonw/cohere-transcribe-ui"&gt;simonw/cohere-transcribe-ui&lt;/a&gt;. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp" alt="Screenshot of a web app interface for audio transcription. Heading: &amp;quot;Cohere Transcribe 2&amp;quot;. Subheading: &amp;quot;Cohere Transcribe 2 · running locally on mps&amp;quot;. A dashed-border drop zone reads &amp;quot;Drop an audio or video file here&amp;quot; with three buttons: &amp;quot;Choose file&amp;quot;, &amp;quot;Record from microphone&amp;quot;, &amp;quot;Live transcription&amp;quot;. Below are controls: &amp;quot;Model&amp;quot; dropdown set to &amp;quot;Nano (450M)&amp;quot;, &amp;quot;Language&amp;quot; dropdown set to &amp;quot;Auto-detect&amp;quot;, &amp;quot;Mode&amp;quot; dropdown set to &amp;quot;Verbatim (keep fillers)&amp;quot;, a checked checkbox labeled &amp;quot;Word timestamps&amp;quot;, a blue &amp;quot;Transcribe&amp;quot; button, and a greyed-out &amp;quot;Compare models&amp;quot; button." /&gt;&lt;/p&gt;
+
+&lt;p&gt;The best feature is the &lt;strong&gt;live transcription&lt;/strong&gt; mode, which displays results directly as you talk.&lt;/p&gt;
+
+&lt;p&gt;Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.&lt;/p&gt;
+&lt;p&gt;Here's &lt;a href="https://www.youtube.com/watch?v=Zru_YHvgCFM"&gt;a video demo&lt;/a&gt; showing that in action. The UI occasionally has to replace a word - "ocean" becoming "oceonography" for example - when the extended audio clip reveals that the original guess was incorrect.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="Zru_YHvgCFM" js-api="js-api"
+  title="A web UI for the Cohere Transcribe 2 speech to text models"
+  playlabel="Play: A web UI for the Cohere Transcribe 2 speech to text models"
+&gt; &lt;/lite-youtube&gt;&lt;/p&gt;
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/projects"&gt;projects&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cohere"&gt;cohere&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/vibe-coding"&gt;vibe-coding&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/claude-code"&gt;claude-code&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/speech-to-text"&gt;speech-to-text&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="projects"/><category term="youtube"/><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="cohere"/><category term="vibe-coding"/><category term="claude-code"/><category term="speech-to-text"/></entry><entry><title>datasette-llm 0.3a0</title><link href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/" rel="alternate"/><published>2026-12-07T07:03:41+00:00</published><updated>2026-12-07T07:03:41+00:00</updated><id>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-llm/releases/tag/0.3a0"&gt;datasette-llm 0.3a0&lt;/a&gt;&lt;/p&gt;
+        &lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Users with the new &lt;code&gt;manage-llm-models&lt;/code&gt; permission can choose the default model for each purpose, and which models are allowed or blocked, at &lt;code&gt;/-/llm&lt;/code&gt;. Settings in &lt;code&gt;datasette.yaml&lt;/code&gt; take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. &lt;a href="https://github.com/datasette/datasette-llm/pull/14"&gt;#14&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Today's &lt;a href="https://simonwillison.net/2026/Dec/7/llm/"&gt;advent calendar video&lt;/a&gt; includes a demo of this feature &lt;a href="https://www.youtube.com/watch?v=Sseapp4W3yk&amp;amp;t=266s"&gt;at 4m26s&lt;/a&gt;. It looks like this:&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/datasette-llm-ui.webp" alt="Screenshot of a Datasette settings page. Manage LLMs. Choose which models Datasette plugins can use. Available models. Plugins can use: radio options &amp;quot;Every installed model that has an API key&amp;quot; (unselected) and &amp;quot;Only the models I choose&amp;quot; (selected), followed by removable chips for gpt-6-luna, gpt-6.2-astra and gpt-6.2-sol, and a &amp;quot;Choose models...&amp;quot; button. Default model: dropdown set to gpt-6-luna. API keys: checked checkbox &amp;quot;Hide models that don't have an API key&amp;quot;. A highlighted note reads: With these settings plugins can use 3 models, and will use gpt-6-luna unless they pick a different one. Purposes. Some plugins tell Datasette what they need a model for, such as writing SQL or extracting data. Each of those purposes is listed here. They use the settings above unless you change them, and a purpose can always use its own default model. A collapsed row: agent - Agent chat assistant for exploring and querying data - defaults to gpt-6-luna · 3 models enabled. A blue Save button, a &amp;quot;Clear settings made here&amp;quot; button, and the text: Last changed 2026-12-08T00:31:00Z by root. Change history. Every save on this page, newest first. 2026-12-08 00:31:00 UTC · root. Default model set to gpt-6-luna. Switched to only these models: gpt-6-luna, gpt-6.2-astra, gpt-6.2-sol"&gt;&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/llm"&gt;llm&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="llm"/><category term="datasette"/></entry><entry><title>LLM UI Smells &amp; How to Avoid Them</title><link href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/" rel="alternate"/><published>2026-12-07T05:33:18+00:00</published><updated>2026-12-07T05:33:18+00:00</updated><id>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"&gt;LLM UI Smells &amp;amp; How to Avoid Them&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 Everyone is familiar with the tells of LLM-generated text - "worth naming", "No X, no Y", "that's why X mattered", &lt;a href="https://tools.simonwillison.net/llm-cliche-highlighter"&gt;etc&lt;/a&gt;. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.&lt;/p&gt;
@@ -447,38 +508,4 @@ Huge new feature for AT Protocol, the open protocol standard and network used by
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette-charts"&gt;datasette-charts&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/visualization"&gt;visualization&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="datasette-charts"/><category term="datasette"/><category term="visualization"/><category term="datasette-lite"/></entry><entry><title>datasette-mcp 0.4</title><link href="https://simonwillison.net/2026/Nov/27/datasette-mcp/" rel="alternate"/><published>2026-11-27T00:26:17+00:00</published><updated>2026-11-27T00:26:17+00:00</updated><id>https://simonwillison.net/2026/Nov/27/datasette-mcp/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-mcp/releases/tag/0.4"&gt;datasette-mcp 0.4&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;Fixed for compatibility with &lt;a href="https://docs.datasette.io/en/latest/changelog.html#a44-2026-11-22"&gt;Datasette 1.0a44&lt;/a&gt;.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/model-context-protocol"&gt;model-context-protocol&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="model-context-protocol"/><category term="datasette"/></entry><entry><title>Quoting Jack Despain Zhou</title><link href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou/" rel="alternate"/><published>2026-11-26T15:09:31+00:00</published><updated>2026-11-26T15:09:31+00:00</updated><id>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</id><summary type="html">
-    &lt;blockquote cite="https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude"&gt;&lt;p&gt;Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, &lt;em&gt;and I see Claude&lt;/em&gt;.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://www.tracingwoodgrains.com/p/spitting-in-the-face-of-glaude"&gt;Jack Despain Zhou&lt;/a&gt;, Spitting in the Face of Glaude&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai-misuse"&gt;ai-misuse&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/claude"&gt;claude&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="ai-misuse"/><category term="claude"/><category term="generative-ai"/><category term="ai"/><category term="llms"/></entry><entry><title>sqlite3_rsync: Database Remote-Copy Tool For SQLite</title><link href="https://simonwillison.net/2026/Nov/26/sqlite3-rsync/" rel="alternate"/><published>2026-11-26T06:08:25+00:00</published><updated>2026-11-26T06:08:25+00:00</updated><id>https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.sqlite.org/rsync.html"&gt;sqlite3_rsync: Database Remote-Copy Tool For SQLite&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-This additional SQLite tool has been around for a while now - it was added as "experimental" &lt;a href="https://www.sqlite.org/releaselog/3_47_0.html"&gt;in SQLite 3.47.0 in October 2024&lt;/a&gt; and enhanced in &lt;a href="https://www.sqlite.org/releaselog/3_50_0.html"&gt;SQLite 3.50.0 in May 2025&lt;/a&gt;. It was only today that I understood one of its most attractive characteristics.&lt;/p&gt;
-&lt;p&gt;Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the &lt;a href="https://www.sqlite.org/backup.html"&gt;backup API&lt;/a&gt; or &lt;a href="https://www.sqlite.org/lang_vacuum.html#vacuuminto"&gt;VACUUM INTO&lt;/a&gt;. In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck.&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;sqlite3_rsync&lt;/code&gt; can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy!&lt;/p&gt;
-&lt;p&gt;It's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;The core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;strong&gt;Update&lt;/strong&gt;: Hah! Turns out &lt;a href="https://simonwillison.net/2024/Oct/4/sqlite-rsync/"&gt;I wrote about this application of sqlite_rsync&lt;/a&gt; back in October 2024 when the tool was first released.
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/backups"&gt;backups&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="backups"/><category term="sqlite"/></entry></feed>
+</summary><category term="datasette-charts"/><category term="datasette"/><category term="visualization"/><category term="datasette-lite"/></entry></feed>
