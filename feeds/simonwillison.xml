@@ -1,5 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-08T23:58:28+00:00</updated><author><name>Simon Willison</name></author><entry><title>The Datasette JSON API (Datasette Advent Day 8)</title><link href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/" rel="alternate"/><published>2026-12-08T23:58:28+00:00</published><updated>2026-12-08T23:58:28+00:00</updated><id>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-09T05:52:48+00:00</updated><author><name>Simon Willison</name></author><entry><title>datasette 1.0a48</title><link href="https://simonwillison.net/2026/Dec/9/datasette/" rel="alternate"/><published>2026-12-09T05:52:48+00:00</published><updated>2026-12-09T05:52:48+00:00</updated><id>https://simonwillison.net/2026/Dec/9/datasette/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/datasette/releases/tag/1.0a48"&gt;datasette 1.0a48&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;Another substantial feature release for the Datasette alpha series:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo &lt;a href="https://github.com/simonw/datasette/pull/3174"&gt;in the PR&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;A much improved UI for creating restricted API tokens. I &lt;a href="https://www.youtube.com/watch?v=bCYrY5N1Rzo&amp;amp;t=157s"&gt;demonstrated that one&lt;/a&gt; in yesterday's advent calendar video.&lt;/li&gt;
+&lt;li&gt;Users with the &lt;code&gt;trust-query&lt;/code&gt; permission can now created &lt;a href="https://docs.datasette.io/en/latest/sql_queries.html#trusted-stored-queries"&gt;trusted stored queries&lt;/a&gt; through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables.&lt;/li&gt;
+&lt;li&gt;Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. &lt;a href="https://github.com/simonw/datasette/pull/3184"&gt;Video in PR&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;You can now configure Datasette to &lt;a href="https://docs.datasette.io/en/latest/configuration.html#configuration-reference-cors"&gt;allow CORS requests&lt;/a&gt; from a specific list of domains.&lt;/li&gt;
+&lt;/ul&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/cors"&gt;cors&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/annotated-release-notes"&gt;annotated-release-notes&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="cors"/><category term="datasette"/><category term="annotated-release-notes"/></entry><entry><title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title><link href="https://simonwillison.net/2026/Dec/9/dbshare-town/" rel="alternate"/><published>2026-12-09T04:01:29+00:00</published><updated>2026-12-09T04:01:29+00:00</updated><id>https://simonwillison.net/2026/Dec/9/dbshare-town/</id><summary type="html">
+    &lt;p&gt;&lt;a href="https://dbshare.town/"&gt;dbshare.town&lt;/a&gt; by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's &lt;a href="https://atproto.com"&gt;AT Protocol&lt;/a&gt; distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. &lt;strong&gt;dbshare.town&lt;/strong&gt; uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new &lt;a href="https://atproto.com/guides/spaces"&gt;Spaces mechanism&lt;/a&gt;, which entered public beta &lt;a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live"&gt;on December 1st&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Here's what I see when I'm signed in:&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/dbshare-squirrels.webp" alt="Screenshot of the dbshare.town web app. Top navigation: dbshare.town logo, Explore, a &amp;quot;+ New database&amp;quot; button and a user avatar menu. Heading: Publish SQLite databases to your PDS. Text: dbshare.town is a place to share databases you create or curate: city budgets, bird counts, side-project scrapers. Your databases live in your own ATProto account (highlighted), under the handle you already use. Find what others have published, like the ones you love, and open any of them in the browser to start digging. To the right is a large blue circle logo showing a building with a flag. Tabs: Explore, Your databases 2 (selected), Liked 0. A filter bar reads: All 2 · Public 1 · Private 1. First database: 2018 Central Park Squirrel Census, with a green &amp;quot;listed&amp;quot; badge - From https://github.com/mine-cetinkaya-rundel/nycsqui (truncated) - 616.0 KB · CC0 1.0 Universal · Created just now - with links Open in, Edit, Delete. The &amp;quot;Open in&amp;quot; menu is expanded showing: lite.datasette.io Datasette Lite, pdsls.dev the raw record, Blob URL downloads the file. Second database: fitness-data, with a padlock &amp;quot;private&amp;quot; badge - 956.0 KB · Created 4 days ago - with links Edit, Delete." style="max-width: 100%;" /&gt;&lt;/p&gt;
+&lt;p&gt;I've shared a copy of the &lt;a href="https://github.com/mine-cetinkaya-rundel/nycsquirrels18"&gt;NYC squirrel census&lt;/a&gt;, compiled into a SQLite database. You can see the &lt;a href="https://dbshare.town/@simonwillison.net/3n46v7zz7ud2d"&gt;dbshare.town page for that here&lt;/a&gt;, but note that the actual data is stored in my PDS. If you click the "Open in Datasette Lite" link you'll get a URL like this one:&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db"&gt;https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Which decodes to:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;amp;name=/3n46v7zz7ud2d.db&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;That URL for retrieving the SQLite database file from my PDS is stable - the &lt;code&gt;?did=&lt;/code&gt; is my identity, the &lt;code&gt;&amp;amp;cid=&lt;/code&gt; is a content hash. I'm not sure what &lt;code&gt;&amp;amp;name=&lt;/code&gt; is for, it's not &lt;a href="https://atp.readthedocs.io/en/latest/models/com/atproto/sync/getBlob/"&gt;listed in the getBlob documentation&lt;/a&gt; - maybe it's there just to ensure the URL ends in &lt;code&gt;.db&lt;/code&gt;?&lt;/p&gt;
+&lt;p&gt;Bluesky's PDS serves open CORS headers (confirmed by my &lt;a href="https://tools.simonwillison.net/cors-fetch#url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db"&gt;CORS fetch tester tool&lt;/a&gt;), which means client-side web apps &lt;a href="https://simonwillison.net/2026/Nov/17/datasette-lite/"&gt;like Datasette Lite&lt;/a&gt; can directly access files that are hosted there.&lt;/p&gt;
+&lt;h4 id="outsourcing-file-hosting-to-someone-else"&gt;Outsourcing file hosting to someone else&lt;/h4&gt;
+&lt;p&gt;Hosting files for other people is a risky business, especially as a free, volunteer-run service. &lt;a href="https://denise.dreamwidth.org/91757.html" title="A guide to potential liability pitfalls for people running a Mastodon instance"&gt;A guide to potential liability pitfalls for people running a Mastodon instance&lt;/a&gt; is a handy description of some of the challenges involved.&lt;/p&gt;
+&lt;p&gt;A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice.&lt;/p&gt;
+&lt;p&gt;Apps like &lt;code&gt;dbshare.town&lt;/code&gt; work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service!&lt;/p&gt;
+&lt;h4 id="a-bit-more-on-how-it-works"&gt;A bit more on how it works&lt;/h4&gt;
+&lt;p&gt;You sign into &lt;code&gt;dbshare.town&lt;/code&gt; using your AT Protocol handle (mine is &lt;code&gt;simonwillison.net&lt;/code&gt;) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog:&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/atproto-dbshare.webp" alt="Screenshot of a Bluesky authorization dialog. Below the blue Bluesky butterfly logo: Authorize. Grant access to your account: @simonwillison.net. https://dbshare.town/client-metadata.json wants to access your account. Repository: Publish changes. Spaces: town.dbshare.vault spaces you own, with three permission badges: Read own data, Write, Manage. A yellow warning box reads: Spaces can hold private data. Use caution when granting apps access. Subject to the app's terms of service and privacy policy. Two buttons: Deny access and a blue Authorize button." style="max-width: 100%;" /&gt;&lt;/p&gt;
+&lt;p&gt;Note that it's requesting Spaces access to &lt;strong&gt;town.dbshare.vault&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;If you view that &lt;a href="https://dbshare.town/client-metadata.json"&gt;dbshare.town/client-metadata.json&lt;/a&gt; file you can see the encoded scopes it's requesting, pretty-printed here:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;atproto
+repo:town.dbshare.database
+repo:town.dbshare.like
+repo:town.dbshare.profile
+blob:application/x-sqlite3
+blob:image/*
+space:town.dbshare.vault
+  ?collection=town.dbshare.database
+  &amp;amp;action=read_self
+  &amp;amp;action=create
+  &amp;amp;action=update
+  &amp;amp;action=delete
+  &amp;amp;manage=create
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Those &lt;code&gt;repo:town.dbshare.&lt;/code&gt; scopes define collections in the user's repository (a "content-addressed Merkle-tree", &lt;a href="https://atproto.com/specs/repository"&gt;for what it's worth&lt;/a&gt;) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the &lt;code&gt;dbshare.town&lt;/code&gt; service.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;blob:&lt;/code&gt; scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image.&lt;/p&gt;
+&lt;p&gt;The &lt;code&gt;space:town.dbshare.vault&lt;/code&gt; bit is &lt;a href="https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data#oauth-scopes"&gt;documented here&lt;/a&gt;. A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it.&lt;/p&gt;
+&lt;h4 id="cors-enabled-file-uploads"&gt;CORS-enabled file uploads&lt;/h4&gt;
+&lt;p&gt;I uploaded a new file through the &lt;code&gt;dbshare.town&lt;/code&gt; UI and used "copy as curl" to grab the request made by my browser. The uploaded data went directly to my PDS via the &lt;code&gt;com.atproto.repo.uploadBlob&lt;/code&gt; method:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \
+  -X 'POST' \
+  -H 'Content-Type: application/x-sqlite3' \
+  -H 'Accept: */*' \
+  -H 'Authorization: DPoP eyJ0e...' \
+  -H 'Sec-Fetch-Site: cross-site' \
+  -H 'Sec-Fetch-Mode: cors' \
+  -H 'Origin: https://dbshare.town' \
+  -H 'Content-Length: 835584' \
+  -H 'DPoP: eyJhb...' \
+  -H 'Priority: u=3, i' \
+  -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \
+  --data-raw $'SQLite format 3\x00\x10\x00...'
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability.&lt;/p&gt;
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/alex-garcia"&gt;alex-garcia&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cors"&gt;cors&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="sqlite"/><category term="datasette-lite"/><category term="alex-garcia"/><category term="cors"/><category term="bluesky"/></entry><entry><title>The Datasette JSON API (Datasette Advent Day 8)</title><link href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/" rel="alternate"/><published>2026-12-08T23:58:28+00:00</published><updated>2026-12-08T23:58:28+00:00</updated><id>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=bCYrY5N1Rzo"&gt;The Datasette JSON API (Datasette Advent Day 8)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 A video introduction to the &lt;a href="https://docs.datasette.io/en/latest/json_api.html"&gt;Datasette 1.0 alpha JSON API&lt;/a&gt;, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.&lt;/p&gt;
@@ -17,7 +90,7 @@ A video introduction to the &lt;a href="https://docs.datasette.io/en/latest/json
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://robert.wittams.com/posts/earshot/"&gt;Earshot: speech to text that stays on your device&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 I &lt;a href="https://simonwillison.net/2026/Dec/7/transcribe-2/"&gt;wrote about Cohere Transcript 2 Nano&lt;/a&gt; yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...&lt;/p&gt;
-&lt;p&gt;... or so I thought. Robert Wittams used Opus 5.5 to help &lt;a href="https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"&gt;port the model to ONNX&lt;/a&gt; and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's &lt;a href="https://huggingface.co/spaces/rjwittams/earshot"&gt;the Hugging Face Spaces demo&lt;/a&gt;, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!
+&lt;p&gt;... or so I thought. Robert Wittams used Opus 5.5 to help &lt;a href="https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"&gt;port the model to ONNX&lt;/a&gt; and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's &lt;a href="https://huggingface.co/spaces/rjwittams/earshot"&gt;the Hugging Face Spaces demo&lt;/a&gt;, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!
 
     &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href="https://twitter.com/rjwittams/status/2130394749550924055"&gt;@rjwittams&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 
@@ -34,7 +107,20 @@ I &lt;a href="https://simonwillison.net/2026/Dec/7/transcribe-2/"&gt;wrote about
 
 
 
-</summary><category term="anthropic"/><category term="claude"/><category term="ai"/><category term="llms"/><category term="ai-ethics"/><category term="generative-ai"/><category term="ai-security-research"/><category term="cryptography"/></entry><entry><title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title><link href="https://simonwillison.net/2026/Dec/7/llm/" rel="alternate"/><published>2026-12-07T23:57:32+00:00</published><updated>2026-12-07T23:57:32+00:00</updated><id>https://simonwillison.net/2026/Dec/7/llm/</id><summary type="html">
+</summary><category term="anthropic"/><category term="claude"/><category term="ai"/><category term="llms"/><category term="ai-ethics"/><category term="generative-ai"/><category term="ai-security-research"/><category term="cryptography"/></entry><entry><title>datasette 0.65.7</title><link href="https://simonwillison.net/2026/Dec/8/datasette/" rel="alternate"/><published>2026-12-08T03:34:43+00:00</published><updated>2026-12-08T03:34:43+00:00</updated><id>https://simonwillison.net/2026/Dec/8/datasette/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/datasette/releases/tag/0.65.7"&gt;datasette 0.65.7&lt;/a&gt;&lt;/p&gt;
+        &lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed an exception caused by a POST to a non-write canned query. (&lt;a href="https://github.com/simonw/datasette/issues/3172"&gt;#3172&lt;/a&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="datasette"/></entry><entry><title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title><link href="https://simonwillison.net/2026/Dec/7/llm/" rel="alternate"/><published>2026-12-07T23:57:32+00:00</published><updated>2026-12-07T23:57:32+00:00</updated><id>https://simonwillison.net/2026/Dec/7/llm/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=Sseapp4W3yk"&gt;The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 I've expanded the scope of my &lt;a href="https://datasette.io/advent"&gt;advent calendar series&lt;/a&gt; to include other projects in the wider Datasette ecosystem, so today's video is about &lt;a href="https://llm.datasette.io/"&gt;LLM&lt;/a&gt;.&lt;/p&gt;
@@ -117,7 +203,19 @@ Everyone is familiar with the tells of LLM-generated text - "worth naming", "No 
 
 
 
-</summary><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="claude"/></entry><entry><title>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</title><link href="https://simonwillison.net/2026/Dec/6/datasette-apps/" rel="alternate"/><published>2026-12-06T21:40:29+00:00</published><updated>2026-12-06T21:40:29+00:00</updated><id>https://simonwillison.net/2026/Dec/6/datasette-apps/</id><summary type="html">
+</summary><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="claude"/></entry><entry><title>Datasette release notes to Markdown</title><link href="https://simonwillison.net/2026/Dec/7/datasette-release-notes/" rel="alternate"/><published>2026-12-07T02:22:36+00:00</published><updated>2026-12-07T02:22:36+00:00</updated><id>https://simonwillison.net/2026/Dec/7/datasette-release-notes/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Tool:&lt;/strong&gt; &lt;a href="https://tools.simonwillison.net/datasette-release-notes"&gt;Datasette release notes to Markdown&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;Another deeply specific tool. Datasette's changelog is maintained &lt;a href="https://github.com/simonw/datasette/blob/main/docs/changelog.rst"&gt;as a changelog.rst file&lt;/a&gt;, but I like to publish those release notes in parallel as Markdown through GitHub's "releases" feature.&lt;/p&gt;
+&lt;p&gt;That means I need to convert reStructuredText to Markdown. I had previously used my &lt;a href="https://tools.simonwillison.net/rich-text-to-markdown"&gt;Rich text to Markdown&lt;/a&gt; tool for this - copying the rendered release notes in to get Markdown back out again - but I still had to do manual cleanup on that every time I used it.&lt;/p&gt;
+&lt;p&gt;I now have a page I can visit which uses Pyodide to run Sphinx against the latest copy of the rST release notes, fetched directly from GitHub.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://tools.simonwillison.net/datasette-release-notes"&gt;&lt;img alt="Screenshot of a web tool titled &amp;quot;Datasette release notes to Markdown&amp;quot;, which converts a release from the Datasette changelog into Markdown for a GitHub release. It has two text inputs, one for a changelog.rst URL and one for an objects.inv URL, each pre-filled with a default, followed by a blue Convert button. Below that, a Release dropdown has 1.0a48 (2026-12-08) selected, and a Markdown section with a &amp;quot;View in docs&amp;quot; link shows a monospace text area containing the generated release notes, starting with a summary paragraph and a &amp;quot;### Table filter form&amp;quot; heading." src="https://static.simonwillison.net/static/2026/release-notes-to-markdown.webp" /&gt;&lt;/a&gt;&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/markdown"&gt;markdown&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/sphinx-docs"&gt;sphinx-docs&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/python"&gt;python&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/restructuredtext"&gt;restructuredtext&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="markdown"/><category term="pyodide"/><category term="datasette"/><category term="sphinx-docs"/><category term="python"/><category term="restructuredtext"/></entry><entry><title>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</title><link href="https://simonwillison.net/2026/Dec/6/datasette-apps/" rel="alternate"/><published>2026-12-06T21:40:29+00:00</published><updated>2026-12-06T21:40:29+00:00</updated><id>https://simonwillison.net/2026/Dec/6/datasette-apps/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=nOL3aDkAjZg"&gt;Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.&lt;/p&gt;
@@ -387,118 +485,4 @@ Huge new feature for AT Protocol, the open protocol standard and network used by
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="datasette"/></entry><entry><title>Week Progress</title><link href="https://simonwillison.net/2026/Nov/30/week-progress/" rel="alternate"/><published>2026-11-30T19:57:27+00:00</published><updated>2026-11-30T19:57:27+00:00</updated><id>https://simonwillison.net/2026/Nov/30/week-progress/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Tool:&lt;/strong&gt; &lt;a href="https://tools.simonwillison.net/week-progress"&gt;Week Progress&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Week progress dashboard showing 73.52% complete. A horizontal progress bar, labeled Wed through the following Wed, is filled with a blue-to-purple gradient up to partway through Monday. Four cards below read: Time remaining 1d 20h 29m 02s; Time elapsed 5d 3h 30m 57s; Week started Wed, Nov 25 at 11:00 AM; Week ends Wed, Dec 2 at 11:00 AM." src="https://static.simonwillison.net/static/2026-11-30/image_crop_1896x888_w1896_q1.0.webp" /&gt;&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/anthropic"&gt;anthropic&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/tools"&gt;tools&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="anthropic"/><category term="tools"/></entry><entry><title>Lenny's Podcast: Coding is solved—now what do we do?</title><link href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" rel="alternate"/><published>2026-11-29T23:58:09+00:00</published><updated>2026-11-29T23:58:09+00:00</updated><id>https://simonwillison.net/2026/Nov/29/lennys-podcast/</id><summary type="html">
-    &lt;p&gt;I made &lt;a href="https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do"&gt;my second appearance&lt;/a&gt; on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to &lt;a href="https://simonwillison.net/2026/Apr/2/lennys-podcast/"&gt;our conversation back in April&lt;/a&gt;. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.&lt;/p&gt;
-&lt;p&gt;At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]&lt;/p&gt;
-&lt;p&gt;But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;And on fears of AI takeover (at &lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=3889s"&gt;1:04:49&lt;/a&gt;:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;The one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen.&lt;/p&gt;
-&lt;p&gt;And human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on.&lt;/p&gt;
-&lt;p&gt;If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening.&lt;/p&gt;
-&lt;p&gt;That's a very optimistic take on all of this. But I do think it's important to remember that &lt;strong&gt;stuff does not just happen to people, people happen to everything else&lt;/strong&gt;.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;We covered a whole lot of ground in the episode. Here's &lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso"&gt;the YouTube version&lt;/a&gt;:&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="izuAcwXLDso" js-api="js-api"
-  title="Coding is solved: Now what do we do?"
-  playlabel="Play: Coding is solved: Now what do we do?"
-&gt; &lt;/lite-youtube&gt;&lt;/p&gt;
-
-&lt;p&gt;Here's a Claude-assisted index of other interesting topics we covered:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=437s"&gt;7:17&lt;/a&gt; AI mania&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=660s"&gt;11:00&lt;/a&gt; The game that got fun overnight&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=873s"&gt;14:33&lt;/a&gt; Maybe robots don't need world models&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=1035s"&gt;17:15&lt;/a&gt; Finding the beep in the box&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=1358s"&gt;22:38&lt;/a&gt; Advice for building a game: Three.js, mobile-friendly, and Robot Love&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=1694s"&gt;28:14&lt;/a&gt; The default moat is gone&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=2058s"&gt;34:18&lt;/a&gt; Deep Blue: it doesn't get easier, you just get faster&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=2230s"&gt;37:10&lt;/a&gt; The job is management now&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=2426s"&gt;40:26&lt;/a&gt; Has any career been upended this quickly?&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=2539s"&gt;42:19&lt;/a&gt; Mathematicians are having it worse&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=2673s"&gt;44:33&lt;/a&gt; OpenAI accidentally hacking Hugging Face&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=2965s"&gt;49:25&lt;/a&gt; The million fridges problem&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=3179s"&gt;52:59&lt;/a&gt; The Challenger disaster that didn't happen: prompt injection&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=3478s"&gt;57:58&lt;/a&gt; Predictions for 2027: speed&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=3669s"&gt;1:01:09&lt;/a&gt; Recursive self-improvement is already happening&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=3889s"&gt;1:04:49&lt;/a&gt; Agents don't have agency&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=3992s"&gt;1:06:32&lt;/a&gt; Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=4099s"&gt;1:08:19&lt;/a&gt; Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=izuAcwXLDso&amp;amp;t=4208s"&gt;1:10:08&lt;/a&gt; Prediction check: kākāpō will have an outstanding breeding season (spectacular)&lt;/li&gt;
-&lt;/ul&gt;
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/prompt-injection"&gt;prompt-injection&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/podcast-appearances"&gt;podcast-appearances&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/deep-blue"&gt;deep-blue&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/november-2025-inflection"&gt;november-2025-inflection&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="youtube"/><category term="ai"/><category term="prompt-injection"/><category term="generative-ai"/><category term="llms"/><category term="podcast-appearances"/><category term="coding-agents"/><category term="deep-blue"/><category term="november-2025-inflection"/></entry><entry><title>sqlite-utils 4.2.2</title><link href="https://simonwillison.net/2026/Nov/29/sqlite-utils/" rel="alternate"/><published>2026-11-29T22:28:22+00:00</published><updated>2026-11-29T22:28:22+00:00</updated><id>https://simonwillison.net/2026/Nov/29/sqlite-utils/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/sqlite-utils/releases/tag/4.2.2"&gt;sqlite-utils 4.2.2&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;A pretty sizable bugfix release for &lt;a href="https://sqlite-utils.datasette.io/"&gt;sqlite-utils&lt;/a&gt;, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sqlite-utils"&gt;sqlite-utils&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="sqlite-utils"/><category term="sqlite"/></entry><entry><title>Code-driven AI illustrations are more useful than images from dedicated image models</title><link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" rel="alternate"/><published>2026-11-28T17:45:40+00:00</published><updated>2026-11-28T17:45:40+00:00</updated><id>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</id><summary type="html">
-    &lt;p&gt;An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as &lt;a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october"&gt;discussed here previously&lt;/a&gt;), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are &lt;em&gt;defined using code&lt;/em&gt; you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.&lt;/p&gt;
-&lt;h4 id="poster-design-with-gemini-4-neon"&gt;Poster design with Gemini 4 Neon&lt;/h4&gt;
-&lt;p&gt;Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;code&gt;Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design&lt;/code&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;&lt;code&gt;Make the kakapo a bit more realistic, especially the face (image search for references)&lt;/code&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Then:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;[IMAGE] &lt;code&gt;The text here doesn't fit the pill, fix it&lt;/code&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;And:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;[IMAGE 2], [IMAGE 3] &lt;code&gt;Also these&lt;/code&gt;&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F0ee45eec7763782019cd20f571e4a7be"&gt;Here's the full transcript&lt;/a&gt;, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.&lt;/p&gt;
-&lt;p&gt;The end result is pretty solid:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp" alt="Retro-style illustrated conservation poster in cream, dark teal, orange and yellow. Header text: &amp;quot;★ AOTEAROA NEW ZEALAND • TAONGA CONSERVATION ★&amp;quot;, large title &amp;quot;KĀKĀPŌ&amp;quot;, banner &amp;quot;RECOVERY PROGRAMME • PROTECT THE NIGHT PARROT&amp;quot;. Centre: a plump green kākāpō with a grey beak and whiskered face perched on a branch with red rimu berries, in front of concentric orange and yellow rings on a starry night-sky arch, with curved text &amp;quot;★ STRIGOPS HABROPTILUS • WORLD'S ONLY FLIGHTLESS NOCTURNAL PARROT ★&amp;quot;. Orange starburst badge: &amp;quot;2026 RECORD 325 BIRDS ALIVE UP FROM 51&amp;quot;. Three stats below: &amp;quot;1995 → 2026 51 TO 325 75-YEAR POPULATION HIGH&amp;quot;, &amp;quot;2026 RIMU MAST 90 CHICKS SINGLE-SEASON RECORD&amp;quot;, &amp;quot;PREDATOR-FREE 3 ISLANDS WHENUA HOU • PUKENUI • TE KĀKAHU&amp;quot;. Footer banner: &amp;quot;ADOPT A KĀKĀPŌ • KEEP SANCTUARIES WILD&amp;quot;, &amp;quot;DOC TE PAPA ATAWHAI &amp;amp; NGĀI TAHU • DOC.GOVT.NZ/KAKAPO&amp;quot;." style="max-width: 100%;" /&gt;&lt;/p&gt;
-&lt;p&gt;AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are &lt;a href="https://www.theguardian.com/world/2026/jan/13/nz-kakapo-mating-season"&gt;essential for the breeding season&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Whether or not you like the poster, the key thing about it is that &lt;em&gt;everything is editable&lt;/em&gt;. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or &lt;a href="https://boxy-svg.com/app"&gt;Boxy SVG&lt;/a&gt; and edit it visually.&lt;/p&gt;
-&lt;h4 id="it-s-not-just-svg"&gt;It's not just SVG&lt;/h4&gt;
-&lt;p&gt;I have a &lt;a href="https://simonwillison.net/tags/pelican-riding-a-bicycle/"&gt;well documented fondness&lt;/a&gt; for SVG generation, but it's not the only game in town.&lt;/p&gt;
-&lt;p&gt;A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.&lt;/p&gt;
-&lt;p&gt;One of the reasons &lt;a href="https://simonwillison.net/2026/Oct/28/vibe-game-development/"&gt;vibe game development has exploded&lt;/a&gt; recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.&lt;/p&gt;
-&lt;p&gt;Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.&lt;/p&gt;
-&lt;h4 id="in-comparison-to-image-models"&gt;In comparison to image models&lt;/h4&gt;
-&lt;p&gt;Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.&lt;/p&gt;
-&lt;p&gt;They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.&lt;/p&gt;
-
-&lt;p&gt;They are also inherently &lt;em&gt;flat&lt;/em&gt;. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.&lt;/p&gt;
-
-&lt;p&gt;&lt;strong&gt;Update&lt;/strong&gt;: There has been innovation here that I was unaware of when I wrote this article. &lt;a href="https://ideogram.ai/models/4.0/"&gt;Ideogram 4.0&lt;/a&gt; for example claims "bounding-box layout control" through structured JSON prompting.&lt;/p&gt;
-
-&lt;p&gt;Images created through generated code solve all of those problems.&lt;/p&gt;
-&lt;p&gt;If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet.&lt;/p&gt;
-&lt;h4 id="i-thought-anthropic-was-at-a-disadvantage"&gt;I thought Anthropic was at a disadvantage&lt;/h4&gt;
-&lt;p&gt;After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands.&lt;/p&gt;
-&lt;p&gt;OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now &lt;a href="https://deepmind.google/models/gemini-omni/"&gt;Omni&lt;/a&gt;, OpenAI &lt;a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"&gt;sunset Sora&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers.&lt;/p&gt;
-&lt;p&gt;These days Claude can quite happily churn out visually compelling presentations and website designs, and &lt;a href="https://claude.com/product/design"&gt;Claude Design&lt;/a&gt; provides a full design system platform. All built around code-driven images!&lt;/p&gt;
-&lt;p&gt;This feels like another variant of the &lt;a href="https://en.wikipedia.org/wiki/Bitter_lesson"&gt;bitter lesson&lt;/a&gt;: I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code.&lt;/p&gt;
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/design"&gt;design&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/svg"&gt;svg&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/anthropic"&gt;anthropic&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/claude"&gt;claude&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/gemini"&gt;gemini&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/text-to-image"&gt;text-to-image&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="design"/><category term="svg"/><category term="ai"/><category term="openai"/><category term="generative-ai"/><category term="llms"/><category term="anthropic"/><category term="claude"/><category term="gemini"/><category term="text-to-image"/><category term="coding-agents"/></entry></feed>
+</summary><category term="datasette"/></entry></feed>
