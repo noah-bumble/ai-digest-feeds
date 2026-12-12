@@ -1,5 +1,84 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-11T08:30:19+00:00</updated><author><name>Simon Willison</name></author><entry><title>Unpatched critical vulnerabilities in orjson</title><link href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" rel="alternate"/><published>2026-12-11T08:30:19+00:00</published><updated>2026-12-11T08:30:19+00:00</updated><id>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-11T23:52:35+00:00</updated><author><name>Simon Willison</name></author><entry><title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title><link href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" rel="alternate"/><published>2026-12-11T23:52:35+00:00</published><updated>2026-12-11T23:52:35+00:00</updated><id>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=3t8vW4eu6eM"&gt;Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+The &lt;a href="https://github.com/simonw/datasette-graphql"&gt;datasette-graphql&lt;/a&gt; plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://github.com/simonw/datasette-graphql/releases/tag/3.2a0"&gt;latest release&lt;/a&gt; of that plugin adds support for &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;, so you can get AI assistance constructing your GraphQL queries.&lt;/p&gt;
+&lt;p&gt;This video demonstrates &lt;code&gt;datasette-graphql&lt;/code&gt; and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="3t8vW4eu6eM" js-api="js-api"
+  title="Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
+  playlabel="Play: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/graphql"&gt;graphql&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="sqlite"/><category term="youtube"/><category term="graphql"/><category term="datasette"/><category term="datasette-agent"/></entry><entry><title>GPT-6.3 Astra</title><link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" rel="alternate"/><published>2026-12-11T22:30:41+00:00</published><updated>2026-12-11T22:30:41+00:00</updated><id>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-3-astra/"&gt;GPT-6.3 Astra&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.&lt;/p&gt;
+&lt;p&gt;OpenAI's self-reported benchmarks are strong:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Artificial Analysis still &lt;a href="https://x.com/ArtificialAnlys/status/2131467789378683090"&gt;rate Fable 5.2 Max a point ahead of GPT 6. Astra Max&lt;/a&gt;, but with this note about the cost:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;And notably for OpenAI subscribers and API users:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks.&lt;/p&gt;
+&lt;p&gt;The model is also multi-modal beyond just image inputs. From &lt;a href="https://developers.openai.com/api/docs/models/gpt-6.3-astra"&gt;the new model page&lt;/a&gt;:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;In the Responses API, you can send &lt;a href="https://developers.openai.com/api/docs/guides/audio-understanding"&gt;audio&lt;/a&gt; directly, use the &lt;a href="https://developers.openai.com/api/docs/guides/tools-video-understanding"&gt;video understanding tool&lt;/a&gt; to inspect a recording, or use &lt;a href="https://developers.openai.com/api/docs/guides/persistent-reasoning"&gt;persistent reasoning&lt;/a&gt; to let Astra work toward a goal across multiple tool calls.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new &lt;code&gt;video_read_call&lt;/code&gt; tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded &lt;code&gt;audio/wav&lt;/code&gt; audio data.&lt;/p&gt;
+&lt;p&gt;That persistent reasoning mode lets you run &lt;em&gt;really&lt;/em&gt; long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;reasoning={"experimental": {"persistent": {"deadline": "24h"}}}
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;I &lt;a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F3d3d7376c24ed5cdf837906de6811c81#response-4"&gt;ran some pelicans&lt;/a&gt; at low, medium, high, xhigh, and max. Here's xhigh and max:&lt;/p&gt;
+&lt;div style="display: flex; gap: 10px;"&gt;
+  &lt;img
+    src="https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp"
+    style="width: calc((100% - 10px) / 2); height: auto; align-self: flex-start;"
+    alt="A colorful cartoon illustration of a white pelican with an enormous yellow and orange beak riding a red bicycle to the right. A red scarf flutters behind it, and its dark-tipped wing grips the handlebars next to a little golden bell. Its long orange legs reach down to the pedals, with the nearer foot on the lower pedal. A circular seaside backdrop features a turquoise sky and sea, a yellow sun, white clouds and distant birds. The illustration has thick dark blue outlines against a cream background."
+  &gt;
+  &lt;img
+    src="https://static.simonwillison.net/static/2026/astra-6.3-max.webp"
+    style="width: calc((100% - 10px) / 2); height: auto; align-self: flex-start;"
+    alt="A slightly different version of the same cartoon pelican riding a red bicycle. The pelican is plumper, with a larger eye, a deeper orange beak pouch, a white wingtip gripping the handlebars and two ends of its red scarf streaming behind it. The bicycle has lost its red mudguards and has a more curved frame. The pedaling position is reversed, with the nearer foot now on the upper pedal. There's a layering error where the back foot and pedal are drawn in front of the rear wheel when they should be behind it."
+  &gt;
+&lt;/div&gt;
+
+&lt;p&gt;I really like the illustration style here (&lt;a href="https://static.simonwillison.net/static/2026/openai-pelicans-november-2026.html"&gt;previous OpenAI models for comparison&lt;/a&gt;). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort.&lt;/p&gt;
+&lt;p&gt;Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is &lt;a href="https://twitter.com/sharifshameem/status/2131470229683548483"&gt;this recreated video&lt;/a&gt; of the Sutro Baths in San Francisco, manifested by Sharif Shameem.
+
+    &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href="https://news.ycombinator.com/item?id=50857431"&gt;Hacker News&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pelican-riding-a-bicycle"&gt;pelican-riding-a-bicycle&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm-release"&gt;llm-release&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/gpt"&gt;gpt&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="ai"/><category term="openai"/><category term="generative-ai"/><category term="llms"/><category term="pelican-riding-a-bicycle"/><category term="llm-release"/><category term="gpt"/></entry><entry><title>datasette-graphql 3.2a0</title><link href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" rel="alternate"/><published>2026-12-11T21:16:05+00:00</published><updated>2026-12-11T21:16:05+00:00</updated><id>https://simonwillison.net/2026/Dec/11/datasette-graphql/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/datasette-graphql/releases/tag/3.2a0"&gt;datasette-graphql 3.2a0&lt;/a&gt;&lt;/p&gt;
+        &lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Optional integration with &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;. If you install &lt;code&gt;datasette-graphql&lt;/code&gt; alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. &lt;a href="https://github.com/simonw/datasette-graphql/pull/110"&gt;#110&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Demonstrated in &lt;a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"&gt;my latest advent video&lt;/a&gt;.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/graphql"&gt;graphql&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="datasette"/><category term="graphql"/></entry><entry><title>Unpatched critical vulnerabilities in orjson</title><link href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" rel="alternate"/><published>2026-12-11T08:30:19+00:00</published><updated>2026-12-11T08:30:19+00:00</updated><id>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"&gt;Unpatched critical vulnerabilities in orjson&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 Trail of Bits found critical vulnerabilities in the &lt;code&gt;orjson&lt;/code&gt; Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. &lt;/p&gt;
@@ -446,48 +525,4 @@ Datasette Lite at &lt;a href="https://lite.datasette.io/"&gt;lite.datasette.io&l
 
 
 
-</summary><category term="newsletter"/></entry><entry><title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title><link href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/" rel="alternate"/><published>2026-12-03T23:59:21+00:00</published><updated>2026-12-03T23:59:21+00:00</updated><id>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=i3dfR7xm3iI"&gt;Creating tables and data entry in Datasette (Datasette Advent Day 3)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the "label column" for a table (&lt;a href="https://docs.datasette.io/en/latest/changelog.html#label-templates-and-setting-a-table-s-label-column"&gt;added in Datasette 1.0a47&lt;/a&gt;), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="i3dfR7xm3iI" js-api="js-api"
-  title="Creating tables and data entry in Datasette (Datasette Advent Day 3)"
-  playlabel="Play: Creating tables and data entry in Datasette (Datasette Advent Day 3)"
-&gt; &lt;/lite-youtube&gt;&lt;/p&gt;
-
-&lt;p&gt;In this video I used this &lt;code&gt;uvx&lt;/code&gt; command to launch Datasette without needing to first install it:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;uvx --pre datasette sightings.db --create --root
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The &lt;code&gt;--pre&lt;/code&gt; gets me the latest Datasette alpha, &lt;code&gt;--create&lt;/code&gt; causes it to create that &lt;code&gt;sightings.db&lt;/code&gt; database if it does not yet exist, and the &lt;code&gt;--root&lt;/code&gt; option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="datasette"/></entry><entry><title>datasette-graphql 3.1a0</title><link href="https://simonwillison.net/2026/Dec/3/datasette-graphql/" rel="alternate"/><published>2026-12-03T19:04:57+00:00</published><updated>2026-12-03T19:04:57+00:00</updated><id>https://simonwillison.net/2026/Dec/3/datasette-graphql/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/datasette-graphql/releases/tag/3.1a0"&gt;datasette-graphql 3.1a0&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;The most notable features in this release for the Datasette GraphQL API endpoint plugin:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. &lt;a href="https://github.com/simonw/datasette-graphql/issues/97"&gt;#97&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. &lt;a href="https://github.com/simonw/datasette-graphql/pull/106"&gt;#106&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;GraphiQL now sends queries to the correct endpoint when Datasette is running with a &lt;code&gt;base_url&lt;/code&gt;, including in &lt;a href="https://lite.datasette.io/"&gt;Datasette Lite&lt;/a&gt;. &lt;a href="https://github.com/simonw/datasette-graphql/pull/106"&gt;#106&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;Now requires Datasette 1.0a47 or later.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has &lt;a href=""&gt;links to those&lt;/a&gt; in a bunch of places now, for example &lt;a href="https://lite.datasette.io/?install=datasette-graphql&amp;amp;url=https://gist.githubusercontent.com/simonw/77d1a7cdb8df33e32b5f7fcd9c31405d/raw/github.db#/graphql/github?query=%0A%7B%0A%20%20issues%20%7B%0A%20%20%20%20nodes%20%7B%0A%20%20%20%20%20%20number%0A%20%20%20%20%20%20title%0A%20%20%20%20%20%20user%20%7B%0A%20%20%20%20%20%20%20%20id%0A%20%20%20%20%20%20%20%20login%0A%20%20%20%20%20%20%7D%0A%20%20%20%20%7D%0A%20%20%7D%0A%7D%0A"&gt;this one&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;I had to bump to &lt;a href="https://github.com/graphql/graphiql/blob/main/packages/graphiql/CHANGELOG.md#412"&gt;GraphiQL 4.1.2&lt;/a&gt; but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/graphql"&gt;graphql&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="datasette"/><category term="graphql"/></entry><entry><title>Quoting Matthew Prince</title><link href="https://simonwillison.net/2026/Dec/3/matthew-prince/" rel="alternate"/><published>2026-12-03T05:06:41+00:00</published><updated>2026-12-03T05:06:41+00:00</updated><id>https://simonwillison.net/2026/Dec/3/matthew-prince/</id><summary type="html">
-    &lt;blockquote cite="https://twitter.com/eastdakota/status/2128329678633287903"&gt;&lt;p&gt;Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://twitter.com/eastdakota/status/2128329678633287903"&gt;Matthew Prince&lt;/a&gt;, Cloudflare CEO, on &lt;a href="https://twitter.com/anthropicai/status/2128328091781226844"&gt;the Joint statement&lt;/a&gt; from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/apple"&gt;apple&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/anthropic"&gt;anthropic&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/encryption"&gt;encryption&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/oracle"&gt;oracle&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/microsoft"&gt;microsoft&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/security"&gt;security&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/google"&gt;google&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai-security-research"&gt;ai-security-research&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/amazon"&gt;amazon&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cloudflare"&gt;cloudflare&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="apple"/><category term="anthropic"/><category term="encryption"/><category term="openai"/><category term="oracle"/><category term="microsoft"/><category term="security"/><category term="google"/><category term="ai-security-research"/><category term="amazon"/><category term="cloudflare"/></entry></feed>
+</summary><category term="newsletter"/></entry></feed>
