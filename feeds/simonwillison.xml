@@ -1,5 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-11T23:52:35+00:00</updated><author><name>Simon Willison</name></author><entry><title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title><link href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" rel="alternate"/><published>2026-12-11T23:52:35+00:00</published><updated>2026-12-11T23:52:35+00:00</updated><id>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-12T23:54:53+00:00</updated><author><name>Simon Willison</name></author><entry><title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title><link href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" rel="alternate"/><published>2026-12-12T23:54:53+00:00</published><updated>2026-12-12T23:54:53+00:00</updated><id>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=f6HoRQdFVXw"&gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+This video introduces the brand new &lt;a href="https://github.com/datasette/datasette-auth-atproto"&gt;datasette-auth-atproto&lt;/a&gt; plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette instance.&lt;/p&gt;
+&lt;p&gt;Unlike &lt;a href="https://github.com/simonw/datasette-auth-github"&gt;datasette-auth-github&lt;/a&gt;, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.&lt;/p&gt;
+&lt;p&gt;Here's &lt;a href="https://docs.datasette.io/en/latest/authentication.html"&gt;full documentation&lt;/a&gt; on Datasette's approach to authentication and permissions.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="f6HoRQdFVXw" js-api="js-api"
+  title="Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
+  playlabel="Play: Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="datasette"/><category term="bluesky"/></entry><entry><title>datasette-auth-atproto 0.1</title><link href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" rel="alternate"/><published>2026-12-12T23:35:39+00:00</published><updated>2026-12-12T23:35:39+00:00</updated><id>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1"&gt;datasette-auth-atproto 0.1&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;A new authentication plugin for Datasette, and the subject of &lt;a href="https://github.com/datasette/datasette-auth-atproto"&gt;today's advent video&lt;/a&gt;. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.&lt;/p&gt;
+&lt;p&gt;The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is &lt;code&gt;simonwillison.net&lt;/code&gt;) as the identity to kick off the sign in process.&lt;/p&gt;
+&lt;p&gt;My favorite thing about sign in with Bluesky/AT Protocol though is that there's &lt;em&gt;no setup required&lt;/em&gt;. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="bluesky"/><category term="datasette"/><category term="openai"/></entry><entry><title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title><link href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" rel="alternate"/><published>2026-12-11T23:52:35+00:00</published><updated>2026-12-11T23:52:35+00:00</updated><id>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=3t8vW4eu6eM"&gt;Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 The &lt;a href="https://github.com/simonw/datasette-graphql"&gt;datasette-graphql&lt;/a&gt; plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.&lt;/p&gt;
@@ -493,36 +520,4 @@ I'm the guest on the latest episode of the Talk Python podcast with Michael Kenn
 
 
 
-</summary><category term="python"/><category term="datasette"/><category term="datasette-lite"/><category term="psf"/><category term="podcast-appearances"/><category term="datasette-agent"/></entry><entry><title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title><link href="https://simonwillison.net/2026/Dec/4/datasette-lite/" rel="alternate"/><published>2026-12-04T23:34:10+00:00</published><updated>2026-12-04T23:34:10+00:00</updated><id>https://simonwillison.net/2026/Dec/4/datasette-lite/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=NbAp4H3FQms"&gt;Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Datasette Lite at &lt;a href="https://lite.datasette.io/"&gt;lite.datasette.io&lt;/a&gt; runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and &lt;a href="https://pyodide.org/"&gt;Pyodide&lt;/a&gt;. Here's a video intro to what that can do and why it's useful.&lt;/p&gt;
-&lt;p&gt;Also features data from the &lt;a href="https://2019.thesquirrelcensus.com/"&gt;2019 Squirrel Census&lt;/a&gt;! Here are those squirrels &lt;a href="https://lite.datasette.io/?ref=main&amp;amp;csv=https%3A%2F%2Fraw.githubusercontent.com%2Frfordatascience%2Ftidytuesday%2Fmain%2Fdata%2F2019%2F2019-10-29%2Fnyc_squirrels.csv&amp;amp;install=datasette-maplibre#/data/nyc_squirrels?_facet=primary_fur_color&amp;amp;_facet=highlight_fur_color&amp;amp;_facet=eating#map=12.5/40.78343/-73.96661"&gt;on a map in Datasette Lite&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;See the &lt;a href="https://github.com/simonw/datasette-lite/blob/main/README.md"&gt;Datasette Lite documentation&lt;/a&gt; for full coverage of the different options supported by the tool.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="NbAp4H3FQms" js-api="js-api"
-  title="Datasette in WebAssembly using Datasette Lite"
-  playlabel="Play: Datasette in WebAssembly using Datasette Lite"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="datasette"/><category term="webassembly"/><category term="pyodide"/><category term="datasette-lite"/></entry><entry><title>November sponsors-only newsletter</title><link href="https://simonwillison.net/2026/Dec/4/november/" rel="alternate"/><published>2026-12-04T18:48:52+00:00</published><updated>2026-12-04T18:48:52+00:00</updated><id>https://simonwillison.net/2026/Dec/4/november/</id><summary type="html">
-    &lt;p&gt;I just sent the November edition of my &lt;a href="https://github.com/sponsors/simonw/"&gt;sponsors-only monthly newsletter&lt;/a&gt;. If you are a sponsor (or start a sponsorship now) you can &lt;a href="https://github.com/simonw-private/monthly/blob/main/2026-11-november.md"&gt;access it here&lt;/a&gt;. This month:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;LLM inflection points at AIE Code Summit&lt;/li&gt;
-&lt;li&gt;Engineering impact of LLMs on Lenny's Podcast&lt;/li&gt;
-&lt;li&gt;My month of Claude Fable 5.2&lt;/li&gt;
-&lt;li&gt;External sandboxing for coding agents&lt;/li&gt;
-&lt;li&gt;Claude helped solve the Riemann hypothesis&lt;/li&gt;
-&lt;li&gt;Model releases in November&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;My October newsletter &lt;a href="https://simonwillison.net/newsletters/monthly-2026-10-october/"&gt;can now be seen here&lt;/a&gt;, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/newsletter"&gt;newsletter&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="newsletter"/></entry></feed>
+</summary><category term="python"/><category term="datasette"/><category term="datasette-lite"/><category term="psf"/><category term="podcast-appearances"/><category term="datasette-agent"/></entry></feed>
