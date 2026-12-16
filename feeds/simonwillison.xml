@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-15T23:54:07+00:00</updated><author><name>Simon Willison</name></author><entry><title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title><link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" rel="alternate"/><published>2026-12-15T23:54:07+00:00</published><updated>2026-12-15T23:54:07+00:00</updated><id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-16T05:30:37+00:00</updated><author><name>Simon Willison</name></author><entry><title>datasette 1.0a49</title><link href="https://simonwillison.net/2026/Dec/16/datasette/" rel="alternate"/><published>2026-12-16T05:30:37+00:00</published><updated>2026-12-16T05:30:37+00:00</updated><id>https://simonwillison.net/2026/Dec/16/datasette/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/datasette/releases/tag/1.0a49"&gt;datasette 1.0a49&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;I covered the biggest feature in this release in &lt;a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/"&gt;this advent video&lt;/a&gt; a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.&lt;/p&gt;
+&lt;p&gt;The release also features a new API explorer - &lt;a href="https://latest.datasette.io/-/api"&gt;try that out here&lt;/a&gt; - as well as an improved system for tracking and then debugging permission checks.&lt;/p&gt;
+&lt;p&gt;Datasette tracks the 200 most recent permission checks that were performed, so users with the &lt;code&gt;permissions-debug&lt;/code&gt; permission can debug permissions policies.&lt;/p&gt;
+&lt;p&gt;This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible "edit" button or not.&lt;/p&gt;
+&lt;p&gt;Datasette core now marks permission checks as "used" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new &lt;a href="https://docs.datasette.io/en/latest/plugin_hooks.html#request-permission-checks-datasette-request-checks-status-code"&gt;request_permission_checks()&lt;/a&gt; hook to take custom actions against the list of checks used during a request.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/annotated-release-notes"&gt;annotated-release-notes&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="datasette"/><category term="annotated-release-notes"/></entry><entry><title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title><link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" rel="alternate"/><published>2026-12-15T23:54:07+00:00</published><updated>2026-12-15T23:54:07+00:00</updated><id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-15-fly-sprites"&gt;Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;a href="https://fly.io/"&gt;Fly.io&lt;/a&gt; released &lt;a href="https://fly.io/blog/sprites-2/"&gt;Sprites 2.0&lt;/a&gt; today - the upgraded version of their Sprites sandboxing product, which I first wrote about &lt;a href="https://simonwillison.net/2026/Jan/9/sprites-dev/"&gt;back in January&lt;/a&gt;.&lt;/p&gt;
@@ -634,26 +647,4 @@ I &lt;a href="https://simonwillison.net/2026/Dec/7/transcribe-2/"&gt;wrote about
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="datasette"/></entry><entry><title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title><link href="https://simonwillison.net/2026/Dec/7/llm/" rel="alternate"/><published>2026-12-07T23:57:32+00:00</published><updated>2026-12-07T23:57:32+00:00</updated><id>https://simonwillison.net/2026/Dec/7/llm/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=Sseapp4W3yk"&gt;The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-I've expanded the scope of my &lt;a href="https://datasette.io/advent"&gt;advent calendar series&lt;/a&gt; to include other projects in the wider Datasette ecosystem, so today's video is about &lt;a href="https://llm.datasette.io/"&gt;LLM&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;I demonstrate the two biggest features to land in LLM this year, both &lt;a href="https://llm.datasette.io/en/stable/changelog.html#openai-responses-api-and-reasoning"&gt;from LLM 0.32 in August&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.&lt;/p&gt;
-&lt;p&gt;The second is the &lt;a href="https://llm.datasette.io/en/stable/other-models.html#run-against-an-endpoint-without-configuring-it"&gt;llm openai endpoint&lt;/a&gt; command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to &lt;code&gt;uvx&lt;/code&gt; you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via &lt;code&gt;llama-server&lt;/code&gt; describe &lt;a href="https://static.simonwillison.net/static/2026/pelicans.jpg"&gt;a photograph&lt;/a&gt; I took of some pelicans:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;uvx llm openai endpoint http://localhost:8080/v1 \
-  --model Qwen4-35B-A3B \
-  'describe this photo' -a pelicans.jpg --responses
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The video also includes a demo of a feature I &lt;a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/"&gt;added to datasette-llm&lt;/a&gt; today: an interface for managing with models are available within LLM for which purposes.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="Sseapp4W3yk" js-api="js-api"
-  title="The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)"
-  playlabel="Play: The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Advent Day 7)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm"&gt;llm&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="ai"/><category term="datasette"/><category term="openai"/><category term="generative-ai"/><category term="llms"/><category term="llm"/><category term="datasette-agent"/></entry></feed>
+</summary><category term="datasette"/></entry></feed>
