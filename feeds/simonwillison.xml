@@ -1,5 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-16T16:35:00+00:00</updated><author><name>Simon Willison</name></author><entry><title>California Brown Pelican</title><link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" rel="alternate"/><published>2026-12-16T16:35:00+00:00</published><updated>2026-12-16T16:35:00+00:00</updated><id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-16T23:54:15+00:00</updated><author><name>Simon Willison</name></author><entry><title>Datasette Enrichments (Datasette Advent Day 16)</title><link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate"/><published>2026-12-16T23:54:15+00:00</published><updated>2026-12-16T23:54:15+00:00</updated><id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=WpLscCvXOCg"&gt;Datasette Enrichments (Datasette Advent Day 16)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.&lt;/p&gt;
+&lt;p&gt;The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="WpLscCvXOCg" js-api="js-api"
+  title="Datasette Enrichments (Datasette Advent Day 16)"
+  playlabel="Play: Datasette Enrichments (Datasette Advent Day 16)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/enrichments"&gt;enrichments&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="datasette"/><category term="enrichments"/><category term="datasette-agent"/></entry><entry><title>datasette-enrichments 0.7a0</title><link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate"/><published>2026-12-16T22:37:40+00:00</published><updated>2026-12-16T22:37:40+00:00</updated><id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0"&gt;datasette-enrichments 0.7a0&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.&lt;/p&gt;
+&lt;p&gt;This new release of the base plugin upgrades enrichments for Datasette's new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="A modal dialog that says Enrich data in places - 50 rows selected, OpenCage geocoded, Geocode to latitude/longitude points using OpenCage - a Geocode input field holds {{ address}} and there is an Enrich data button at the bottom." src="https://static.simonwillison.net/static/2026/enrich-ui.webp" /&gt;&lt;/p&gt;
+&lt;p&gt;Enrichments also now integrate with &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;. You can ask your agent to help modify a table and, if there's an appropriate enrichment, it will pre-populate the form for you so you can hit "Enrich data" to apply the transformation yourself.&lt;/p&gt;
+&lt;p&gt;See &lt;a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"&gt;today's advent calendar video&lt;/a&gt; for a demo of enrichments in action.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/enrichments"&gt;enrichments&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="datasette"/><category term="enrichments"/></entry><entry><title>xkcd 3338: Internet Friends</title><link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" rel="alternate"/><published>2026-12-16T22:17:40+00:00</published><updated>2026-12-16T22:17:40+00:00</updated><id>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://xkcd.com/3338/"&gt;xkcd 3338: Internet Friends&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Today's xkcd is beautiful, and worth spending some time with (it's a long one).
+
+    &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href="https://lobste.rs/s/zxir67/internet_friends"&gt;Lobste.rs&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/internet-history"&gt;internet-history&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/xkcd"&gt;xkcd&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="internet-history"/><category term="xkcd"/><category term="ai"/><category term="generative-ai"/><category term="llms"/></entry><entry><title>California Brown Pelican</title><link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" rel="alternate"/><published>2026-12-16T16:35:00+00:00</published><updated>2026-12-16T16:35:00+00:00</updated><id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id><summary type="html">
     
         &lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173386/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173409/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173444/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173481/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;California Brown Pelican, in Pillar Point Harbor, CA, US&lt;/p&gt;&lt;p&gt;It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.&lt;/p&gt;
 &lt;p&gt;International Bird Rescue wrote about this in &lt;a href="https://www.birdrescue.org/a-tough-winter-for-seabirds/"&gt;A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds&lt;/a&gt;. They have a large number of pelican patients right now, and would &lt;a href="https://www.birdrescue.org/donate/"&gt;appreciate your financial support&lt;/a&gt;.&lt;/p&gt;
@@ -608,39 +648,4 @@ space:town.dbshare.vault
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/alex-garcia"&gt;alex-garcia&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cors"&gt;cors&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="sqlite"/><category term="datasette-lite"/><category term="alex-garcia"/><category term="cors"/><category term="bluesky"/></entry><entry><title>The Datasette JSON API (Datasette Advent Day 8)</title><link href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/" rel="alternate"/><published>2026-12-08T23:58:28+00:00</published><updated>2026-12-08T23:58:28+00:00</updated><id>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=bCYrY5N1Rzo"&gt;The Datasette JSON API (Datasette Advent Day 8)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-A video introduction to the &lt;a href="https://docs.datasette.io/en/latest/json_api.html"&gt;Datasette 1.0 alpha JSON API&lt;/a&gt;, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="bCYrY5N1Rzo" js-api="js-api"
-  title="The Datasette JSON API (Datasette Advent Day 8)"
-  playlabel="Play: The Datasette JSON API (Datasette Advent Day 8)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/json"&gt;json&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="json"/><category term="youtube"/><category term="datasette"/></entry><entry><title>Earshot: speech to text that stays on your device</title><link href="https://simonwillison.net/2026/Dec/8/earshot/" rel="alternate"/><published>2026-12-08T22:38:00+00:00</published><updated>2026-12-08T22:38:00+00:00</updated><id>https://simonwillison.net/2026/Dec/8/earshot/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://robert.wittams.com/posts/earshot/"&gt;Earshot: speech to text that stays on your device&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-I &lt;a href="https://simonwillison.net/2026/Dec/7/transcribe-2/"&gt;wrote about Cohere Transcript 2 Nano&lt;/a&gt; yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...&lt;/p&gt;
-&lt;p&gt;... or so I thought. Robert Wittams used Opus 5.5 to help &lt;a href="https://huggingface.co/rjwittams/cohere-transcribe-2-nano-onnx-q4"&gt;port the model to ONNX&lt;/a&gt; and quantize it to 4 bits, reducing it in size to ~290 MB. Then he got it working in a browser - here's &lt;a href="https://huggingface.co/spaces/rjwittams/earshot"&gt;the Hugging Face Spaces demo&lt;/a&gt;, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!
-
-    &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href="https://twitter.com/rjwittams/status/2130394749550924055"&gt;@rjwittams&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/claude"&gt;claude&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cohere"&gt;cohere&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/speech-to-text"&gt;speech-to-text&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="ai"/><category term="webassembly"/><category term="generative-ai"/><category term="llms"/><category term="claude"/><category term="cohere"/><category term="coding-agents"/><category term="speech-to-text"/></entry><entry><title>Quoting Anthropic</title><link href="https://simonwillison.net/2026/Dec/8/anthropic/" rel="alternate"/><published>2026-12-08T19:17:25+00:00</published><updated>2026-12-08T19:17:25+00:00</updated><id>https://simonwillison.net/2026/Dec/8/anthropic/</id><summary type="html">
-    &lt;blockquote cite="https://claude.com/changelog/cyber-safeguards-cryptanalysis"&gt;&lt;p&gt;Starting today, our &lt;a href="https://www.anthropic.com/legal/aup"&gt;Usage Policy&lt;/a&gt; will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis"&gt;Anthropic&lt;/a&gt;, Updates to our Usage Policy and cyber safeguards for cryptanalysis&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/anthropic"&gt;anthropic&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/claude"&gt;claude&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai-ethics"&gt;ai-ethics&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai-security-research"&gt;ai-security-research&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cryptography"&gt;cryptography&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="anthropic"/><category term="claude"/><category term="ai"/><category term="llms"/><category term="ai-ethics"/><category term="generative-ai"/><category term="ai-security-research"/><category term="cryptography"/></entry></feed>
+</summary><category term="sqlite"/><category term="datasette-lite"/><category term="alex-garcia"/><category term="cors"/><category term="bluesky"/></entry></feed>
