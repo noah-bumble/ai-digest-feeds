@@ -1,5 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-16T23:54:15+00:00</updated><author><name>Simon Willison</name></author><entry><title>Datasette Enrichments (Datasette Advent Day 16)</title><link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate"/><published>2026-12-16T23:54:15+00:00</published><updated>2026-12-16T23:54:15+00:00</updated><id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-17T22:32:19+00:00</updated><author><name>Simon Willison</name></author><entry><title>UK mountains in the Grand Canyon</title><link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="alternate"/><published>2026-12-17T22:32:19+00:00</published><updated>2026-12-17T22:32:19+00:00</updated><id>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Tool:&lt;/strong&gt; &lt;a href="https://tools.simonwillison.net/fits-in-grand-canyon"&gt;UK mountains in the Grand Canyon&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the &lt;a href="https://en.wikipedia.org/wiki/Brecon_Beacons"&gt;Brecon Beacons&lt;/a&gt; in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.&lt;/p&gt;
+&lt;p&gt;Thanks to GPT-6.3 Astra and &lt;a href="https://gist.github.com/simonw/7cd2e54464e50136138be3ea6b39b4a6"&gt;a whole lot of prompting&lt;/a&gt; I now have an answer! It does... if you flip it upside down first.&lt;/p&gt;
+&lt;video controls playsinline preload="none"
+         width="1552" height="1080"
+         style="max-width: 100%; height: auto"
+         poster="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp"
+         aria-label="Demo of the Datasette charts agent (silent screen recording)"
+         aria-describedby="charts-demo-desc"&gt;
+    &lt;source src="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4" type="video/mp4"&gt;
+    &lt;a href="https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4"&gt;Download the video (MP4)&lt;/a&gt;
+  &lt;/video&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/gpt"&gt;gpt&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/vibe-coding"&gt;vibe-coding&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/tools"&gt;tools&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/geospatial"&gt;geospatial&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="gpt"/><category term="vibe-coding"/><category term="tools"/><category term="geospatial"/><category term="ai"/><category term="llms"/><category term="generative-ai"/></entry><entry><title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</title><link href="https://simonwillison.net/2026/Dec/17/datasette-paper/" rel="alternate"/><published>2026-12-17T21:14:21+00:00</published><updated>2026-12-17T21:14:21+00:00</updated><id>https://simonwillison.net/2026/Dec/17/datasette-paper/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-17-datasette-paper"&gt;Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Today's &lt;a href="https://datasette.io/advent"&gt;Datasette Advent&lt;/a&gt; video is the first by a guest presenter: frequent collaborator &lt;a href="https://alexgarcia.xyz"&gt;Alex Garcia&lt;/a&gt; demonstrates his collaborative document editing plugin for Datasette, &lt;a href="https://github.com/datasette/datasette-paper"&gt;Datasette Paper&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="tebWPfpDiNA" js-api="js-api"
+  title="Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
+  playlabel="Play: Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
+&gt; &lt;/lite-youtube&gt;&lt;/p&gt;
+
+&lt;p&gt;This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries.&lt;/p&gt;
+&lt;p&gt;The video ends by showing a &lt;a href="https://gist.github.com/asg017/e1e9f2bd7ba57e8d246fa73dbf805db0"&gt;custom embed plugin&lt;/a&gt; that adds a custom Leaflet-powered view of a row stored in the earthquakes table:&lt;/p&gt;
+&lt;p&gt;&lt;img alt="A panel titled M5.1 - 2km NW of Brea, CA, below the embedded table. The map has an orange dot just east of Los Angeles. The details say magnitude 5.1, Moderate; depth 5.1 km, Shallow; Mar 28, 2014, 9:09 PM." src="https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg" /&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/markdown"&gt;markdown&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/alex-garcia"&gt;alex-garcia&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="markdown"/><category term="datasette"/><category term="alex-garcia"/></entry><entry><title>datasette-enrichments-re2 0.2a0</title><link href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/" rel="alternate"/><published>2026-12-17T01:02:01+00:00</published><updated>2026-12-17T01:02:01+00:00</updated><id>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0"&gt;datasette-enrichments-re2 0.2a0&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's &lt;a href=""&gt;re2&lt;/a&gt; library.&lt;/p&gt;
+&lt;p&gt;This version adds hints for Datasette Agent (see &lt;a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"&gt;recent video&lt;/a&gt;), a preview of the expected edits, and uses my new &lt;a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/"&gt;re2-pyodide&lt;/a&gt; library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin &lt;a href="https://lite.datasette.io/?install=datasette-enrichments-re2&amp;amp;root=1#/content/repos#enrich/re2?source_column=full_name&amp;amp;mode=single&amp;amp;regex=%28%5Cw%2B%29&amp;amp;single_column=first_match"&gt;running in Datasette Lite&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Screenshot of a modal dialog. Enrich data, with a &amp;quot;repos&amp;quot; label. 202 rows selected. Regular expressions: Run search-and-replace or extract data into new columns using regular expressions. Source column: full_name. Capture mode: Store first match in a single column. Regular expression: (\w+). Output column: first_match. Preview, First 5 matching rows, a table with columns full_name and first_match: simonw/datasette, simonw. simonw/csvs-to-sqlite, simonw. simonw/datasette-cluster-map, simonw. simonw/datasette-leaflet-geojson, simonw. simonw/datasette-vega, simonw. Buttons at the bottom: Back, Cancel, Enrich data." src="https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp" /&gt;&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/regular-expressions"&gt;regular-expressions&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/enrichments"&gt;enrichments&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="regular-expressions"/><category term="enrichments"/><category term="pyodide"/><category term="datasette"/><category term="datasette-lite"/></entry><entry><title>re2-pyodide v1.1.20261208</title><link href="https://simonwillison.net/2026/Dec/17/re2-pyodide/" rel="alternate"/><published>2026-12-17T00:42:42+00:00</published><updated>2026-12-17T00:42:42+00:00</updated><id>https://simonwillison.net/2026/Dec/17/re2-pyodide/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208"&gt;re2-pyodide v1.1.20261208&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;Google's &lt;a href="https://github.com/google/re2"&gt;re2&lt;/a&gt; library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.&lt;/p&gt;
+&lt;p&gt;It's published as &lt;a href="https://pypi.org/project/google-re2/#files"&gt;wheels on PyPI&lt;/a&gt; for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.&lt;/p&gt;
+&lt;p&gt;I shipped my own wheel to PyPI under the name &lt;code&gt;re2-pyodide&lt;/code&gt; to close that gap. I'm hoping &lt;code&gt;re2&lt;/code&gt; &lt;a href="https://github.com/google/re2/issues/726"&gt;ships one itself&lt;/a&gt; soon, so I can retire this one.&lt;/p&gt;
+&lt;p&gt;For the moment though, you can get a package to install my version for Pyodide by adding this to &lt;code&gt;pyproject.toml&lt;/code&gt;:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;dependencies = [
+    "google-re2; sys_platform != 'emscripten'",
+    "re2-pyodide; sys_platform == 'emscripten'",
+]
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;That syntax is Python packaging &lt;a href="https://packaging.python.org/en/latest/specifications/dependency-specifiers/#environment-markers"&gt;environment markers&lt;/a&gt;.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/regular-expressions"&gt;regular-expressions&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/open-source"&gt;open-source&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/python"&gt;python&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="regular-expressions"/><category term="open-source"/><category term="datasette"/><category term="webassembly"/><category term="pyodide"/><category term="python"/></entry><entry><title>Datasette Enrichments (Datasette Advent Day 16)</title><link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate"/><published>2026-12-16T23:54:15+00:00</published><updated>2026-12-16T23:54:15+00:00</updated><id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=WpLscCvXOCg"&gt;Datasette Enrichments (Datasette Advent Day 16)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.&lt;/p&gt;
@@ -548,104 +614,4 @@ Our Python Software Foundation annual fundraiser page now has a tool for making 
 
 
 
-</summary><category term="youtube"/><category term="ai"/><category term="datasette"/><category term="generative-ai"/><category term="local-llms"/><category term="llms"/><category term="qwen"/><category term="datasette-agent"/></entry><entry><title>datasette-llama-server-mac 1.1.1a0</title><link href="https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/" rel="alternate"/><published>2026-12-09T22:58:54+00:00</published><updated>2026-12-09T22:58:54+00:00</updated><id>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0"&gt;datasette-llama-server-mac 1.1.1a0&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;A cheeky little plugin that bundles the latest complied macOS binary of &lt;code&gt;llama-server&lt;/code&gt; from &lt;a href="https://github.com/ggml-org/llama.cpp"&gt;llama.cpp&lt;/a&gt; - I built this so I could include this &lt;code&gt;uvx&lt;/code&gt; one-liner in my &lt;a href="https://simonwillison.net/2026/Dec/9/running-local-llms/"&gt;demo video&lt;/a&gt; and have it start a working Datasette + Datasette Agent + &lt;code&gt;llama-server&lt;/code&gt; combination with a single command:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;uvx --with datasette-llama-server-mac \
-  --with datasette-apps --with datasette-agent \
-  datasette --root --internal internal.db
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Running that command on a Mac should bring up a Datasette server that runs the bundled &lt;code&gt;llama-server&lt;/code&gt; binary and provides a UI for installing and running local models.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/llama-cpp"&gt;llama-cpp&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/uv"&gt;uv&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="llama-cpp"/><category term="datasette"/><category term="uv"/></entry><entry><title>datasette-llama-server 0.1a0</title><link href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/" rel="alternate"/><published>2026-12-09T22:49:53+00:00</published><updated>2026-12-09T22:49:53+00:00</updated><id>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0"&gt;datasette-llama-server 0.1a0&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;The &lt;a href="https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md"&gt;llama-server&lt;/a&gt; binary from the &lt;a href="https://github.com/ggml-org/llama.cpp"&gt;llama.cpp&lt;/a&gt; project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well.&lt;/p&gt;
-&lt;p&gt;The server also provides HTTP API endpoints for loading new models and checking on the server status... which enabled this new Datasette plugin.&lt;/p&gt;
-&lt;p&gt;Install &lt;code&gt;datasette-llama-server&lt;/code&gt; and Datasette gains a new page for managing a &lt;code&gt;llama-server&lt;/code&gt; subprocess, including selecting which models are loading and even installing new ones from Hugging Face:&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Screenshot of a Models management page. A disk space bar shows 158.4 GB free of 2.0 TB. Below are two model cards, unsloth/Qwen3.5-4B-GGUF (2.7 GB) and unsloth/Qwen3.6-27B-GGUF (16.8 GB), both Q4_K_M, Not loaded, 262,144 context, tagged tool calling and vision. Each card has an &amp;quot;Available to Datasette Agent&amp;quot; toggle, switched on for the first model and off for the second, plus Load and Delete buttons." src="https://static.simonwillison.net/static/2026/datasette-llama-server.webp" /&gt;&lt;/p&gt;
-&lt;p&gt;There's a full demo of the plugin in &lt;a href="https://simonwillison.net/2026/Dec/9/running-local-llms/"&gt;the latest Datasette Advent calendar video&lt;/a&gt;.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llama-cpp"&gt;llama-cpp&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm"&gt;llm&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/hugging-face"&gt;hugging-face&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="datasette-agent"/><category term="llama-cpp"/><category term="llm"/><category term="datasette"/><category term="hugging-face"/></entry><entry><title>datasette 1.0a48</title><link href="https://simonwillison.net/2026/Dec/9/datasette/" rel="alternate"/><published>2026-12-09T05:52:48+00:00</published><updated>2026-12-09T05:52:48+00:00</updated><id>https://simonwillison.net/2026/Dec/9/datasette/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/datasette/releases/tag/1.0a48"&gt;datasette 1.0a48&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;Another substantial feature release for the Datasette alpha series:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo &lt;a href="https://github.com/simonw/datasette/pull/3174"&gt;in the PR&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;A much improved UI for creating restricted API tokens. I &lt;a href="https://www.youtube.com/watch?v=bCYrY5N1Rzo&amp;amp;t=157s"&gt;demonstrated that one&lt;/a&gt; in yesterday's advent calendar video.&lt;/li&gt;
-&lt;li&gt;Users with the &lt;code&gt;trust-query&lt;/code&gt; permission can now created &lt;a href="https://docs.datasette.io/en/latest/sql_queries.html#trusted-stored-queries"&gt;trusted stored queries&lt;/a&gt; through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables.&lt;/li&gt;
-&lt;li&gt;Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. &lt;a href="https://github.com/simonw/datasette/pull/3184"&gt;Video in PR&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;You can now configure Datasette to &lt;a href="https://docs.datasette.io/en/latest/configuration.html#configuration-reference-cors"&gt;allow CORS requests&lt;/a&gt; from a specific list of domains.&lt;/li&gt;
-&lt;/ul&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/cors"&gt;cors&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/annotated-release-notes"&gt;annotated-release-notes&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="cors"/><category term="datasette"/><category term="annotated-release-notes"/></entry><entry><title>dbshare.town publishes SQLite databases via AT Protocol and Bluesky</title><link href="https://simonwillison.net/2026/Dec/9/dbshare-town/" rel="alternate"/><published>2026-12-09T04:01:29+00:00</published><updated>2026-12-09T04:01:29+00:00</updated><id>https://simonwillison.net/2026/Dec/9/dbshare-town/</id><summary type="html">
-    &lt;p&gt;&lt;a href="https://dbshare.town/"&gt;dbshare.town&lt;/a&gt; by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's &lt;a href="https://atproto.com"&gt;AT Protocol&lt;/a&gt; distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. &lt;strong&gt;dbshare.town&lt;/strong&gt; uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new &lt;a href="https://atproto.com/guides/spaces"&gt;Spaces mechanism&lt;/a&gt;, which entered public beta &lt;a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live"&gt;on December 1st&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here's what I see when I'm signed in:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/dbshare-squirrels.webp" alt="Screenshot of the dbshare.town web app. Top navigation: dbshare.town logo, Explore, a &amp;quot;+ New database&amp;quot; button and a user avatar menu. Heading: Publish SQLite databases to your PDS. Text: dbshare.town is a place to share databases you create or curate: city budgets, bird counts, side-project scrapers. Your databases live in your own ATProto account (highlighted), under the handle you already use. Find what others have published, like the ones you love, and open any of them in the browser to start digging. To the right is a large blue circle logo showing a building with a flag. Tabs: Explore, Your databases 2 (selected), Liked 0. A filter bar reads: All 2 · Public 1 · Private 1. First database: 2018 Central Park Squirrel Census, with a green &amp;quot;listed&amp;quot; badge - From https://github.com/mine-cetinkaya-rundel/nycsqui (truncated) - 616.0 KB · CC0 1.0 Universal · Created just now - with links Open in, Edit, Delete. The &amp;quot;Open in&amp;quot; menu is expanded showing: lite.datasette.io Datasette Lite, pdsls.dev the raw record, Blob URL downloads the file. Second database: fitness-data, with a padlock &amp;quot;private&amp;quot; badge - 956.0 KB · Created 4 days ago - with links Edit, Delete." style="max-width: 100%;" /&gt;&lt;/p&gt;
-&lt;p&gt;I've shared a copy of the &lt;a href="https://github.com/mine-cetinkaya-rundel/nycsquirrels18"&gt;NYC squirrel census&lt;/a&gt;, compiled into a SQLite database. You can see the &lt;a href="https://dbshare.town/@simonwillison.net/3n46v7zz7ud2d"&gt;dbshare.town page for that here&lt;/a&gt;, but note that the actual data is stored in my PDS. If you click the "Open in Datasette Lite" link you'll get a URL like this one:&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db"&gt;https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Which decodes to:&lt;/p&gt;
-&lt;p&gt;&lt;code&gt;...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;amp;name=/3n46v7zz7ud2d.db&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;That URL for retrieving the SQLite database file from my PDS is stable - the &lt;code&gt;?did=&lt;/code&gt; is my identity, the &lt;code&gt;&amp;amp;cid=&lt;/code&gt; is a content hash. I'm not sure what &lt;code&gt;&amp;amp;name=&lt;/code&gt; is for, it's not &lt;a href="https://atp.readthedocs.io/en/latest/models/com/atproto/sync/getBlob/"&gt;listed in the getBlob documentation&lt;/a&gt; - maybe it's there just to ensure the URL ends in &lt;code&gt;.db&lt;/code&gt;?&lt;/p&gt;
-&lt;p&gt;Bluesky's PDS serves open CORS headers (confirmed by my &lt;a href="https://tools.simonwillison.net/cors-fetch#url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db"&gt;CORS fetch tester tool&lt;/a&gt;), which means client-side web apps &lt;a href="https://simonwillison.net/2026/Nov/17/datasette-lite/"&gt;like Datasette Lite&lt;/a&gt; can directly access files that are hosted there.&lt;/p&gt;
-&lt;h4 id="outsourcing-file-hosting-to-someone-else"&gt;Outsourcing file hosting to someone else&lt;/h4&gt;
-&lt;p&gt;Hosting files for other people is a risky business, especially as a free, volunteer-run service. &lt;a href="https://denise.dreamwidth.org/91757.html" title="A guide to potential liability pitfalls for people running a Mastodon instance"&gt;A guide to potential liability pitfalls for people running a Mastodon instance&lt;/a&gt; is a handy description of some of the challenges involved.&lt;/p&gt;
-&lt;p&gt;A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user's own provider of choice.&lt;/p&gt;
-&lt;p&gt;Apps like &lt;code&gt;dbshare.town&lt;/code&gt; work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing applications without having to engage a lawyer before they launch their service!&lt;/p&gt;
-&lt;h4 id="a-bit-more-on-how-it-works"&gt;A bit more on how it works&lt;/h4&gt;
-&lt;p&gt;You sign into &lt;code&gt;dbshare.town&lt;/code&gt; using your AT Protocol handle (mine is &lt;code&gt;simonwillison.net&lt;/code&gt;) - which redirects you to your host (likely Bluesky itself) and presents the following authorization dialog:&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/atproto-dbshare.webp" alt="Screenshot of a Bluesky authorization dialog. Below the blue Bluesky butterfly logo: Authorize. Grant access to your account: @simonwillison.net. https://dbshare.town/client-metadata.json wants to access your account. Repository: Publish changes. Spaces: town.dbshare.vault spaces you own, with three permission badges: Read own data, Write, Manage. A yellow warning box reads: Spaces can hold private data. Use caution when granting apps access. Subject to the app's terms of service and privacy policy. Two buttons: Deny access and a blue Authorize button." style="max-width: 100%;" /&gt;&lt;/p&gt;
-&lt;p&gt;Note that it's requesting Spaces access to &lt;strong&gt;town.dbshare.vault&lt;/strong&gt;.&lt;/p&gt;
-&lt;p&gt;If you view that &lt;a href="https://dbshare.town/client-metadata.json"&gt;dbshare.town/client-metadata.json&lt;/a&gt; file you can see the encoded scopes it's requesting, pretty-printed here:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;atproto
-repo:town.dbshare.database
-repo:town.dbshare.like
-repo:town.dbshare.profile
-blob:application/x-sqlite3
-blob:image/*
-space:town.dbshare.vault
-  ?collection=town.dbshare.database
-  &amp;amp;action=read_self
-  &amp;amp;action=create
-  &amp;amp;action=update
-  &amp;amp;action=delete
-  &amp;amp;manage=create
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Those &lt;code&gt;repo:town.dbshare.&lt;/code&gt; scopes define collections in the user's repository (a "content-addressed Merkle-tree", &lt;a href="https://atproto.com/specs/repository"&gt;for what it's worth&lt;/a&gt;) that the application will be able to write to. This is where your public shared databases will be stored - on your own PDS, not on the &lt;code&gt;dbshare.town&lt;/code&gt; service.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;blob:&lt;/code&gt; scopes define the types of files that can be uploaded by the app - here that's SQLite database files and any type of image.&lt;/p&gt;
-&lt;p&gt;The &lt;code&gt;space:town.dbshare.vault&lt;/code&gt; bit is &lt;a href="https://github.com/bluesky-social/proposals/tree/main/0016-permissioned-data#oauth-scopes"&gt;documented here&lt;/a&gt;. A space is effectively a namespace within your PDS that you can control access to, so it's private by default but specific AT Protocol users (or groups of users) can be granted permission to access it.&lt;/p&gt;
-&lt;h4 id="cors-enabled-file-uploads"&gt;CORS-enabled file uploads&lt;/h4&gt;
-&lt;p&gt;I uploaded a new file through the &lt;code&gt;dbshare.town&lt;/code&gt; UI and used "copy as curl" to grab the request made by my browser. The uploaded data went directly to my PDS via the &lt;code&gt;com.atproto.repo.uploadBlob&lt;/code&gt; method:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;curl 'https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.repo.uploadBlob' \
-  -X 'POST' \
-  -H 'Content-Type: application/x-sqlite3' \
-  -H 'Accept: */*' \
-  -H 'Authorization: DPoP eyJ0e...' \
-  -H 'Sec-Fetch-Site: cross-site' \
-  -H 'Sec-Fetch-Mode: cors' \
-  -H 'Origin: https://dbshare.town' \
-  -H 'Content-Length: 835584' \
-  -H 'DPoP: eyJhb...' \
-  -H 'Priority: u=3, i' \
-  -H 'atproto-accept-labelers: did:plc:ar7c4by46qjdydhdevvrndac;redact' \
-  --data-raw $'SQLite format 3\x00\x10\x00...'
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Being able to sign in with Bluesky / AT Protocol to any web application and then have that application push file uploads directly to your PDS (via a CORS-enabled API, so no need for the application to proxy the file upload) feels like a really useful capability.&lt;/p&gt;
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/alex-garcia"&gt;alex-garcia&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cors"&gt;cors&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="sqlite"/><category term="datasette-lite"/><category term="alex-garcia"/><category term="cors"/><category term="bluesky"/></entry></feed>
+</summary><category term="youtube"/><category term="ai"/><category term="datasette"/><category term="generative-ai"/><category term="local-llms"/><category term="llms"/><category term="qwen"/><category term="datasette-agent"/></entry></feed>
