@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-17T22:32:19+00:00</updated><author><name>Simon Willison</name></author><entry><title>UK mountains in the Grand Canyon</title><link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="alternate"/><published>2026-12-17T22:32:19+00:00</published><updated>2026-12-17T22:32:19+00:00</updated><id>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-18T00:27:27+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Gilad Edelman</title><link href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" rel="alternate"/><published>2026-12-18T00:27:27+00:00</published><updated>2026-12-18T00:27:27+00:00</updated><id>https://simonwillison.net/2026/Dec/18/gilad-edelman/</id><summary type="html">
+    &lt;blockquote cite="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/"&gt;&lt;p&gt;The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/"&gt;Gilad Edelman&lt;/a&gt;, The Literary Industry Is Destroying Its Own Credibility&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai-ethics"&gt;ai-ethics&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/writing"&gt;writing&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai-misuse"&gt;ai-misuse&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="ai-ethics"/><category term="ai"/><category term="llms"/><category term="writing"/><category term="ai-misuse"/><category term="generative-ai"/></entry><entry><title>UK mountains in the Grand Canyon</title><link href="https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/" rel="alternate"/><published>2026-12-17T22:32:19+00:00</published><updated>2026-12-17T22:32:19+00:00</updated><id>https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</id><summary type="html">
     
         &lt;p&gt;&lt;strong&gt;Tool:&lt;/strong&gt; &lt;a href="https://tools.simonwillison.net/fits-in-grand-canyon"&gt;UK mountains in the Grand Canyon&lt;/a&gt;&lt;/p&gt;
         &lt;p&gt;When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the &lt;a href="https://en.wikipedia.org/wiki/Brecon_Beacons"&gt;Brecon Beacons&lt;/a&gt; in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.&lt;/p&gt;
@@ -589,29 +597,4 @@ Our Python Software Foundation annual fundraiser page now has a tool for making 
 
 
 
-</summary><category term="python"/><category term="psf"/></entry><entry><title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title><link href="https://simonwillison.net/2026/Dec/9/running-local-llms/" rel="alternate"/><published>2026-12-09T23:56:27+00:00</published><updated>2026-12-09T23:56:27+00:00</updated><id>https://simonwillison.net/2026/Dec/9/running-local-llms/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=_cUd4W6HMXI"&gt;Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;a href="https://github.com/datasette/datasette-llama-server"&gt;datasette-llama-server&lt;/a&gt; is a brand new plugin for Datasette that uses a &lt;code&gt;llama-server&lt;/code&gt; subprocess (from &lt;a href="https://github.com/ggml-org/llama.cpp"&gt;llama.cpp&lt;/a&gt;) to serve local models that can then be prompted through &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;In this video I demonstrate the new plugin running both &lt;a href="https://huggingface.co/Qwen/Qwen3.5-4B"&gt;Qwen 3.5 4B&lt;/a&gt; (2.7 GB) and &lt;a href="https://huggingface.co/Qwen/Qwen4-35B-A3B"&gt;Qwen 4 35B-A3B&lt;/a&gt; (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using &lt;a href="https://github.com/datasette/datasette-apps"&gt;Datasette Apps&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Since these are local models, all of this can run entirely offline once the models themselves have been installed.&lt;/p&gt;
-&lt;p&gt;Here's the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of &lt;code&gt;llama-server&lt;/code&gt;):&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;uvx --with datasette-apps \
-  --with datasette-llama-server-mac \
-  --with datasette-agent \
-  datasette content.db --root --internal internal.db
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;You can grab the &lt;code&gt;content.db&lt;/code&gt; database I used with:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;wget https://datasette.io/content.db
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;&lt;lite-youtube videoid="_cUd4W6HMXI" js-api="js-api"
-  title="Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-  playlabel="Play: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/local-llms"&gt;local-llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/qwen"&gt;qwen&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="ai"/><category term="datasette"/><category term="generative-ai"/><category term="local-llms"/><category term="llms"/><category term="qwen"/><category term="datasette-agent"/></entry></feed>
+</summary><category term="python"/><category term="psf"/></entry></feed>
