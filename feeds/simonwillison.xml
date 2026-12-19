@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-18T21:31:00+00:00</updated><author><name>Simon Willison</name></author><entry><title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title><link href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" rel="alternate"/><published>2026-12-18T21:31:00+00:00</published><updated>2026-12-18T21:31:00+00:00</updated><id>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-19T21:53:24+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Maciej Cegłowski</title><link href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" rel="alternate"/><published>2026-12-19T21:53:24+00:00</published><updated>2026-12-19T21:53:24+00:00</updated><id>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</id><summary type="html">
+    &lt;blockquote cite="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"&gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.&lt;/p&gt;
+&lt;p&gt;It was hard to argue across this code/text divide without sounding condescending or like a cult member.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"&gt;Maciej Cegłowski&lt;/a&gt;, Notes From Atop the AI Summit&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/maciej-ceglowski"&gt;maciej-ceglowski&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="maciej-ceglowski"/><category term="coding-agents"/><category term="generative-ai"/><category term="ai"/><category term="llms"/></entry><entry><title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title><link href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" rel="alternate"/><published>2026-12-18T21:31:00+00:00</published><updated>2026-12-18T21:31:00+00:00</updated><id>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-18-search-open-data-portals"&gt;Search open data portals and import data into Datasette (Datasette Advent Day 18)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 Two new plugins for Datasette Advent today:&lt;/p&gt;
@@ -540,20 +549,4 @@ This video introduces the brand new &lt;a href="https://github.com/datasette/dat
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="bluesky"/><category term="datasette"/><category term="openai"/></entry><entry><title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title><link href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" rel="alternate"/><published>2026-12-11T23:52:35+00:00</published><updated>2026-12-11T23:52:35+00:00</updated><id>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=3t8vW4eu6eM"&gt;Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-The &lt;a href="https://github.com/simonw/datasette-graphql"&gt;datasette-graphql&lt;/a&gt; plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.&lt;/p&gt;
-&lt;p&gt;The &lt;a href="https://github.com/simonw/datasette-graphql/releases/tag/3.2a0"&gt;latest release&lt;/a&gt; of that plugin adds support for &lt;a href="https://agent.datasette.io/"&gt;Datasette Agent&lt;/a&gt;, so you can get AI assistance constructing your GraphQL queries.&lt;/p&gt;
-&lt;p&gt;This video demonstrates &lt;code&gt;datasette-graphql&lt;/code&gt; and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="3t8vW4eu6eM" js-api="js-api"
-  title="Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
-  playlabel="Play: Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sqlite"&gt;sqlite&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/graphql"&gt;graphql&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="sqlite"/><category term="youtube"/><category term="graphql"/><category term="datasette"/><category term="datasette-agent"/></entry></feed>
+</summary><category term="bluesky"/><category term="datasette"/><category term="openai"/></entry></feed>
