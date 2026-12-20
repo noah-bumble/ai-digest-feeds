@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-19T21:53:24+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Maciej Cegłowski</title><link href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" rel="alternate"/><published>2026-12-19T21:53:24+00:00</published><updated>2026-12-19T21:53:24+00:00</updated><id>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-19T23:56:01+00:00</updated><author><name>Simon Willison</name></author><entry><title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title><link href="https://simonwillison.net/2026/Dec/19/datasette-io/" rel="alternate"/><published>2026-12-19T23:56:01+00:00</published><updated>2026-12-19T23:56:01+00:00</updated><id>https://simonwillison.net/2026/Dec/19/datasette-io/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-19-how-datasette-io-works"&gt;How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+A behind-the-scenes look at how &lt;a href="https://datasette.io/"&gt;datasette.io&lt;/a&gt; runs on top of Datasette, how the new &lt;a href="https://datasette.io/advent"&gt;Advent calendar&lt;/a&gt; works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also &lt;a href="https://simonwillison.net/2021/Jul/28/baked-data/"&gt;The Baked Data architectural pattern&lt;/a&gt; and the &lt;a href="https://github.com/simonw/datasette.io"&gt;simonw/datasette.io&lt;/a&gt; repository on GitHub.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="g3VUzwIihqU" js-api="js-api"
+  title="How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+  playlabel="Play: How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/baked-data"&gt;baked-data&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="datasette"/><category term="baked-data"/></entry><entry><title>Quoting Maciej Cegłowski</title><link href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/" rel="alternate"/><published>2026-12-19T21:53:24+00:00</published><updated>2026-12-19T21:53:24+00:00</updated><id>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</id><summary type="html">
     &lt;blockquote cite="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"&gt;&lt;p&gt;There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.&lt;/p&gt;
 &lt;p&gt;It was hard to argue across this code/text divide without sounding condescending or like a cult member.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"&gt;Maciej Cegłowski&lt;/a&gt;, Notes From Atop the AI Summit&lt;/p&gt;
@@ -538,15 +552,4 @@ This video introduces the brand new &lt;a href="https://github.com/datasette/dat
 
 
 
-</summary><category term="youtube"/><category term="datasette"/><category term="bluesky"/></entry><entry><title>datasette-auth-atproto 0.1</title><link href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/" rel="alternate"/><published>2026-12-12T23:35:39+00:00</published><updated>2026-12-12T23:35:39+00:00</updated><id>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1"&gt;datasette-auth-atproto 0.1&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;A new authentication plugin for Datasette, and the subject of &lt;a href="https://github.com/datasette/datasette-auth-atproto"&gt;today's advent video&lt;/a&gt;. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.&lt;/p&gt;
-&lt;p&gt;The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is &lt;code&gt;simonwillison.net&lt;/code&gt;) as the identity to kick off the sign in process.&lt;/p&gt;
-&lt;p&gt;My favorite thing about sign in with Bluesky/AT Protocol though is that there's &lt;em&gt;no setup required&lt;/em&gt;. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="bluesky"/><category term="datasette"/><category term="openai"/></entry></feed>
+</summary><category term="youtube"/><category term="datasette"/><category term="bluesky"/></entry></feed>
