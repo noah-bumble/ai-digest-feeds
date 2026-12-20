@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-19T23:56:01+00:00</updated><author><name>Simon Willison</name></author><entry><title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title><link href="https://simonwillison.net/2026/Dec/19/datasette-io/" rel="alternate"/><published>2026-12-19T23:56:01+00:00</published><updated>2026-12-19T23:56:01+00:00</updated><id>https://simonwillison.net/2026/Dec/19/datasette-io/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-20T22:50:17+00:00</updated><author><name>Simon Willison</name></author><entry><title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title><link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/" rel="alternate"/><published>2026-12-20T22:50:17+00:00</published><updated>2026-12-20T22:50:17+00:00</updated><id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=-UymVrp2UnA"&gt;The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;a href="https://lite.datasette.io/"&gt;Datasette Lite&lt;/a&gt; runs Datasette entirely in your web browser using Pyodide and WebAssembly - see &lt;a href="https://datasette.io/videos/day-4-datasette-lite"&gt;this previous video&lt;/a&gt; for more on how that works.&lt;/p&gt;
+&lt;p&gt;Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a &lt;a href="https://www.npmjs.com/package/datasette-lite"&gt;datasette-lite npm package&lt;/a&gt; which turns Datasette Lite into a reusable Web Component - something you can install with &lt;code&gt;npm&lt;/code&gt; or load directly from a CDN.&lt;/p&gt;
+&lt;p&gt;The new &lt;a href="https://lite.datasette.io/npm/"&gt;Datasette Lite Web Component configuration tool&lt;/a&gt; provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from &lt;a href="https://unpkg.com"&gt;UNPKG&lt;/a&gt; and display your own data.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="-UymVrp2UnA" js-api="js-api"
+  title="The datasette-lite Web Component (Datasette Advent Day 20)"
+  playlabel="Play: The datasette-lite Web Component (Datasette Advent Day 20)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/web-components"&gt;web-components&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="datasette"/><category term="web-components"/><category term="datasette-lite"/></entry><entry><title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title><link href="https://simonwillison.net/2026/Dec/19/datasette-io/" rel="alternate"/><published>2026-12-19T23:56:01+00:00</published><updated>2026-12-19T23:56:01+00:00</updated><id>https://simonwillison.net/2026/Dec/19/datasette-io/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-19-how-datasette-io-works"&gt;How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 A behind-the-scenes look at how &lt;a href="https://datasette.io/"&gt;datasette.io&lt;/a&gt; runs on top of Datasette, how the new &lt;a href="https://datasette.io/advent"&gt;Advent calendar&lt;/a&gt; works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also &lt;a href="https://simonwillison.net/2021/Jul/28/baked-data/"&gt;The Baked Data architectural pattern&lt;/a&gt; and the &lt;a href="https://github.com/simonw/datasette.io"&gt;simonw/datasette.io&lt;/a&gt; repository on GitHub.&lt;/p&gt;
@@ -536,20 +552,4 @@ Earlier this year I added the &lt;code&gt;shot-scraper video&lt;/code&gt; comman
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/3d"&gt;3d&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/blender"&gt;blender&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/slop"&gt;slop&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/gpt"&gt;gpt&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="3d"/><category term="ai"/><category term="openai"/><category term="generative-ai"/><category term="llms"/><category term="blender"/><category term="slop"/><category term="gpt"/></entry><entry><title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title><link href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/" rel="alternate"/><published>2026-12-12T23:54:53+00:00</published><updated>2026-12-12T23:54:53+00:00</updated><id>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=f6HoRQdFVXw"&gt;Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-This video introduces the brand new &lt;a href="https://github.com/datasette/datasette-auth-atproto"&gt;datasette-auth-atproto&lt;/a&gt; plugin for Datasette, which adds the ability to "Sign in with Bluesky", or any other AT Protocol identity, to your Datasette instance.&lt;/p&gt;
-&lt;p&gt;Unlike &lt;a href="https://github.com/simonw/datasette-auth-github"&gt;datasette-auth-github&lt;/a&gt;, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.&lt;/p&gt;
-&lt;p&gt;Here's &lt;a href="https://docs.datasette.io/en/latest/authentication.html"&gt;full documentation&lt;/a&gt; on Datasette's approach to authentication and permissions.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="f6HoRQdFVXw" js-api="js-api"
-  title="Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
-  playlabel="Play: Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/bluesky"&gt;bluesky&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="datasette"/><category term="bluesky"/></entry></feed>
+</summary><category term="3d"/><category term="ai"/><category term="openai"/><category term="generative-ai"/><category term="llms"/><category term="blender"/><category term="slop"/><category term="gpt"/></entry></feed>
