@@ -58,7 +58,7 @@
   &lt;img src="https://static.simonwillison.net/static/2026/sonnet-max.webp" alt="Sonnet 5.6 max: flat cartoon illustration of a white pelican in a teal scarf riding a red bicycle along a beachside road. Its orange legs reach the pedals, its wing tips grip the handlebars, and a wicker basket on the front holds a grumpy-looking blue fish. Sun, clouds and sea in the background." style="flex: 1 1 0; min-width: 0; width: 50%; height: auto;" /&gt;
   &lt;img src="https://static.simonwillison.net/static/2026/opus-max.webp" alt="Opus 5.6 max: a very similar flat cartoon illustration of a white pelican riding a red bicycle along a beachside road, this time with a red scarf streaming behind it. The front wicker basket holds a blue fish and a fish tail, the sun has a soft glow, and there is a small red sailboat out on the sea." style="flex: 1 1 0; min-width: 0; width: 50%; height: auto;" /&gt;
 &lt;/div&gt;
-&lt;p&gt;Meanwhile Anthropic's Alex Albert &lt;a href="https://twitter.com/alexalbert__/status/2135100921264971953"&gt;ran his own variant&lt;/a&gt;:&lt;/p&gt;
+&lt;p style="margin-top: 1em"&gt;Meanwhile, Anthropic's Alex Albert &lt;a href="https://twitter.com/alexalbert__/status/2135100921264971953"&gt;ran his own variant&lt;/a&gt;:&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&lt;code&gt;A pelican riding a bicycle. Take it as far as it can possibly go.&lt;/code&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -199,7 +199,7 @@ Two new plugins for Datasette Advent today:&lt;/p&gt;
     &lt;span class="pl-k"&gt;return&lt;/span&gt; {&lt;span class="pl-s"&gt;"id"&lt;/span&gt;: &lt;span class="pl-s"&gt;"root"&lt;/span&gt;}&lt;/pre&gt;
 
 &lt;p&gt;I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;uvx --with datasette-unsafe-root-for-all datasette
+&lt;pre&gt;&lt;code&gt;uvx --with datasette-unsafe-root-for-all datasette --root
 &lt;/code&gt;&lt;/pre&gt;
     
     
