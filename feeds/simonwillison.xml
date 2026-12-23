@@ -1,5 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-21T23:59:32+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Artificial Analysis</title><link href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" rel="alternate"/><published>2026-12-21T23:59:32+00:00</published><updated>2026-12-21T23:59:32+00:00</updated><id>https://simonwillison.net/2026/Dec/21/artificial-analysis/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-22T23:57:20+00:00</updated><author><name>Simon Willison</name></author><entry><title>datasette-export-database 0.3a3</title><link href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" rel="alternate"/><published>2026-12-22T23:57:20+00:00</published><updated>2026-12-22T23:57:20+00:00</updated><id>https://simonwillison.net/2026/Dec/22/datasette-export-database/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-export-database/releases/tag/0.3a3"&gt;datasette-export-database 0.3a3&lt;/a&gt;&lt;/p&gt;
+        &lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixed a bug where exporting a database with a malicious filename could trigger code execution. &lt;a href="https://github.com/datasette/datasette-export-database/issues/8"&gt;#8&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.&lt;/p&gt;
+    
+    
+
+</summary></entry><entry><title>llm-anthropic 0.32</title><link href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" rel="alternate"/><published>2026-12-22T23:53:09+00:00</published><updated>2026-12-22T23:53:09+00:00</updated><id>https://simonwillison.net/2026/Dec/22/llm-anthropic/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/llm-anthropic/releases/tag/0.32"&gt;llm-anthropic 0.32&lt;/a&gt;&lt;/p&gt;
+        &lt;blockquote&gt;
+&lt;ul&gt;
+&lt;li&gt;Added models &lt;code&gt;claude-opus-5.6&lt;/code&gt; and &lt;code&gt;claude-sonnet-5.6&lt;/code&gt; &lt;a href="https://github.com/simonw/llm-anthropic/issue/110"&gt;#110&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/blockquote&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/llm"&gt;llm&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/anthropic"&gt;anthropic&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/claude"&gt;claude&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="llm"/><category term="anthropic"/><category term="claude"/></entry><entry><title>asgi-gzip 0.4</title><link href="https://simonwillison.net/2026/Dec/22/asgi-gzip/" rel="alternate"/><published>2026-12-22T23:49:26+00:00</published><updated>2026-12-22T23:49:26+00:00</updated><id>https://simonwillison.net/2026/Dec/22/asgi-gzip/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/asgi-gzip/releases/tag/0.4"&gt;asgi-gzip 0.4&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;My &lt;a href="https://github.com/simonw/asgi-gzip"&gt;asgi-gzip&lt;/a&gt; library imitates gzip compression support from Starlette using &lt;a href="https://simonwillison.net/2022/Apr/28/issue-on-changes/"&gt;a scraping technique&lt;/a&gt; to alert me to changes in that library.&lt;/p&gt;
+&lt;p&gt;This release catches up to &lt;a href="https://github.com/simonw/asgi-gzip/issues/9"&gt;Starlette's most recent implementation&lt;/a&gt;, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/starlette"&gt;starlette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/gzip"&gt;gzip&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/asgi"&gt;asgi&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="starlette"/><category term="gzip"/><category term="asgi"/><category term="pyodide"/></entry><entry><title>Quoting Artificial Analysis</title><link href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" rel="alternate"/><published>2026-12-21T23:59:32+00:00</published><updated>2026-12-21T23:59:32+00:00</updated><id>https://simonwillison.net/2026/Dec/21/artificial-analysis/</id><summary type="html">
     &lt;blockquote cite="https://twitter.com/artificialanlys/status/2135099265554997386"&gt;&lt;p&gt;Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2&lt;/p&gt;
 &lt;p&gt;Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://twitter.com/artificialanlys/status/2135099265554997386"&gt;Artificial Analysis&lt;/a&gt;&lt;/p&gt;
@@ -408,42 +443,4 @@ Today's xkcd is beautiful, and worth spending some time with (it's a long one).
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="datasette"/></entry><entry><title>Ask HN: How do I stop getting dumber</title><link href="https://simonwillison.net/2026/Dec/15/hn-50906511/" rel="alternate"/><published>2026-12-15T15:58:40+00:00</published><updated>2026-12-15T15:58:40+00:00</updated><id>https://simonwillison.net/2026/Dec/15/hn-50906511/</id><summary type="html">
-    
-        &lt;p&gt;&lt;a href="https://news.ycombinator.com/item?id=50906074#50906511"&gt;My comment&lt;/a&gt; on &lt;a href="https://news.ycombinator.com/item?id=50906074"&gt;Ask HN: How do I stop getting dumber&lt;/a&gt; &amp;mdash; Hacker News.&lt;/p&gt;&lt;p&gt;Stay curious.&lt;/p&gt;
-&lt;p&gt;One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).&lt;/p&gt;
-&lt;p&gt;In an interview in the "Coders at Work" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.&lt;/p&gt;
-&lt;p&gt;See also "The Law of Leaky Abstractions" by Joel Spolsky: &lt;a href="https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"&gt;https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example.&lt;/p&gt;
-&lt;p&gt;If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.&lt;/p&gt;
-&lt;p&gt;(Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I &lt;em&gt;suck&lt;/em&gt; at that.)&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/joel-spolsky"&gt;joel-spolsky&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/brad-fitzpatrick"&gt;brad-fitzpatrick&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/hacker-news"&gt;hacker-news&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/careers"&gt;careers&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="joel-spolsky"/><category term="brad-fitzpatrick"/><category term="ai"/><category term="hacker-news"/><category term="careers"/></entry><entry><title>Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)</title><link href="https://simonwillison.net/2026/Dec/14/refactoring-tables/" rel="alternate"/><published>2026-12-14T23:52:55+00:00</published><updated>2026-12-14T23:52:55+00:00</updated><id>https://simonwillison.net/2026/Dec/14/refactoring-tables/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-14-extract-columns"&gt;Refactoring tables in Datasette with &amp;quot;extract columns&amp;quot; (Datasette Advent Day 14)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" (&lt;a href="https://github.com/simonw/datasette/pull/3225"&gt;PR here&lt;/a&gt;), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.&lt;/p&gt;
-&lt;p&gt;I'm evolving Datasette to add more features for cleaning data. This one is a UI over the &lt;a href="https://sqlite-utils.datasette.io/en/stable/python-api.html#extracting-columns-into-a-separate-table"&gt;sqlite-utils extract&lt;/a&gt; mechanism, which is becoming a bit of a trend for Datasette features.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="Dp9qQLwf_u8" js-api="js-api"
-  title="Refactoring tables in Datasette with extract columns (Datasette Advent Day 14)"
-  playlabel="Play: Refactoring tables in Datasette with extract columns (Datasette Advent Day 14)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/sqlite-utils"&gt;sqlite-utils&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="datasette"/><category term="sqlite-utils"/></entry><entry><title>Quoting Sarah Drasner</title><link href="https://simonwillison.net/2026/Dec/14/sarah-drasner/" rel="alternate"/><published>2026-12-14T23:01:10+00:00</published><updated>2026-12-14T23:01:10+00:00</updated><id>https://simonwillison.net/2026/Dec/14/sarah-drasner/</id><summary type="html">
-    &lt;blockquote cite="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&gt;&lt;p&gt;&lt;strong&gt;AI has changed things&lt;/strong&gt;: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]&lt;/p&gt;
-&lt;p&gt;You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&gt;Sarah Drasner&lt;/a&gt;, Recalculating How We Use WebAssembly&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/sandboxing"&gt;sandboxing&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="sandboxing"/><category term="webassembly"/></entry></feed>
+</summary><category term="datasette"/></entry></feed>
