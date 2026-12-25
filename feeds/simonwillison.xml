@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-25T11:31:54+00:00</updated><author><name>Simon Willison</name></author><entry><title>How I build and release Datasette plugins (Datasette Advent Day 25)</title><link href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" rel="alternate"/><published>2026-12-25T11:31:54+00:00</published><updated>2026-12-25T11:31:54+00:00</updated><id>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-25T15:45:33+00:00</updated><author><name>Simon Willison</name></author><entry><title>Pelican brass band Christmas carols</title><link href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/" rel="alternate"/><published>2026-12-25T15:45:33+00:00</published><updated>2026-12-25T15:45:33+00:00</updated><id>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</id><summary type="html">
+    &lt;p&gt;For Christmas Day, I had Claude (Opus 5.6) create this &lt;a href="https://static.simonwillison.net/static/2026/pelican-carols/index.html"&gt;animated scene&lt;/a&gt; of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://static.simonwillison.net/static/2026/pelican-carols/index.html"&gt;&lt;img alt="Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves form a brass band: eight play trumpets, French horns, trombones, a sousaphone and a drum, while the ninth, in a top hat, conducts from on top of a wrapped present. Around them are a Christmas tree, string lights, a snowman, a bucket of fish and a parked bicycle, with a Merry Christmas sign along the pier's edge. About a dozen seals watch from the water, and a tag in the corner says &amp;quot;Do not open!&amp;quot; A red sidebar lists nine carols, from Hark! the herald angels sing to Ding dong! merrily on high, above a play button." src="https://static.simonwillison.net/static/2026/pelican-carols.webp" /&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Don't miss the diva pelican hidden in the gift box at the back of the scene!&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/claude"&gt;claude&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="claude"/></entry><entry><title>How I build and release Datasette plugins (Datasette Advent Day 25)</title><link href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" rel="alternate"/><published>2026-12-25T11:31:54+00:00</published><updated>2026-12-25T11:31:54+00:00</updated><id>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-25-building-datasette-plugins"&gt;How I build and release Datasette plugins (Datasette Advent Day 25)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 My full process for building and shipping a new Datasette plugin, using the &lt;a href="https://github.com/simonw/datasette-plugin"&gt;datasette-plugin cookiecutter template&lt;/a&gt;, GitHub Actions, and a little bit of help from Claude Code.&lt;/p&gt;
@@ -450,16 +459,4 @@ Datasette Enrichments provides a way to apply row-by-row transformations to a ta
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/enrichments"&gt;enrichments&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="datasette"/><category term="enrichments"/></entry><entry><title>xkcd 3338: Internet Friends</title><link href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" rel="alternate"/><published>2026-12-16T22:17:40+00:00</published><updated>2026-12-16T22:17:40+00:00</updated><id>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://xkcd.com/3338/"&gt;xkcd 3338: Internet Friends&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Today's xkcd is beautiful, and worth spending some time with (it's a long one).
-
-    &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href="https://lobste.rs/s/zxir67/internet_friends"&gt;Lobste.rs&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/internet-history"&gt;internet-history&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/xkcd"&gt;xkcd&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="internet-history"/><category term="xkcd"/><category term="ai"/><category term="generative-ai"/><category term="llms"/></entry></feed>
+</summary><category term="datasette"/><category term="enrichments"/></entry></feed>
