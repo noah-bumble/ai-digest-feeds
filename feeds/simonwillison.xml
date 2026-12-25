@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-24T22:58:15+00:00</updated><author><name>Simon Willison</name></author><entry><title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title><link href="https://simonwillison.net/2026/Dec/24/dbshare-town/" rel="alternate"/><published>2026-12-24T22:58:15+00:00</published><updated>2026-12-24T22:58:15+00:00</updated><id>https://simonwillison.net/2026/Dec/24/dbshare-town/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-25T11:31:54+00:00</updated><author><name>Simon Willison</name></author><entry><title>How I build and release Datasette plugins (Datasette Advent Day 25)</title><link href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" rel="alternate"/><published>2026-12-25T11:31:54+00:00</published><updated>2026-12-25T11:31:54+00:00</updated><id>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-25-building-datasette-plugins"&gt;How I build and release Datasette plugins (Datasette Advent Day 25)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+My full process for building and shipping a new Datasette plugin, using the &lt;a href="https://github.com/simonw/datasette-plugin"&gt;datasette-plugin cookiecutter template&lt;/a&gt;, GitHub Actions, and a little bit of help from Claude Code.&lt;/p&gt;
+&lt;p&gt;The plugin built in the video is &lt;a href="https://github.com/datasette/datasette-sparklines"&gt;datasette-sparklines&lt;/a&gt;, which turns JSON arrays of numbers into little inline charts. It's &lt;a href="https://pypi.org/project/datasette-sparklines/"&gt;on PyPI&lt;/a&gt; and you can try it &lt;a href="https://simonwillison.net/u/13n"&gt;in Datasette Lite&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;lite-youtube videoid="28nDezBQD38" js-api="js-api"
+  title="How I build and release Datasette plugins (Datasette Advent Day 25)"
+  playlabel="Play: How I build and release Datasette plugins (Datasette Advent Day 25)"
+&gt; &lt;/lite-youtube&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="youtube"/><category term="datasette"/></entry><entry><title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title><link href="https://simonwillison.net/2026/Dec/24/dbshare-town/" rel="alternate"/><published>2026-12-24T22:58:15+00:00</published><updated>2026-12-24T22:58:15+00:00</updated><id>https://simonwillison.net/2026/Dec/24/dbshare-town/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-24-dbshare-town"&gt;Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;a href="https://dbshare.town/"&gt;dbshare.town&lt;/a&gt; is Alex Garcia's project that supports publishing SQLite databases using the &lt;a href="https://atproto.com/"&gt;AT Protocol&lt;/a&gt; that backs Bluesky.&lt;/p&gt;
@@ -447,13 +462,4 @@ Today's xkcd is beautiful, and worth spending some time with (it's a long one).
 
 
 
-</summary><category term="internet-history"/><category term="xkcd"/><category term="ai"/><category term="generative-ai"/><category term="llms"/></entry><entry><title>California Brown Pelican</title><link href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" rel="alternate"/><published>2026-12-16T16:35:00+00:00</published><updated>2026-12-16T16:35:00+00:00</updated><id>https://simonwillison.net/2026/Dec/16/sighting-420517649/</id><summary type="html">
-    
-        &lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173386/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173409/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173444/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://static.inaturalist.org/photos/775173481/large.jpg" alt="California Brown Pelican"&gt;&lt;/p&gt;&lt;p&gt;California Brown Pelican, in Pillar Point Harbor, CA, US&lt;/p&gt;&lt;p&gt;It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season.&lt;/p&gt;
-&lt;p&gt;International Bird Rescue wrote about this in &lt;a href="https://www.birdrescue.org/a-tough-winter-for-seabirds/"&gt;A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds&lt;/a&gt;. They have a large number of pelican patients right now, and would &lt;a href="https://www.birdrescue.org/donate/"&gt;appreciate your financial support&lt;/a&gt;.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/wildlife"&gt;wildlife&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="wildlife"/></entry></feed>
+</summary><category term="internet-history"/><category term="xkcd"/><category term="ai"/><category term="generative-ai"/><category term="llms"/></entry></feed>
