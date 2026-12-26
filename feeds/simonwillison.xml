@@ -31,7 +31,17 @@ My full process for building and shipping a new Datasette plugin, using the &lt;
 
 
 
-</summary><category term="youtube"/><category term="datasette"/></entry><entry><title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title><link href="https://simonwillison.net/2026/Dec/24/dbshare-town/" rel="alternate"/><published>2026-12-24T22:58:15+00:00</published><updated>2026-12-24T22:58:15+00:00</updated><id>https://simonwillison.net/2026/Dec/24/dbshare-town/</id><summary type="html">
+</summary><category term="youtube"/><category term="datasette"/></entry><entry><title>datasette-sparklines 0.1</title><link href="https://simonwillison.net/2026/Dec/25/datasette-sparklines/" rel="alternate"/><published>2026-12-25T08:57:27+00:00</published><updated>2026-12-25T08:57:27+00:00</updated><id>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</id><summary type="html">
+    
+        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-sparklines/releases/tag/0.1"&gt;datasette-sparklines 0.1&lt;/a&gt;&lt;/p&gt;
+        &lt;p&gt;The plugin I built while recording &lt;a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"&gt;this video&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="A table with names of packages and sparklines showing their daily downloads." src="https://static.simonwillison.net/static/2026/datasette-sparklines.webp" /&gt;&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="datasette"/></entry><entry><title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title><link href="https://simonwillison.net/2026/Dec/24/dbshare-town/" rel="alternate"/><published>2026-12-24T22:58:15+00:00</published><updated>2026-12-24T22:58:15+00:00</updated><id>https://simonwillison.net/2026/Dec/24/dbshare-town/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-24-dbshare-town"&gt;Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;a href="https://dbshare.town/"&gt;dbshare.town&lt;/a&gt; is Alex Garcia's project that supports publishing SQLite databases using the &lt;a href="https://atproto.com/"&gt;AT Protocol&lt;/a&gt; that backs Bluesky.&lt;/p&gt;
@@ -439,19 +449,4 @@ Today's &lt;a href="https://datasette.io/advent"&gt;Datasette Advent&lt;/a&gt; v
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/regular-expressions"&gt;regular-expressions&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/open-source"&gt;open-source&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/python"&gt;python&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="regular-expressions"/><category term="open-source"/><category term="datasette"/><category term="webassembly"/><category term="pyodide"/><category term="python"/></entry><entry><title>Datasette Enrichments (Datasette Advent Day 16)</title><link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/" rel="alternate"/><published>2026-12-16T23:54:15+00:00</published><updated>2026-12-16T23:54:15+00:00</updated><id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.youtube.com/watch?v=WpLscCvXOCg"&gt;Datasette Enrichments (Datasette Advent Day 16)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.&lt;/p&gt;
-&lt;p&gt;The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="WpLscCvXOCg" js-api="js-api"
-  title="Datasette Enrichments (Datasette Advent Day 16)"
-  playlabel="Play: Datasette Enrichments (Datasette Advent Day 16)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/enrichments"&gt;enrichments&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-agent"&gt;datasette-agent&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="datasette"/><category term="enrichments"/><category term="datasette-agent"/></entry></feed>
+</summary><category term="regular-expressions"/><category term="open-source"/><category term="datasette"/><category term="webassembly"/><category term="pyodide"/><category term="python"/></entry></feed>
