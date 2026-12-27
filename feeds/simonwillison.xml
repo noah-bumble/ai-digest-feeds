@@ -1,5 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-26T05:10:47+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Sholto Douglas, Anthropic</title><link href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" rel="alternate"/><published>2026-12-26T05:10:47+00:00</published><updated>2026-12-26T05:10:47+00:00</updated><id>https://simonwillison.net/2026/Dec/26/sholto-douglas/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-27T12:25:25+00:00</updated><author><name>Simon Willison</name></author><entry><title>Publishing Git repos with a static site generator</title><link href="https://simonwillison.net/2026/Dec/27/git-repos-static/" rel="alternate"/><published>2026-12-27T12:25:25+00:00</published><updated>2026-12-27T12:25:25+00:00</updated><id>https://simonwillison.net/2026/Dec/27/git-repos-static/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://alexwlchan.net/2026/static-git/"&gt;Publishing Git repos with a static site generator&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Lovely piece of work by Alex Chan, who migrated &lt;a href="https://alexwlchan.net/projects/"&gt;their public projects&lt;/a&gt; from GitHub to their own static hosting by taking advantage of Git's "&lt;a href="https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol"&gt;dumb protocol&lt;/a&gt;", which supports serving a read-only copy of a repository using static file served over HTTP.
+
+    &lt;p&gt;&lt;small&gt;&lt;/small&gt;Via &lt;a href="https://lobste.rs/s/12fja2/publishing_git_repos_with_static_site"&gt;Lobste.rs&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/git"&gt;git&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/open-source"&gt;open-source&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="git"/><category term="open-source"/></entry><entry><title>Endings and Beginnings</title><link href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" rel="alternate"/><published>2026-12-27T11:54:04+00:00</published><updated>2026-12-27T11:54:04+00:00</updated><id>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/"&gt;Endings and Beginnings&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.&lt;/p&gt;
+&lt;p&gt;I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]&lt;/p&gt;
+&lt;p&gt;The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.&lt;/p&gt;
+&lt;p&gt;Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.&lt;/p&gt;
+&lt;p&gt;And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/armin-ronacher"&gt;armin-ronacher&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/open-source"&gt;open-source&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="armin-ronacher"/><category term="open-source"/><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="coding-agents"/></entry><entry><title>You Can't Force People to Fix Things: An Interview with Colin Percival</title><link href="https://simonwillison.net/2026/Dec/27/hn-51072289/" rel="alternate"/><published>2026-12-27T10:05:56+00:00</published><updated>2026-12-27T10:05:56+00:00</updated><id>https://simonwillison.net/2026/Dec/27/hn-51072289/</id><summary type="html">
+    
+        &lt;p&gt;&lt;a href="https://news.ycombinator.com/item?id=51035138#51072289"&gt;My comment&lt;/a&gt; on &lt;a href="https://news.ycombinator.com/item?id=51035138"&gt;You Can&amp;#x27;t Force People to Fix Things: An Interview with Colin Percival&lt;/a&gt; &amp;mdash; Hacker News.&lt;/p&gt;&lt;p&gt;Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.&lt;/p&gt;
+&lt;p&gt;It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.&lt;/p&gt;
+&lt;p&gt;Now, telling an agent to "restructure that method into a new class, then update the tests and docs and all points that use it" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.&lt;/p&gt;
+    
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/technical-debt"&gt;technical-debt&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/hacker-news"&gt;hacker-news&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="technical-debt"/><category term="hacker-news"/><category term="coding-agents"/></entry><entry><title>Quoting Sholto Douglas, Anthropic</title><link href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" rel="alternate"/><published>2026-12-26T05:10:47+00:00</published><updated>2026-12-26T05:10:47+00:00</updated><id>https://simonwillison.net/2026/Dec/26/sholto-douglas/</id><summary type="html">
     &lt;blockquote cite="https://twitter.com/_sholtodouglas/status/2136543791209455758"&gt;&lt;p&gt;5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see &lt;a href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent"&gt;pic 2&lt;/a&gt;) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://twitter.com/_sholtodouglas/status/2136543791209455758"&gt;Sholto Douglas, Anthropic&lt;/a&gt;, in response to &lt;a href="https://twitter.com/wufang40615703/status/2136311263143874671"&gt;Fang Wu's complaint&lt;/a&gt; that Opus 5.6 had "silently removed full protein sequences from our mutation SFT data"&lt;/p&gt;
 
@@ -402,51 +441,4 @@ Two new plugins for Datasette Advent today:&lt;/p&gt;
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/gpt"&gt;gpt&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/vibe-coding"&gt;vibe-coding&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/tools"&gt;tools&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/geospatial"&gt;geospatial&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="gpt"/><category term="vibe-coding"/><category term="tools"/><category term="geospatial"/><category term="ai"/><category term="llms"/><category term="generative-ai"/></entry><entry><title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</title><link href="https://simonwillison.net/2026/Dec/17/datasette-paper/" rel="alternate"/><published>2026-12-17T21:14:21+00:00</published><updated>2026-12-17T21:14:21+00:00</updated><id>https://simonwillison.net/2026/Dec/17/datasette-paper/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-17-datasette-paper"&gt;Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Today's &lt;a href="https://datasette.io/advent"&gt;Datasette Advent&lt;/a&gt; video is the first by a guest presenter: frequent collaborator &lt;a href="https://alexgarcia.xyz"&gt;Alex Garcia&lt;/a&gt; demonstrates his collaborative document editing plugin for Datasette, &lt;a href="https://github.com/datasette/datasette-paper"&gt;Datasette Paper&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="tebWPfpDiNA" js-api="js-api"
-  title="Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
-  playlabel="Play: Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)"
-&gt; &lt;/lite-youtube&gt;&lt;/p&gt;
-
-&lt;p&gt;This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries.&lt;/p&gt;
-&lt;p&gt;The video ends by showing a &lt;a href="https://gist.github.com/asg017/e1e9f2bd7ba57e8d246fa73dbf805db0"&gt;custom embed plugin&lt;/a&gt; that adds a custom Leaflet-powered view of a row stored in the earthquakes table:&lt;/p&gt;
-&lt;p&gt;&lt;img alt="A panel titled M5.1 - 2km NW of Brea, CA, below the embedded table. The map has an orange dot just east of Los Angeles. The details say magnitude 5.1, Moderate; depth 5.1 km, Shallow; Mar 28, 2014, 9:09 PM." src="https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg" /&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/markdown"&gt;markdown&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/alex-garcia"&gt;alex-garcia&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="youtube"/><category term="markdown"/><category term="datasette"/><category term="alex-garcia"/></entry><entry><title>datasette-enrichments-re2 0.2a0</title><link href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/" rel="alternate"/><published>2026-12-17T01:02:01+00:00</published><updated>2026-12-17T01:02:01+00:00</updated><id>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0"&gt;datasette-enrichments-re2 0.2a0&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's &lt;a href=""&gt;re2&lt;/a&gt; library.&lt;/p&gt;
-&lt;p&gt;This version adds hints for Datasette Agent (see &lt;a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"&gt;recent video&lt;/a&gt;), a preview of the expected edits, and uses my new &lt;a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/"&gt;re2-pyodide&lt;/a&gt; library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin &lt;a href="https://lite.datasette.io/?install=datasette-enrichments-re2&amp;amp;root=1#/content/repos#enrich/re2?source_column=full_name&amp;amp;mode=single&amp;amp;regex=%28%5Cw%2B%29&amp;amp;single_column=first_match"&gt;running in Datasette Lite&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Screenshot of a modal dialog. Enrich data, with a &amp;quot;repos&amp;quot; label. 202 rows selected. Regular expressions: Run search-and-replace or extract data into new columns using regular expressions. Source column: full_name. Capture mode: Store first match in a single column. Regular expression: (\w+). Output column: first_match. Preview, First 5 matching rows, a table with columns full_name and first_match: simonw/datasette, simonw. simonw/csvs-to-sqlite, simonw. simonw/datasette-cluster-map, simonw. simonw/datasette-leaflet-geojson, simonw. simonw/datasette-vega, simonw. Buttons at the bottom: Back, Cancel, Enrich data." src="https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp" /&gt;&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/regular-expressions"&gt;regular-expressions&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/enrichments"&gt;enrichments&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="regular-expressions"/><category term="enrichments"/><category term="pyodide"/><category term="datasette"/><category term="datasette-lite"/></entry><entry><title>re2-pyodide v1.1.20261208</title><link href="https://simonwillison.net/2026/Dec/17/re2-pyodide/" rel="alternate"/><published>2026-12-17T00:42:42+00:00</published><updated>2026-12-17T00:42:42+00:00</updated><id>https://simonwillison.net/2026/Dec/17/re2-pyodide/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208"&gt;re2-pyodide v1.1.20261208&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;Google's &lt;a href="https://github.com/google/re2"&gt;re2&lt;/a&gt; library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.&lt;/p&gt;
-&lt;p&gt;It's published as &lt;a href="https://pypi.org/project/google-re2/#files"&gt;wheels on PyPI&lt;/a&gt; for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build.&lt;/p&gt;
-&lt;p&gt;I shipped my own wheel to PyPI under the name &lt;code&gt;re2-pyodide&lt;/code&gt; to close that gap. I'm hoping &lt;code&gt;re2&lt;/code&gt; &lt;a href="https://github.com/google/re2/issues/726"&gt;ships one itself&lt;/a&gt; soon, so I can retire this one.&lt;/p&gt;
-&lt;p&gt;For the moment though, you can get a package to install my version for Pyodide by adding this to &lt;code&gt;pyproject.toml&lt;/code&gt;:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;dependencies = [
-    "google-re2; sys_platform != 'emscripten'",
-    "re2-pyodide; sys_platform == 'emscripten'",
-]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;That syntax is Python packaging &lt;a href="https://packaging.python.org/en/latest/specifications/dependency-specifiers/#environment-markers"&gt;environment markers&lt;/a&gt;.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/regular-expressions"&gt;regular-expressions&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/open-source"&gt;open-source&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/python"&gt;python&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="regular-expressions"/><category term="open-source"/><category term="datasette"/><category term="webassembly"/><category term="pyodide"/><category term="python"/></entry></feed>
+</summary><category term="gpt"/><category term="vibe-coding"/><category term="tools"/><category term="geospatial"/><category term="ai"/><category term="llms"/><category term="generative-ai"/></entry></feed>
