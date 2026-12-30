@@ -1,5 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-29T20:24:35+00:00</updated><author><name>Simon Willison</name></author><entry><title>Datasette video advent calendar retrospective</title><link href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/" rel="alternate"/><published>2026-12-29T20:24:35+00:00</published><updated>2026-12-29T20:24:35+00:00</updated><id>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-30T01:28:11+00:00</updated><author><name>Simon Willison</name></author><entry><title>Jarvis</title><link href="https://simonwillison.net/2026/Dec/30/jarvis/" rel="alternate"/><published>2026-12-30T01:28:11+00:00</published><updated>2026-12-30T01:28:11+00:00</updated><id>https://simonwillison.net/2026/Dec/30/jarvis/</id><summary type="html">
+    &lt;p&gt;Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models &lt;em&gt;and sends to the printer&lt;/em&gt;, is the most Tony Stark Jarvis experience I've ever had.&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/3d-printing"&gt;3d-printing&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="generative-ai"/><category term="openai"/><category term="3d-printing"/><category term="ai"/><category term="llms"/></entry><entry><title>Quoting Amos Wenger</title><link href="https://simonwillison.net/2026/Dec/30/amos-wenger/" rel="alternate"/><published>2026-12-30T01:19:23+00:00</published><updated>2026-12-30T01:19:23+00:00</updated><id>https://simonwillison.net/2026/Dec/30/amos-wenger/</id><summary type="html">
+    &lt;blockquote cite="https://fasterthanli.me/articles/where-to-find-me-2027"&gt;&lt;p&gt;I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.&lt;/p&gt;
+&lt;p&gt;For me, it feels like I’ve graduated to a new level of agency.&lt;/p&gt;
+&lt;p&gt;I never wanted to be a software engineer, or an artisanal coder.&lt;/p&gt;
+&lt;p&gt;As a kid? I wanted to be an &lt;em&gt;inventor&lt;/em&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://fasterthanli.me/articles/where-to-find-me-2027"&gt;Amos Wenger&lt;/a&gt;&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai-assisted-programming"&gt;ai-assisted-programming&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="ai-assisted-programming"/><category term="llms"/><category term="ai"/><category term="generative-ai"/></entry><entry><title>Datasette video advent calendar retrospective</title><link href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/" rel="alternate"/><published>2026-12-29T20:24:35+00:00</published><updated>2026-12-29T20:24:35+00:00</updated><id>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</id><summary type="html">
     &lt;p&gt;From December 1st to 25th I published &lt;a href="https://datasette.io/advent#2026"&gt;a short daily video&lt;/a&gt; illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/datasette-advent-grid.webp" alt="A grid of 25 video thumbnails - day one is Large CSV imports in Datasette, then Datasette Charts, all the way through to day 25 which is How I build and release Datasette plugins" style="max-width: 100%;" /&gt;&lt;/p&gt;
 
@@ -547,21 +565,4 @@ Two new plugins for Datasette Advent today:&lt;/p&gt;
 
 
 
-</summary><category term="coding-agents"/><category term="llms"/><category term="ai"/><category term="generative-ai"/></entry><entry><title>llm-openai-via-codex 0.1a1</title><link href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/" rel="alternate"/><published>2026-12-18T07:10:13+00:00</published><updated>2026-12-18T07:10:13+00:00</updated><id>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1"&gt;llm-openai-via-codex 0.1a1&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/openai"&gt;openai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm"&gt;llm&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="openai"/><category term="llm"/></entry><entry><title>Quoting Gilad Edelman</title><link href="https://simonwillison.net/2026/Dec/18/gilad-edelman/" rel="alternate"/><published>2026-12-18T00:27:27+00:00</published><updated>2026-12-18T00:27:27+00:00</updated><id>https://simonwillison.net/2026/Dec/18/gilad-edelman/</id><summary type="html">
-    &lt;blockquote cite="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/"&gt;&lt;p&gt;The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.&lt;/p&gt;&lt;/blockquote&gt;
-&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/"&gt;Gilad Edelman&lt;/a&gt;, The Literary Industry Is Destroying Its Own Credibility&lt;/p&gt;
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai-ethics"&gt;ai-ethics&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/writing"&gt;writing&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/ai-misuse"&gt;ai-misuse&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="ai-ethics"/><category term="ai"/><category term="llms"/><category term="writing"/><category term="ai-misuse"/><category term="generative-ai"/></entry></feed>
+</summary><category term="coding-agents"/><category term="llms"/><category term="ai"/><category term="generative-ai"/></entry></feed>
