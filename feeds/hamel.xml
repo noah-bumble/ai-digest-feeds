@@ -34,6 +34,10 @@
 
 
 
+<p class="hn-note">
+  
+  <span>This article made it to the front page of HN. <span class="d-inline-block">Read the discussion <a href="https://news.ycombinator.com/item?id=50948647" aria-label="here (Hacker News discussion)">here</a>.</span></span>
+</p>
 <section id="background" class="level2">
 <h2 class="anchored" data-anchor-id="background">Background</h2>
 <p>Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published:</p>
