@@ -1,5 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-31T23:47:39+00:00</updated><author><name>Simon Willison</name></author><entry><title>unkernel</title><link href="https://simonwillison.net/2026/Dec/31/unkernel/" rel="alternate"/><published>2026-12-31T23:47:39+00:00</published><updated>2026-12-31T23:47:39+00:00</updated><id>https://simonwillison.net/2026/Dec/31/unkernel/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2027-01-01T01:39:12+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Ben Collins</title><link href="https://simonwillison.net/2027/Jan/1/ben-collins/" rel="alternate"/><published>2027-01-01T01:39:12+00:00</published><updated>2027-01-01T01:39:12+00:00</updated><id>https://simonwillison.net/2027/Jan/1/ben-collins/</id><summary type="html">
+    &lt;blockquote cite="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"&gt;&lt;p&gt;The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. &lt;/p&gt;
+&lt;p&gt;A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q"&gt;Ben Collins&lt;/a&gt;&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ben-collins"&gt;ben-collins&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="ben-collins"/></entry><entry><title>unkernel</title><link href="https://simonwillison.net/2026/Dec/31/unkernel/" rel="alternate"/><published>2026-12-31T23:47:39+00:00</published><updated>2026-12-31T23:47:39+00:00</updated><id>https://simonwillison.net/2026/Dec/31/unkernel/</id><summary type="html">
     
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/pithings/unkernel"&gt;unkernel&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from &lt;a href="https://github.com/pi0"&gt;Pooya Parsa&lt;/a&gt;, who has serious open source credentials as maintainer/creator of &lt;a href="https://nitro.build/"&gt;Nitro&lt;/a&gt;, &lt;a href="https://h3.dev/"&gt;H3&lt;/a&gt;, and &lt;a href="https://github.com/unjs"&gt;UnJS&lt;/a&gt;.&lt;/p&gt;
@@ -38,7 +47,12 @@ print(unkernel_rs.Vm().shell("uname -a").stdout_text)'
 &lt;blockquote&gt;
 &lt;p&gt;We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;p&gt;The model is currently in a closed beta, and I've not been able to access it myself.&lt;/p&gt;
+
+&lt;p&gt;I got access to the Grok-5 beta in Grok Build. Here's &lt;a href="https://tools.simonwillison.net/markdown-svg-renderer?url=https%3A%2F%2Fgist.github.com%2Fsimonw%2F7ced94037555476a3e8cdf778839dced#assistant"&gt;a transcript for Generate an SVG of a pelican riding a bicycle&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src="https://static.simonwillison.net/static/2026/grok-5-pelican.webp" alt="It's very good - legs either side of the pelicans, recognizable pelican, good background." /&gt;&lt;/p&gt;
+
+
 &lt;h4&gt;And River-1-Base from a former-xAI co-founder&lt;/h4&gt;
 &lt;p&gt;In related news, also releasing today is &lt;a href="https://river.ai/river-1-base"&gt;River-1-Base&lt;/a&gt; from newcomer River. River's CEO and co-founder is &lt;a href="https://twitter.com/ibab"&gt;Igor Babuschkin&lt;/a&gt;, who previously co-founded xAI.&lt;/p&gt;
 &lt;p&gt;River-1-Base &lt;a href="https://twitter.com/river_ai_inc/status/2138699333369495631"&gt;is a&lt;/a&gt; "2.66T-parameter open-weight model (52.8B active, 1M context)":&lt;/p&gt;
@@ -569,15 +583,6 @@ Two new plugins for Datasette Advent today:&lt;/p&gt;
     
         &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1"&gt;datasette-import-from-url 0.1a1&lt;/a&gt;&lt;/p&gt;
         &lt;p&gt;The other of the two new plugins demonstrated in &lt;a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/"&gt;today's advent video&lt;/a&gt;.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="datasette"/></entry><entry><title>datasette-open-data-search 0.1a0</title><link href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/" rel="alternate"/><published>2026-12-18T19:54:46+00:00</published><updated>2026-12-18T19:54:46+00:00</updated><id>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0"&gt;datasette-open-data-search 0.1a0&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;One of the two new plugins demonstrated in &lt;a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/"&gt;today's advent video&lt;/a&gt;.&lt;/p&gt;
     
     
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
