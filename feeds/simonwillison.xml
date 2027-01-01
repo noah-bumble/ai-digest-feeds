@@ -61,7 +61,7 @@ print(unkernel_rs.Vm().shell("uname -a").stdout_text)'
 &lt;p&gt;the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;2.66T parameters works out as &lt;a href="https://huggingface.co/riverai-org/River-1-Base"&gt;5.32 TB&lt;/a&gt; on Hugging Face, where it's released under &lt;a href="https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE"&gt;an open weight license&lt;/a&gt; that requires that any downstream model clearly carry “River” in its name.&lt;/p&gt;
-&lt;p&gt;I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.&lt;/p&gt;
+&lt;p&gt;I haven't tried River-1 yet - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.&lt;/p&gt;
 &lt;p&gt;It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.&lt;/p&gt;
     
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/training-data"&gt;training-data&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/grok"&gt;grok&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm-release"&gt;llm-release&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/xai"&gt;xai&lt;/a&gt;&lt;/p&gt;
