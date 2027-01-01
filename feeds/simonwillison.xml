@@ -1,5 +1,59 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-30T12:44:22+00:00</updated><author><name>Simon Willison</name></author><entry><title>Quoting Helen Toner</title><link href="https://simonwillison.net/2026/Dec/30/helen-toner/" rel="alternate"/><published>2026-12-30T12:44:22+00:00</published><updated>2026-12-30T12:44:22+00:00</updated><id>https://simonwillison.net/2026/Dec/30/helen-toner/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2026-12-31T23:47:39+00:00</updated><author><name>Simon Willison</name></author><entry><title>unkernel</title><link href="https://simonwillison.net/2026/Dec/31/unkernel/" rel="alternate"/><published>2026-12-31T23:47:39+00:00</published><updated>2026-12-31T23:47:39+00:00</updated><id>https://simonwillison.net/2026/Dec/31/unkernel/</id><summary type="html">
+    
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/pithings/unkernel"&gt;unkernel&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+unkernel describes itself as "a real Linux kernel, compiled to WebAssembly". It's a new project from &lt;a href="https://github.com/pi0"&gt;Pooya Parsa&lt;/a&gt;, who has serious open source credentials as maintainer/creator of &lt;a href="https://nitro.build/"&gt;Nitro&lt;/a&gt;, &lt;a href="https://h3.dev/"&gt;H3&lt;/a&gt;, and &lt;a href="https://github.com/unjs"&gt;UnJS&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I've previously experimented with &lt;a href=""&gt;v86&lt;/a&gt; for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.&lt;/p&gt;
+&lt;p&gt;The project launched &lt;a href="https://x.com/_pi0_/status/2122108016845566358"&gt;in November&lt;/a&gt; but is already attracting a flurry of activity.&lt;/p&gt;
+&lt;p&gt;It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://github.com/NJannasch/unkernel-rs"&gt;unkernel-rs&lt;/a&gt; offers a Rust and Python package for running Linux 7.x micro-VMs, using &lt;a href="https://wasmtime.dev"&gt;Wasmtime&lt;/a&gt; as the WebAssembly engine.&lt;/p&gt;
+&lt;p&gt;Here's a &lt;code&gt;uv&lt;/code&gt; one-liner to try that out:&lt;/p&gt;
+&lt;pre&gt;&lt;code&gt;uv run --with unkernel-rs python -c '
+import unkernel_rs
+print(unkernel_rs.Vm().shell("uname -a").stdout_text)'
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;I get this output:&lt;/p&gt;
+&lt;p&gt;&lt;code&gt;Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;I came across unkernel while digging into &lt;a href="https://github.com/southpolesteve/computerplease"&gt;computerplease&lt;/a&gt; by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.
+
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/javascript"&gt;javascript&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/linux"&gt;linux&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/python"&gt;python&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/sandboxing"&gt;sandboxing&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/rust"&gt;rust&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/cloudflare"&gt;cloudflare&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/uv"&gt;uv&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="javascript"/><category term="linux"/><category term="python"/><category term="sandboxing"/><category term="rust"/><category term="cloudflare"/><category term="webassembly"/><category term="uv"/></entry><entry><title>Grok 5 and River-1-Base</title><link href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" rel="alternate"/><published>2026-12-31T23:33:36+00:00</published><updated>2026-12-31T23:33:36+00:00</updated><id>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</id><summary type="html">
+    &lt;p&gt;It's the last day of 2026 and two separate labs are rushing out one last model.&lt;/p&gt;
+&lt;p&gt;SpaceX Super Intelligence (they embraced the &lt;a href="https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/"&gt;"SI" embarrassment&lt;/a&gt; by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service &lt;a href="https://spacexsi.com/legal/terms-of-service/previous-2026-10-12"&gt;on October 12th&lt;/a&gt;) just &lt;a href="https://spacexsi.com/news/grok-5"&gt;announced Grok 5&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Their internal benchmarks rank it highly:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Artificial Analysis &lt;a href="https://artificialanalysis.ai/articles/grok-5"&gt;score it equal to Gemini 4 Neon&lt;/a&gt;, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.&lt;/p&gt;
+&lt;p&gt;The SpaceXSI announcement has more details than we usually get from a closed frontier lab:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]&lt;/p&gt;
+&lt;p&gt;Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;They even talked about their power usage during training:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;The model is currently in a closed beta, and I've not been able to access it myself.&lt;/p&gt;
+&lt;h4&gt;And River-1-Base from a former-xAI co-founder&lt;/h4&gt;
+&lt;p&gt;In related news, also releasing today is &lt;a href="https://river.ai/river-1-base"&gt;River-1-Base&lt;/a&gt; from newcomer River. River's CEO and co-founder is &lt;a href="https://twitter.com/ibab"&gt;Igor Babuschkin&lt;/a&gt;, who previously co-founded xAI.&lt;/p&gt;
+&lt;p&gt;River-1-Base &lt;a href="https://twitter.com/river_ai_inc/status/2138699333369495631"&gt;is a&lt;/a&gt; "2.66T-parameter open-weight model (52.8B active, 1M context)":&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]&lt;/p&gt;
+&lt;p&gt;the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;2.66T parameters works out as &lt;a href="https://huggingface.co/riverai-org/River-1-Base"&gt;5.32 TB&lt;/a&gt; on Hugging Face, where it's released under &lt;a href="https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE"&gt;an open weight license&lt;/a&gt; that requires that any downstream model clearly carry “River” in its name.&lt;/p&gt;
+&lt;p&gt;I haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.&lt;/p&gt;
+&lt;p&gt;It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.&lt;/p&gt;
+    
+        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/ai"&gt;ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/generative-ai"&gt;generative-ai&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llms"&gt;llms&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/training-data"&gt;training-data&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/grok"&gt;grok&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/llm-release"&gt;llm-release&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/xai"&gt;xai&lt;/a&gt;&lt;/p&gt;
+    
+
+</summary><category term="ai"/><category term="generative-ai"/><category term="llms"/><category term="training-data"/><category term="grok"/><category term="llm-release"/><category term="xai"/></entry><entry><title>Quoting Helen Toner</title><link href="https://simonwillison.net/2026/Dec/30/helen-toner/" rel="alternate"/><published>2026-12-30T12:44:22+00:00</published><updated>2026-12-30T12:44:22+00:00</updated><id>https://simonwillison.net/2026/Dec/30/helen-toner/</id><summary type="html">
     &lt;blockquote cite="https://twitter.com/hlntnr/status/2138042531569188966"&gt;&lt;p&gt;If Google's model weights were &lt;em&gt;not&lt;/em&gt; stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;p class="cite"&gt;&amp;mdash; &lt;a href="https://twitter.com/hlntnr/status/2138042531569188966"&gt;Helen Toner&lt;/a&gt;, responding to Google's frustratingly vague announcement &lt;a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"&gt;Unauthorized exfiltration from a testing environment&lt;/a&gt;&lt;/p&gt;
 
@@ -529,38 +583,4 @@ Two new plugins for Datasette Advent today:&lt;/p&gt;
         &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;&lt;/p&gt;
     
 
-</summary><category term="datasette"/></entry><entry><title>ijson-pyodide 3.6.0.post1</title><link href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/" rel="alternate"/><published>2026-12-18T17:30:39+00:00</published><updated>2026-12-18T17:30:39+00:00</updated><id>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1"&gt;ijson-pyodide 3.6.0.post1&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;See alse &lt;a href="https://simonwillison.net/2026/Dec/17/re2-pyodide/"&gt;re2-pyodide&lt;/a&gt; the other day - the &lt;a href="https://github.com/ICRAR/ijson"&gt;ijson&lt;/a&gt; Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.&lt;/p&gt;
-&lt;p&gt;You can use it in &lt;code&gt;pyproject.toml&lt;/code&gt; like this:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;dependencies = [
-    "ijson; sys_platform != 'emscripten'",
-    "ijson-pyodide; sys_platform == 'emscripten'",
-]
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Now that Datasette plugins &lt;a href="https://simonwillison.net/2026/Nov/17/datasette-lite/"&gt;work in Datasette Lite&lt;/a&gt; I keep finding dependencies like this that need a Pyodide wheel.&lt;/p&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/pyodide"&gt;pyodide&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/webassembly"&gt;webassembly&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/python"&gt;python&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/projects"&gt;projects&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/json"&gt;json&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="pyodide"/><category term="webassembly"/><category term="python"/><category term="projects"/><category term="json"/><category term="datasette-lite"/></entry><entry><title>datasette-unsafe-root-for-all 0.1a0</title><link href="https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/" rel="alternate"/><published>2026-12-18T15:33:37+00:00</published><updated>2026-12-18T15:33:37+00:00</updated><id>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</id><summary type="html">
-    
-        &lt;p&gt;&lt;strong&gt;Release:&lt;/strong&gt; &lt;a href="https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0"&gt;datasette-unsafe-root-for-all 0.1a0&lt;/a&gt;&lt;/p&gt;
-        &lt;p&gt;A really simple Datasette plugin - here's the full implementation:&lt;/p&gt;
-&lt;pre&gt;&lt;span class="pl-k"&gt;from&lt;/span&gt; &lt;span class="pl-s1"&gt;datasette&lt;/span&gt; &lt;span class="pl-k"&gt;import&lt;/span&gt; &lt;span class="pl-s1"&gt;hookimpl&lt;/span&gt;
-
-&lt;span class="pl-en"&gt;@&lt;span class="pl-en"&gt;hookimpl&lt;/span&gt;&lt;/span&gt;
-&lt;span class="pl-k"&gt;def&lt;/span&gt; &lt;span class="pl-en"&gt;actor_from_request&lt;/span&gt;():
-    &lt;span class="pl-k"&gt;return&lt;/span&gt; {&lt;span class="pl-s"&gt;"id"&lt;/span&gt;: &lt;span class="pl-s"&gt;"root"&lt;/span&gt;}&lt;/pre&gt;
-
-&lt;p&gt;I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:&lt;/p&gt;
-&lt;pre&gt;&lt;code&gt;uvx --with datasette-unsafe-root-for-all datasette --root
-&lt;/code&gt;&lt;/pre&gt;
-    
-    
-        &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/uv"&gt;uv&lt;/a&gt;&lt;/p&gt;
-    
-
-</summary><category term="datasette"/><category term="uv"/></entry></feed>
+</summary><category term="datasette"/></entry></feed>
