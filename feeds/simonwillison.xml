@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2027-01-01T23:58:18+00:00</updated><author><name>Simon Willison</name></author><entry><title>2026 in LLMs: The year of tools in a loop</title><link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="alternate"/><published>2027-01-01T23:58:18+00:00</published><updated>2027-01-01T23:58:18+00:00</updated><id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id><summary type="html">
+<feed xml:lang="en-us" xmlns="http://www.w3.org/2005/Atom"><title>Simon Willison's Weblog</title><link href="http://simonwillison.net/" rel="alternate"/><link href="http://simonwillison.net/atom/everything/" rel="self"/><id>http://simonwillison.net/</id><updated>2027-01-02T09:01:52+00:00</updated><author><name>Simon Willison</name></author><entry><title>No more trivial problems</title><link href="https://simonwillison.net/2027/Jan/2/trivial/" rel="alternate"/><published>2027-01-02T09:01:52+00:00</published><updated>2027-01-02T09:01:52+00:00</updated><id>https://simonwillison.net/2027/Jan/2/trivial/</id><summary type="html">
+    &lt;p&gt;I used to joke that if a programmer said something was "trivial" it meant they knew how to build it, and "non-trivial" meant they did not know how to build it.&lt;/p&gt;
+&lt;p&gt;Sadly that joke doesn't work so well any more, because &lt;a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/#imagination-class-models"&gt;imagination-class models&lt;/a&gt; make almost everything "trivial" by that definition.&lt;/p&gt;
+
+    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/programming"&gt;programming&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/coding-agents"&gt;coding-agents&lt;/a&gt;&lt;/p&gt;
+
+
+
+</summary><category term="programming"/><category term="coding-agents"/></entry><entry><title>2026 in LLMs: The year of tools in a loop</title><link href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" rel="alternate"/><published>2027-01-01T23:58:18+00:00</published><updated>2027-01-01T23:58:18+00:00</updated><id>https://simonwillison.net/2027/Jan/1/2026-in-llms/</id><summary type="html">
     &lt;p&gt;2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a &lt;em&gt;lot&lt;/em&gt;.&lt;/p&gt;
 &lt;p&gt;This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see &lt;a href="https://simonwillison.net/2023/Dec/31/ai-in-2023/"&gt;Stuff we figured out about AI in 2023&lt;/a&gt;, &lt;a href="https://simonwillison.net/2024/Dec/31/llms-in-2024/"&gt;Things we learned about LLMs in 2024&lt;/a&gt;, and &lt;a href="https://simonwillison.net/2025/Dec/31/the-year-in-llms/"&gt;2025: The year in LLMs&lt;/a&gt; for previous editions.&lt;/p&gt;
 &lt;ul&gt;
@@ -201,7 +209,7 @@
 &lt;p&gt;Agent ensembles work more than a dozen hours for every hour of Anthropic employee time - the equivalent of tens of thousands of additional employees, each of which is able to work many times faster on coding and other tasks that AI systems are strong at.&lt;/p&gt;
 &lt;/blockquote&gt;
 
-&lt;p&gt;On December 18th Anthropic &lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;updated their safety rules&lt;/a&gt; to "block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling". They claim this is on safety grounds, to prevent people from using Claude to help build their own "dangerous models". This is also the kind of policy change Ike might expect from a lab that is seeing early signs of RSI and want to preserve their lead.&lt;/p&gt;
+&lt;p&gt;On December 18th Anthropic &lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;updated their safety rules&lt;/a&gt; to "block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling". They claim this is on safety grounds, to prevent people from using Claude to help build their own "dangerous models". This is also the kind of policy change you might expect from a lab that is seeing early signs of RSI and want to preserve their lead.&lt;/p&gt;
 
 &lt;p&gt;I'll finish this section with some speculation. On December 26th, Chinese developer &lt;a href="https://x.com/WildVariable01/status/2137028909870858703"&gt;Wild Variable&lt;/a&gt; noticed &lt;a href="https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md"&gt;that Claude Desktop had been phoning home&lt;/a&gt; with a bewildering array of metrics, including hashed hardware serial numbers, disk encryption status, and whether you were using a VPN.&lt;/p&gt;
 &lt;p&gt;This was followed by another discovery that Anthropic had "unintentionally" &lt;a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"&gt;been sending chat titles and other details to their Sift analytics vendor&lt;/a&gt;.&lt;/p&gt;
@@ -794,23 +802,4 @@ A behind-the-scenes look at how &lt;a href="https://datasette.io/"&gt;datasette.
 
 
 
-</summary><category term="maciej-ceglowski"/><category term="coding-agents"/><category term="generative-ai"/><category term="ai"/><category term="llms"/></entry><entry><title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title><link href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" rel="alternate"/><published>2026-12-18T21:31:00+00:00</published><updated>2026-12-18T21:31:00+00:00</updated><id>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</id><summary type="html">
-    
-&lt;p&gt;&lt;strong&gt;&lt;a href="https://datasette.io/videos/day-18-search-open-data-portals"&gt;Search open data portals and import data into Datasette (Datasette Advent Day 18)&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-Two new plugins for Datasette Advent today:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href="https://github.com/datasette/datasette-import-from-url"&gt;datasette-import-from-url&lt;/a&gt; provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table&lt;/li&gt;
-&lt;li&gt;&lt;a href="https://github.com/datasette/datasette-open-data-search"&gt;datasette-open-data-search&lt;/a&gt; searches &lt;a href="https://en.wikipedia.org/wiki/Socrata"&gt;Socrata&lt;/a&gt; government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;You can try them out &lt;a href="https://lite.datasette.io/?install=datasette-open-data-search&amp;amp;root=1&amp;amp;data=1#/-/open-data"&gt;directly in Datasette Lite&lt;/a&gt; in your browser.&lt;/p&gt;
-&lt;p&gt;&lt;lite-youtube videoid="oFLKMW2BvLA" js-api="js-api"
-  title="Search open data portals and import data into Datasette (Datasette Advent Day 18)"
-  playlabel="Play: Search open data portals and import data into Datasette (Datasette Advent Day 18)"
-&gt; &lt;/lite-youtube&gt;
-
-
-    &lt;p&gt;Tags: &lt;a href="https://simonwillison.net/tags/open-data"&gt;open-data&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/youtube"&gt;youtube&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette"&gt;datasette&lt;/a&gt;, &lt;a href="https://simonwillison.net/tags/datasette-lite"&gt;datasette-lite&lt;/a&gt;&lt;/p&gt;
-
-
-
-</summary><category term="open-data"/><category term="youtube"/><category term="datasette"/><category term="datasette-lite"/></entry></feed>
+</summary><category term="maciej-ceglowski"/><category term="coding-agents"/><category term="generative-ai"/><category term="ai"/><category term="llms"/></entry></feed>
